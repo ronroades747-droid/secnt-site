@@ -42,11 +42,9 @@ And the ground has its own ground: *For the law was given through Moses; the gra
 
 ## The forward arc
 
-Every earlier unit of this commentary handed its work forward to the unit that followed, at [verses 1–3](/commentary/john/1-1-to-3/20-pastoral-hearing/), [verses 4–5](/commentary/john/1-4-to-5/16-pastoral-hearing/) and [verses 6–13](/commentary/john/1-6-to-13/23-pastoral-hearing/). This one has nothing in the Prologue left to hand it to. The Prologue ends at verse 18, and the forward arc of its last movement points instead to the two pieces of work this volume has set to complete it, one after the other.
+Every earlier unit of this commentary handed its work forward to the unit that followed, at [verses 1–3](/commentary/john/1-1-to-3/20-pastoral-hearing/), [verses 4–5](/commentary/john/1-4-to-5/16-pastoral-hearing/) and [verses 6–13](/commentary/john/1-6-to-13/23-pastoral-hearing/). This one has nothing in the Prologue left to hand it to. The Prologue ends at verse 18, and the forward arc of its last movement points instead to the volume's closing unit.
 
-**First, the retrospective pass.** The commentary on the whole Prologue is reviewed as it now stands, as published. At the pass, Andreas Köstenberger's *John 1–21* in the Evangelical Exegetical Commentary is brought into the commentary on verses 1–3 and 4–5, and the refinements routed to it are worked. The lectures stand as recorded.
-
-**Then, the Volume Introduction.** It follows the pass, because it states the Prologue's understanding as a whole, and that is what the pass settles. Where the Introduction takes a position on a question that spans the Prologue, the position is argued and settled in its own right before it is stated. Where it only reports a question, it says so, and labels the question as held or surveyed.
+**The Volume Summary and Conclusion.** It comes last, after the commentary's four units, and states the Prologue's understanding as a whole. Where it takes a position on a question that spans the Prologue, the position is argued and settled in its own right before it is stated. Where it only reports a question, it says so, and labels the question as held or surveyed.
 
 **What the commentary on these verses states as settled** is this, and no more:
 - [the third movement bounded](/commentary/john/1-14-to-18/02-bounded-movement/), from *And the Word became flesh* to *he has made him known*, with very high confidence, and [articulated as a confession, a witness, and a ground crowned by a declaration](/commentary/john/1-14-to-18/03-the-articulation/), with very high confidence at its seams and high confidence at its crown;
@@ -55,7 +53,7 @@ Every earlier unit of this commentary handed its work forward to the unit that f
 - [the pairing of verse 4 and verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/), the life that was the light of men and the glory beheld, held with high confidence as this commentary's reading, provisionally, and no higher;
 - [the witness of verse 15](/commentary/john/1-14-to-18/08-the-aperture/) as the movement's one opening onto the reader's present, with high confidence.
 
-**What it names as open.** These are the Volume Introduction's to seat or to survey, and nothing in this commentary settles them.
+**What it names as open.** These are for the Volume Summary and Conclusion to seat or to survey, and nothing in this commentary settles them.
 - *The readings the commentary on verses 6–13 held for the Prologue read whole.* Among them:
   - whether the present tenses at verse 5, verse 12 and verse 15 are three stations of one plan across the Prologue's three movements;
   - whether the second movement's plan of tenses inverts the first's;
@@ -77,7 +75,7 @@ Other things are named only so that they are not mistaken for pointers the comme
 - the water of purification and the wine at Cana, as the first narrative enactment of verse 17's good and better, recorded for the commentary at 2:1–11;
 - the temple theme, at 2:19–22;
 - the grace received heard as the Spirit's gift, recorded as the place where the Gospel's later teaching on the Spirit may be heard in these verses;
-- Thomas's confession, "My Lord and my God!" (20:28),[^thomas] and whether it extends to the Gospel's close the frame the Prologue opens and closes on the Word who is God. That is the Volume Introduction's question.
+- Thomas's confession, "My Lord and my God!" (20:28),[^thomas] and whether it extends to the Gospel's close the frame the Prologue opens and closes on the Word who is God. That is a question for the Volume Summary and Conclusion.
 
 From here the reader turns to the narrative. The Word who was God has become flesh, has been seen, and has made the Father known. The Gospel tells how.
 
