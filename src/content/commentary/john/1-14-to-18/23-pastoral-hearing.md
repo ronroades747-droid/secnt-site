@@ -9,6 +9,7 @@ sectionNumber: 23
 verseStart: 14
 verseEnd: 18
 sectionType: pastoral
+tocGroup: "The engagement and the pastoral close"
 license: CC-BY-4.0
 hasLecture: true
 draft: false
