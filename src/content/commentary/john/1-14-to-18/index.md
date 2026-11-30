@@ -2,7 +2,7 @@
 title: "The Word Became Flesh"
 description: "The Prologue’s third and last movement. The Word who was with God became flesh and dwelt among us, and we beheld his glory, … full of grace and truth. John bears witness still: the one who came after him ranks before him, because he was before him. From his fullness we have all received — grace in place of grace. For the law was given through Moses; the grace and the truth came to be through Jesus Christ. No one has ever seen God. The only Son, himself God, who is in the bosom of the Father — he has made him known. One composed movement in three parts — the confession (1:14), the witness (1:15), the ground and the declaration (1:16–18) — told in retrospect from a completed life, and closing the Prologue’s frame where it began, with God."
 date: 2026-11-03
-revised: 2026-11-18
+revised: 2026-11-30
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -149,6 +149,8 @@ The apparatus is layered, and at every conclusion the layer at which each source
 
 This unit sharpened the layers at three points. First, a patristic commentary read in translation is engaged at the highest register for the reading's sense. Its Greek form is disclosed as reached through another's citation, because the English carries the sense and not the wording (Origen, through Heine). Second, claims about stages behind the transmitted text are recorded and routed to a source- and redaction-critical register, and not adjudicated with the text. Third, the Nicene and later reception of a reading is recorded at a register of its own, distinct from the exegesis it receives. The reader can therefore see, at every conclusion, which sources bear on the result and what kind of evidence each supplies.
 
+The works consulted, and the engagement with the scholarship that shaped the unit's readings, are set out in [Engagement with Prior Scholarship: The Scholarly Record](/commentary/john/1-14-to-18/22-engagement-prior-scholarship/).
+
 ### The commentators read directly
 
 A fixed core of seven carried the adjudication at the highest register in every one of the unit's ten settled readings: Schnackenburg, McHugh, Bultmann, Brown, Westcott, Michaels and Köstenberger. At the text-critical base Köstenberger was engaged for a verified silence and for nothing more. Barth stands at the highest register in nine of the ten, and Calvin's commentary in seven. Barrett, Carson, Ridderbos, Morris, Lincoln and Keener carry the readings of the clauses. Harris is the grammatical carrier in his volume of the *Exegetical Guide to the Greek New Testament* and the fullest treatment of 1:18 in *Jesus as God*. Dodd's *Interpretation* carries the glory.
@@ -232,7 +234,7 @@ Above all, the governing discrimination stated at the outset holds throughout: t
 
 [^text]: The working text is the critical editions' common text: Nestle-Aland, *Novum Testamentum Graece*, 28th ed. (Deutsche Bibelgesellschaft, 2012), text and apparatus, checked at first hand; the readings resolved, and the weight given each, are set out in the text-critical notes. The English for verses 16 and 18 is the rendering settled at those verses; the English for verses 14, 15 and 17 is composed from the readings settled there.
 
-[^edges]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 85 — of μονογενής and ὁ πατήρ at verse 14 and again at verse 18; Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; Continuum, 2005), p. 103; Herman Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), p. 41.
+[^edges]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr., Eugene, OR: Wipf and Stock, 2003), p. 85 — of μονογενής and ὁ πατήρ at verse 14 and again at verse 18; Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; Continuum, 2005), p. 103; Herman Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), p. 41.
 
 [^parts]: B. F. Westcott, *The Gospel according to St John* (Murray, 1882), p. 10.
 
