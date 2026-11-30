@@ -2,6 +2,7 @@
 title: "Exegesis: μονογενὴς θεός … ἐκεῖνος ἐξηγήσατο — The Only Son, Himself God, Has Made Him Known"
 description: "John 1:18: no one has ever seen God. The only Son, himself God, who is in the bosom of the Father — he has made him known."
 date: 2026-11-19
+revised: 2026-11-30
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -63,21 +64,23 @@ Two readings of the theophanies are recorded and not adopted:
 
 **Not the manner of birth.** On this construal the phrase names the Son as God and as the Father's only one, not his mode of origin. Harris: "As far as the evidence of the NT is concerned, it may be safely said that μονογενής is concerned with familial relations, not manner of birth." He goes on: "Neither the virgin birth of Jesus nor the “eternal generation” of the Son is in John's mind when he uses the adjective μονογενής." Robertson presses origin into the phrase. For him it is "God only begotten", "the Eternal Generation of the Son" of Origen's phrase. That is declined with the adjectival reading. The church's doctrine of eternal generation is engaged as the historically specific articulation of the Son's eternal relation to the Father, as [the commentary on verse 14](/commentary/john/1-14-to-18/11-glory-beheld/) placed it, and it is not denied.[^origin]
 
-## Ὁ ὢν εἰς τὸν κόλπον — in the bosom, without temporal restriction
+## Ὁ ὢν εἰς τὸν κόλπον — turned toward the bosom, without temporal restriction
 
 The Son is, without temporal restriction, in the bosom of the Father, and that includes his incarnate life. This is held with high confidence.
 
-**The preposition.** εἰς stands for ἐν after the participle of being: "in the bosom". Barrett: εἰς "is used for ἐν, a Hellenistic usage". Wallace states the principle: "Stative verbs override the transitive force of prepositions. Almost always, when a stative verb is used with a transitive preposition, the preposition's natural force is neutralized". Schnackenburg and Bultmann agree on the equivalence, on grounds of their own. Schnackenburg: "As often in the Koine, εἰς with acc. is certainly the equivalent of ἐν with dat." Bultmann: "Εἰς stands for ἐν (like πρός with acc. in v. 1 for παρά with dat.)", citing the grammars.[^eis]
+**The preposition.** εἰς keeps its direction: the Son is "turned toward the bosom" of the Father. De la Potterie's study of every εἰς in the Gospel and the Letters of John finds none used statically, even after verbs that, like εἶναι, imply no movement. He answers the appeal to common usage: "Invoquer simplement « l'usage hellénistique » pour donner à εἰς le sens de ἐν, comme on le fait souvent, est parfaitement inopérant." At verse 18 John does not write the ἐν τῷ κόλπῳ of 13:23, and de la Potterie renders the clause « Le Fils unique, qui *est tourné vers le sein du Père*, c'est lui qui a révélé ».[^eis]
 
-**The relation is carried by the nouns.** What the phrase names, the Son's intimate communion with the Father, is carried by κόλπος and πατήρ, not by the preposition. Harris: "Any notion of dynamic interpersonal relationship found in verse 18 stems from the nouns κόλπος and πατήρ, not from the preposition εἰς." Wallace: "this text affirms only their intimate relationship".[^nouns]
+**The relation is carried by the nouns.** What the phrase names, the Son's intimate communion with the Father, is carried by κόλπος and πατήρ, not by the preposition. Harris: "Any notion of dynamic interpersonal relationship found in verse 18 stems from the nouns κόλπος and πατήρ, not from the preposition εἰς." Wallace: "this text affirms only their intimate relationship". The direction the preposition gives does not change what the relation is.[^nouns]
 
-The dynamic reading of εἰς is held in different forms:
+The directional reading is held by others in their own forms:
 - Zerwick and Grosvenor: "εἰς perh. for ἐν but rather (according to Johannine usage) dynamic".
 - Westcott: "The phrase is not strictly “in the bosom,” but “into the bosom”".
 - McHugh finds the distinction between εἰς and ἐν alive in John, and "particularly significant in this text".
-- Abbott's datum is its strongest case: "so far as is alleged, εἰς κόλπον without a verb of motion occurs nowhere in the Bible, nor in Greek literature". He infers "a spiritual meaning".
+- Abbott's datum stands with it: "so far as is alleged, εἰς κόλπον without a verb of motion occurs nowhere in the Bible, nor in Greek literature". He infers "a spiritual meaning".
 
-It is declined on the stative verb.[^dynamic]
+On de la Potterie's case the directional reading is adopted, with high confidence.[^dynamic]
+
+**The readings against.** Barrett: εἰς "is used for ἐν, a Hellenistic usage". Wallace states the principle: "Stative verbs override the transitive force of prepositions. Almost always, when a stative verb is used with a transitive preposition, the preposition's natural force is neutralized". Schnackenburg and Bultmann agree on the equivalence, on grounds of their own. Schnackenburg: "As often in the Koine, εἰς with acc. is certainly the equivalent of ἐν with dat." Bultmann: "Εἰς stands for ἐν (like πρός with acc. in v. 1 for παρά with dat.)", citing the grammars. They stand as the dissent, with Harris's and Wallace's point that the relation is not drawn from the preposition at all. The limits of de la Potterie's case stand with it: it argues from Johannine usage, not from a rule of grammar.[^against]
 
 **The participle.** ὁ ὤν is the present of characterization: it says what the Son is, not when.
 - Harris reports, as a related interpretation, the reading "indicating the eternal presence proper to the Son". The words are Zerwick and Grosvenor's, whose own sentence is hedged: "perh. atemporal indicating the eternal presence proper to the Son". In his grammar of John, Harris sets that sense beside a second, the Son's permanent presence with the Father after the exaltation, and chooses neither.
@@ -154,12 +157,12 @@ The first clause denies that anyone has ever seen God. The second does not admit
 How firmly each is held:
 - **The denial:** no one has ever seen God in his being: very high for its sense and scope; high for its occasion, Moses, and for the theophanies.
 - **The construal:** the only Son, himself God: high, provisionally, because the first ground leans on the reading without the article.
-- **Ὁ ὢν εἰς τὸν κόλπον:** in the bosom, without temporal restriction, the incarnate life included: high.
+- **Ὁ ὢν εἰς τὸν κόλπον:** turned toward the bosom, without temporal restriction, the incarnate life included: high.
 - **The bosom of the Father:** intimacy, the ground of the making known: high.
 - **Ἐκεῖνος ἐξηγήσατο:** he, and he alone, has made God known: high.
 - **The synthesis:** no exception, but one who is not among the "anyone": high.
 
-[^denial]: B. F. Westcott, *The Gospel according to St. John* (London: John Murray, 1882), p. 14. Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 126; the next sentences read "God's essence is not seen. God is sometimes seen in other ways, in manifestations of his essence." Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 38, where the sentence goes on: "(cf. 5:37; 6:46; Exod 33:20); he is invisible".
+[^denial]: B. F. Westcott, *The Gospel according to St. John* (London: John Murray, 1882), p. 14. Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr., Eugene, OR: Wipf and Stock, 2003), p. 126; the next sentences read "God's essence is not seen. God is sometimes seen in other ways, in manifestations of his essence." Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 38, where the sentence goes on: "(cf. 5:37; 6:46; Exod 33:20); he is invisible".
 
 [^perfect]: Barth, *Witness to the Word*, p. 127: "This is shown by the express oudeis pōpote (no one at any time!) both here and in 1 John 4:12; it should be noted that the perfect heōraken (like the kekragen of v. 15) has here present or supratemporal significance, so that it is not part of a narrative but is presenting a universal fact." Rudolf Bultmann, *The Gospel of John: A Commentary*, trans. G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches (Philadelphia: Westminster, 1971), p. 79, in the clause "since ὁρᾶν must not be restricted simply to visual perception". Barth, *Witness to the Word*, p. 127, for the second Barth sentence.
 
@@ -189,9 +192,11 @@ How firmly each is held:
 
 [^origin]: Harris, *Jesus as God*, pp. 86–87. A. T. Robertson, *Word Pictures in the New Testament* (Nashville: Broadman, 1932), *ad loc.* John 1:18: "He was that before the Incarnation. So he is “God only begotten,” “the Eternal Generation of the Son” of Origen's phrase." Robertson cites no place in Origen.
 
-[^eis]: Barrett, *St John*, pp. 169–170. Daniel B. Wallace, *Greek Grammar Beyond the Basics: An Exegetical Syntax of the New Testament* (Grand Rapids: Zondervan, 1996), p. 359. Schnackenburg, *St John*, vol. 1, p. 281, with n. 227. Bultmann, *John*, p. 82 n. 2, where Bultmann also reports Schlatter's contrary view.
+[^eis]: Ignace de la Potterie, "L'emploi dynamique de εἰς dans saint Jean et ses incidences théologiques," *Biblica* 43 (1962): 366–387: the survey at pp. 367–376, its result and the answer to "l'usage hellénistique" at p. 377, verse 18 at p. 383.
 
-[^nouns]: Harris, *Jesus as God*, pp. 100–101. Wallace, *Greek Grammar*, p. 360: "This is not to say that the relationship of Son to Father was not dynamic or energetic, just that this text affirms only their intimate relationship."
+[^against]: Barrett, *St John*, pp. 169–170. Wallace, *Greek Grammar*, p. 359. Schnackenburg, *St John*, vol. 1, p. 281, with n. 227. Bultmann, *John*, p. 82 n. 2, where Bultmann also reports Schlatter's contrary view.
+
+[^nouns]: Harris, *Jesus as God*, pp. 100–101. Daniel B. Wallace, *Greek Grammar Beyond the Basics: An Exegetical Syntax of the New Testament* (Grand Rapids: Zondervan, 1996), p. 360: "This is not to say that the relationship of Son to Father was not dynamic or energetic, just that this text affirms only their intimate relationship."
 
 [^dynamic]: Max Zerwick and Mary Grosvenor, *A Grammatical Analysis of the Greek New Testament*, 5th rev. ed. (Rome: Pontifical Biblical Institute, 1996), p. 287, which goes on "connoting personal relation towards like πρός v. 1". Westcott, *St. John*, p. 15. John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; London: T&T Clark, 2009), p. 70: "Also, we may add, in John, and the distinction is particularly significant in this text." Edwin A. Abbott, *Johannine Grammar* (Diatessarica; London: Adam and Charles Black, 1906), §2712, pp. 550–551: "That he had some peculiar meaning in εἰς is made all the more probable because, so far as is alleged, εἰς κόλπον without a verb of motion occurs nowhere in the Bible, nor in Greek literature, whereas ἐν κόλπῳ is very common … It is therefore natural to infer that εἰς has a spiritual meaning". At §2309 he finds the evangelist wishing "to combine the notions of motion and rest".
 
