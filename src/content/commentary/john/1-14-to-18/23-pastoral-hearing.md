@@ -1,7 +1,7 @@
 ---
 title: "Pastoral Hearing and Forward Arc"
 description: "Closing: the unit’s pastoral hearing, and the Prologue’s forward arc as its last movement ends."
-date: 2026-11-02
+date: 2026-11-30
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -11,7 +11,7 @@ verseEnd: 18
 sectionType: pastoral
 license: CC-BY-4.0
 hasLecture: true
-draft: true
+draft: false
 ---
 
 The exegesis of [the unit](/commentary/john/1-14-to-18/) is complete, the doctrine has been drawn from it, and [the scholarship behind both is on the record](/commentary/john/1-14-to-18/22-engagement-prior-scholarship/). What remains is to hear these five verses as those who will preach and teach them must hear them, and to say where the work they finish goes next. This time the second task is unlike the others. No movement of the Prologue follows this one. These verses are its last, and with them the commentary's four units on the Prologue are complete. Neither task re-exegetes. Both gather, and what they gather already has a shape.
