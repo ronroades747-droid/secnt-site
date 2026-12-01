@@ -2,6 +2,7 @@
 title: "Architecture: The Bounded Movement"
 description: "The unit’s outer shape: 1:14–18 as the Prologue’s third and last movement, bounded at “the Word became flesh” and “he has made him known.”"
 date: 2026-11-04
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -51,7 +52,7 @@ The first joins verse 14 to what precedes, so that the Word's becoming flesh clo
 
 The second makes verse 14 the climax of the whole Prologue. That is a claim about the movement's shape within, not about where it begins, and a climax is not a boundary. It is taken up where the unit's articulation is set out, in the next section.
 
-The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. It is received here as the treatment of John 1:6–13 received it, and it is not decided at this unit. The extent of the Prologue and its division as a whole belong to the Volume Introduction.
+The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. It is received here as the treatment of John 1:6–13 received it, and it is not decided at this unit. The extent of the Prologue and its division as a whole belong to the Volume Summary and Conclusion.
 
 ## Why the edges hold
 

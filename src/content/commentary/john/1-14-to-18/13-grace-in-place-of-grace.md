@@ -2,7 +2,7 @@
 title: "Exegesis: χάριν ἀντὶ χάριτος — Grace in Place of Grace, from His Fullness"
 description: "John 1:16: from his fullness we have all received — grace in place of grace."
 date: 2026-11-16
-revised: 2026-11-18
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -129,7 +129,7 @@ Readings of a stage behind the text at verse 16 are received as questions about 
 - **Hirsch** takes the ὅτι for part of an editor's insertion.[^hirsch]
 - **Black's Aramaic reading**, grace in place of shame, presupposes an Aramaic Prologue that is not shown.[^black]
 
-Whether the Prologue grew from a hymn is a question for the volume's introduction, and it is not answered here.
+Whether the Prologue grew from a hymn is a question for the Volume Summary and Conclusion, and it is not answered here.
 
 How firmly each is held:
 - **Ὅτι:** the ground of verse 14's confession, with the witness taken in: high.

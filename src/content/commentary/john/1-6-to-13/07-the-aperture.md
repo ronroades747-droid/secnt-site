@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — The One Door Left Open"
 description: "The one verb in the movement whose time reaches the reader’s present — “to those who believe” — and the door the completed advent leaves open toward the reader."
 date: 2026-09-17
-revised: 2026-10-08
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -61,7 +61,7 @@ There is a further complication, and it lies just beyond this unit.
 
 The Prologue's third movement has its own present, at verse 15: Ἰωάννης μαρτυρεῖ, *John testifies*. McHugh reads it as reaching the same place this section has been describing — the present tense, with the perfect beside it, affirms that John's witness endures "up to the time of the writing of the Gospel. John is still witnessing." He prefers that reading to taking the verb as a vivid historical present, and names the grammarians who take it that other way.[^witness]
 
-If that is right, then each of the Prologue's movements opens onto the reader's present at one place of its own: the first at the light's shining, the second at the believing, the third at the witness. That would describe the Prologue not as two contrasting plans but as three stations along one line. Nothing in this unit can decide between the two descriptions, because the third station is not in this unit. The question belongs to the volume's introduction, where the Prologue is read as a whole.
+If that is right, then each of the Prologue's movements opens onto the reader's present at one place of its own: the first at the light's shining, the second at the believing, the third at the witness. That would describe the Prologue not as two contrasting plans but as three stations along one line. Nothing in this unit can decide between the two descriptions, because the third station is not in this unit. The question belongs to the Volume Summary and Conclusion, where the Prologue is read as a whole.
 
 ## How firmly this is held
 

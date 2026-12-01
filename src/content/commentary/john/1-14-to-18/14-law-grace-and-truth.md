@@ -2,6 +2,7 @@
 title: "Exegesis: ἡ χάρις καὶ ἡ ἀλήθεια — The Law Given, the Grace and the Truth Come"
 description: "John 1:17: for the law was given through Moses; the grace and the truth came to be through Jesus Christ."
 date: 2026-11-17
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -152,7 +153,7 @@ Readings of a stage behind the text at verse 17 are received as questions about 
 - **Gordley** sets verse 17 inside the hymn he reconstructs, with a hedge of his own, and **Tobin**, following Brown, takes verses 17–18 for "explanatory additions to the hymn".[^gordleytobin]
 - **Edwards** offers a conditional: the Jewish way of speaking of the Law would be particularly fitting if verse 16 continued the Baptist's words, "v. 17 then being his own comment".[^edwardsn39]
 
-Whether the Prologue grew from a hymn is a question for the volume's introduction, and it is not answered here.
+Whether the Prologue grew from a hymn is a question for the Volume Summary and Conclusion, and it is not answered here.
 
 Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel has been read in full, and nothing here moved. Jeremias's article on Moses, reported by Schnackenburg, Harris, Carson and Edwards, has not been read for this commentary.[^jeremias]
 

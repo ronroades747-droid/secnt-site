@@ -2,7 +2,7 @@
 title: "Architecture: The Temporal Payload — An Advent Told in Retrospect"
 description: "The unit’s tenses as one plan: an advent told in retrospect, from the aorist frame through the imperfect interior to the climactic begetting, with one present left open."
 date: 2026-09-08
-revised: 2026-09-30
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -22,7 +22,7 @@ diagram:
 
 A passage can be jointed and still leave you unsure when it thinks it is. The seams of these eight verses are one question; the time they are told in is another, and it is settled by something less conspicuous than a connective — by which tenses the evangelist reached for, and in what order. Tenses are easy to read past. They are also, in writing this compressed, where a good deal of the argument sits: whether the light's coming is being announced or remembered, whether the world's failure to know him is a scene or a summary, whether the begetting of verse 13 stands before the receiving of verse 12 or with it. Get the tenses wrong and the passage still makes sense. It makes a different one.
 
-The movement before this one was built the other way round. In verses 4 and 5 a present tense set the time — φαίνει, *shines* — and an aorist summarized against it, which is [the run of tenses in John 1:4–5](/commentary/john/1-4-to-5/03-macro-tense-run/). Here an aorist sets the time and the imperfects reach back beneath it. That the two movements invert each other is this commentary's own observation, drawn between these two and no further; whether the Prologue works that way as a whole is a question for the volume's introduction.
+The movement before this one was built the other way round. In verses 4 and 5 a present tense set the time — φαίνει, *shines* — and an aorist summarized against it, which is [the run of tenses in John 1:4–5](/commentary/john/1-4-to-5/03-macro-tense-run/). Here an aorist sets the time and the imperfects reach back beneath it. That the two movements invert each other is this commentary's own observation, drawn between these two and no further; whether the Prologue works that way as a whole is a question for the Volume Summary and Conclusion.
 
 This section reads the movement's tenses as one plan, and asks where the plan leaves the reader standing.
 
