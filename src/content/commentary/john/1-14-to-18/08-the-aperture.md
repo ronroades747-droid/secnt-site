@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — A Witness Sounding into the Reader’s Day"
 description: "The movement’s one opening onto the reader’s present: the Baptist’s witness at v. 15, still sounding in the reader’s day."
 date: 2026-11-10
-revised: 2026-11-12
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -29,7 +29,7 @@ The opening stands where two things meet. Verse 15 is the second part of the mov
 
 The commentary on verses 6–13 found the second movement's one opening onto the reader's present at the believing, at the end of its turn. It then looked ahead to this verse, on McHugh's sentence, and asked whether the Prologue's third movement has a present of its own, [a third station](/commentary/john/1-6-to-13/07-the-aperture/).
 
-It has. If each of the Prologue's movements opens onto the reader's present at one station of its own, the light's shining at verse 5, the believing at verse 12, and the witness here, then this is the third. That would describe the Prologue as a whole, and it is not stated here. This section finds the third movement's one opening. Whether the three openings make a pattern of the whole Prologue is a question for the volume's introduction, where the Prologue is read as a whole.
+It has. If each of the Prologue's movements opens onto the reader's present at one station of its own, the light's shining at verse 5, the believing at verse 12, and the witness here, then this is the third. That would describe the Prologue as a whole, and it is not stated here. This section finds the third movement's one opening. Whether the three openings make a pattern of the whole Prologue is a question for the Volume Summary and Conclusion, where the Prologue is read as a whole.
 
 ## The break at verse 18
 
@@ -53,7 +53,7 @@ No source this commentary has read states it. The commentators read when the mov
 - **The witness as the movement's one opening onto the reader's present**: held with high confidence.
 - **The break at verse 18**: of another kind, what holds outside narrative time, not an opening onto the reader's present.
 - **The two breaks together, holding the retrospect open at both ends of the reader's time**: this commentary's own observation, held with moderate confidence and provisionally.
-- **A third station**: a question for the volume's introduction, not answered here.
+- **A third station**: a question for the Volume Summary and Conclusion, not answered here.
 
 The movement has now been read at seven layers: its edges, its parts, its tenses, its frame, its framework, its inner pair, and its one opening. The next section asks what the architecture, taken whole, carries for theology.
 

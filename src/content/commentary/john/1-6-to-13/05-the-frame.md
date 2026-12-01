@@ -2,6 +2,7 @@
 title: "Architecture: The Frame — Between the Foyer and the Summit"
 description: "Where the movement sits: between the Foyer of vv. 1–5 and the summit of vv. 14–18, outside the Prologue’s brackets and enclosed by the v. 4 / v. 14 pair."
 date: 2026-09-10
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -49,7 +50,7 @@ The first is a shape. Verse 10 runs ἐν τῷ κόσμῳ ἦν, καὶ ὁ �
 
 That the two verses share the form is settled. Barth remarks the resemblance himself at verse 10, and reads the two ἦν against one another: at verse 1 a being that precedes and encloses all time, at verse 10 a presence that is act rather than a standing condition. Westcott describes each verse's form where each verse falls — the "stately symmetry" of the first, the "peculiarly characteristic" side-by-side clauses of the tenth — without drawing a line between them.[^form]
 
-What is *not* settled is whether the evangelist composed verse 10 to answer verse 1. That is a claim about intention, and it rests on one voice. It is held open here, and it is held open in the right place: the volume's introduction, which will take the Prologue's figures together rather than one movement at a time, is where a question of that kind can be settled.
+What is *not* settled is whether the evangelist composed verse 10 to answer verse 1. That is a claim about intention, and it rests on one voice. It is held open here, and it is held open in the right place: the Volume Summary and Conclusion, which will take the Prologue's figures together rather than one movement at a time, is where a question of that kind can be settled.
 
 ## Where the opening restated, the movement restates
 

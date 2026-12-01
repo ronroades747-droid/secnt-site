@@ -2,6 +2,7 @@
 title: "Architecture: What the Architecture Theologically Carries"
 description: "What the movement’s architecture theologically carries, before the verse-by-verse exegesis begins."
 date: 2026-11-11
+revised: 2026-12-01
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -42,7 +43,7 @@ And it closes the Prologue on God named. The Prologue began with the Word who wa
 
 The third concerns how the movement reaches its reader. It tells a completed life, from its completion, and only once does the telling open onto the reader's own present. That once is the Baptist's voice: *John bears witness about him, and has cried out*. The present and the perfect set his witness in the evangelist's own day, and [the section on the aperture](/commentary/john/1-14-to-18/08-the-aperture/) found it to be the movement's one opening onto the reader's present. The reader of this movement is reached through a witness who still testifies.
 
-The second movement of the Prologue reached its reader at another place. There, as [the commentary on verses 6–13](/commentary/john/1-6-to-13/09-architectural-implications/) found, the one opening onto the reader's present was at the believing, *to those who believe in his name*, a door left open at the end of the turn. Here the opening is a witness's voice. Each of the two movements opens onto its reader at one place, and the places are different. Whether the Prologue's movements, taken together, make a pattern of such openings is a question for the volume's introduction, and it is not answered here.
+The second movement of the Prologue reached its reader at another place. There, as [the commentary on verses 6–13](/commentary/john/1-6-to-13/09-architectural-implications/) found, the one opening onto the reader's present was at the believing, *to those who believe in his name*, a door left open at the end of the turn. Here the opening is a witness's voice. Each of the two movements opens onto its reader at one place, and the places are different. Whether the Prologue's movements, taken together, make a pattern of such openings is a question for the Volume Summary and Conclusion, and it is not answered here.
 
 The movement's other break in time is at verse 18, and it is of another kind. *No one has ever seen God* holds without exception and for all time, and the participle says where the Son always is, in the bosom of the Father. That break does not open the telling onto the reader's present. It states what holds outside the movement's narrative time. The two breaks differ in kind, and this section keeps them distinct.
 
@@ -58,7 +59,7 @@ Nothing in this section adds a claim of its own. Each of the four carries the co
 
 - **The confession attested and then grounded**: the seams of the articulation, very high confidence; the church that receives as the company of those who saw him, widened, high confidence.
 - **The movement closing on God made known**: the crown at verse 18, high confidence; the θεός inclusio, high confidence, as a figure of the text; the reading of verse 18 on which it rests, high confidence, held provisionally.
-- **The reader addressed through a witness**: the witness in the reader's day, very high confidence; the witness as the movement's one opening onto the reader's present, high confidence; the second movement's one opening at the believing, very high confidence; whether the openings make a pattern of the whole Prologue, a question for the volume's introduction.
+- **The reader addressed through a witness**: the witness in the reader's day, very high confidence; the witness as the movement's one opening onto the reader's present, high confidence; the second movement's one opening at the believing, very high confidence; whether the openings make a pattern of the whole Prologue, a question for the Volume Summary and Conclusion.
 - **The Prologue gone out and come back**: the decline of a chiasm of the whole, very high confidence; the frame's closing in this movement, and the framework of a linear movement carrying concentric figures, high confidence.
 
 What the shape teaches is therefore held firmly where it rests on how the movement is composed, and no more firmly than the readings of verse 18 where it rests on them.
