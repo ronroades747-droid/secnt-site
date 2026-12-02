@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — The One Door Left Open"
 description: "The one verb in the movement whose time reaches the reader’s present — “to those who believe” — and the door the completed advent leaves open toward the reader."
 date: 2026-09-17
-revised: 2026-12-01
+revised: 2026-12-02
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -67,7 +67,7 @@ If that is right, then each of the Prologue's movements opens onto the reader's 
 
 That the movement's one opening onto the reader's present is set at the believing, at the end of its turn, is held with very high confidence. It is a pattern of the unit's composition, and the features that locate it were noticed independently of it.
 
-That this placement inverts the first movement's is held with moderate-to-high confidence. It is this commentary's own observation, the verb it rests on is read differently by Bultmann and Michaels, and the Prologue's third movement may describe the pattern in a different way. It is recorded here so that the reader can see what would settle it, and it is left for the introduction to the volume.
+That this placement inverts the first movement's is held with moderate-to-high confidence. It is this commentary's own observation, the verb it rests on is read differently by Bultmann and Michaels, and the Prologue's third movement may describe the pattern in a different way. It is recorded here so that the reader can see what would settle it, and it is left for the Volume Summary and Conclusion.
 
 The movement has now been read at six layers: its edges, its joints, its tenses, its frame, its face toward the Gospel, and its one open door. The next section lays the joints and the tenses over each other.
 
