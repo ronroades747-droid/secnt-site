@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — A Witness Sounding into the Reader’s Day"
 description: "The movement’s one opening onto the reader’s present: the Baptist’s witness at v. 15, still sounding in the reader’s day."
 date: 2026-11-10
-revised: 2026-12-01
+revised: 2026-12-02
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -45,7 +45,7 @@ Neither of them states a composed pairing of the two breaks.
 
 One further thing can be said, and it is said as this commentary's own observation, not as a finding. The two breaks, taken together, hold the retrospect open at both ends of the reader's time: the witness now, the Son always. The witness sounds into the reader's present, and the Son is where he always is, in the bosom of the Father.
 
-No source this commentary has read states it. The commentators read when the movement's architecture was studied do not, and neither do Lund or Boismard, read since. Lund sets verse 15 aside as "extraneous material". Boismard pairs verse 15 with verses 6–8, and verse 18 with verses 1–2. Neither relates verse 15 to verse 18.[^silence] The observation was first made in this commentary's study of the movement's tenses. It is held with moderate confidence and provisionally, and it is not taught here as settled. With the question of the three stations, it is left for the introduction to the volume.
+No source this commentary has read states it. The commentators read when the movement's architecture was studied do not, and neither do Lund or Boismard, read since. Lund sets verse 15 aside as "extraneous material". Boismard pairs verse 15 with verses 6–8, and verse 18 with verses 1–2. Neither relates verse 15 to verse 18.[^silence] The observation was first made in this commentary's study of the movement's tenses. It is held with moderate confidence and provisionally, and it is not taught here as settled. With the question of the three stations, it is left for the Volume Summary and Conclusion.
 
 ## How firmly this is held
 
