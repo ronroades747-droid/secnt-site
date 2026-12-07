@@ -2,7 +2,7 @@
 title: "Architecture: The Frame — Between the Foyer and the Summit"
 description: "Where the movement sits: between the Foyer of vv. 1–5 and the summit of vv. 14–18, outside the Prologue’s brackets and enclosed by the v. 4 / v. 14 pair."
 date: 2026-09-10
-revised: 2026-12-01
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -72,7 +72,7 @@ This section is held with less force than the two before it, and for reasons tha
 
 The two long brackets are settled, and so is the fact that the movement lies outside them. The form shared by verses 1 and 10 is settled. The restating habit is a modest claim about composition and stands on the pattern itself.
 
-What is provisional is the seating as a whole, on two counts. The first is the near pair: reading verse 4 and verse 14 as a *composed* pair — two verses written to answer one another, rather than two verses that happen to face — is held at moderate strength and is not settled here. It settles, if it settles, when verse 14 is treated. The second is arithmetic. Calling these verses the Prologue's *second* movement presupposes a third, and the third has not yet been read; verses 14 to 18 are the next cycle's work, and a reader who declined to divide the Prologue that way would keep the brackets and lose the ordinal.
+What is provisional is the seating as a whole, on two counts. The first is the near pair: reading verse 4 and verse 14 as a *composed* pair — two verses written to answer one another, rather than two verses that happen to face — is held with high confidence, and provisionally. [The treatment of verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/) assessed it and did not raise it: the two poles are one reality, but no one read directly states the bracket, and its composition is this commentary's own reading. The second is arithmetic. Calling these verses the Prologue's *second* movement presupposes a third. [The third has since been read](/commentary/john/1-14-to-18/) and seated as one composed movement, verses 14 to 18; and a reader who declined to divide the Prologue that way would keep the brackets and lose the ordinal.
 
 Saying which part of a reading carries less weight is not a hedge. It is a way of showing the reader which sentence to watch when the next cycle arrives.
 
