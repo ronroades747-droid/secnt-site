@@ -2,7 +2,7 @@
 title: "The Light Shines in the Darkness"
 description: "John 1:4–5 — the close of the Prologue’s first movement: the life in the Word, the light of men, the light shining in the darkness, and the darkness’s failure to overcome it."
 date: 2026-07-21
-revised: 2026-11-17
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -21,11 +21,11 @@ diagram:
   position: anchor
 ---
 
-The unit is John 1:4–5, read on the working text and punctuation this commentary has settled — the reading under which the words ὃ γέγονεν close verse 3 and carry across the sentence-boundary as the subject of what follows:[^text]
+The unit is John 1:4–5, read on the working text and punctuation this commentary has settled — the reading under which the full stop falls after οὐδὲ ἕν, and the words ὃ γέγονεν open the sentence of verse 4 as its subject:[^text]
 
-> ⁴ … ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων· ⁵ καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.
+> ³ … ὃ γέγονεν ⁴ ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων· ⁵ καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.
 >
-> ⁴ … in him was life, and the life was the light of men; ⁵ and the light shines in the darkness, and the darkness did not overcome it.
+> ³ … what has come to be, ⁴ in him was life, and the life was the light of men; ⁵ and the light shines in the darkness, and the darkness did not overcome it.
 
 The English is the commentary's own translation of the working text; on how it is made, and on the English used for passages the commentary does not argue, see [The Text and Its Translation](/translation/).
 
@@ -75,7 +75,7 @@ The theological loci are drawn in the Reformed-tradition register. Calvin is rea
 
 Four disciplines govern the composition. The first is *final-form composition*: the unit is read as the evangelist's deliberate finished work, and the various hymn- and strophe-reconstructions are surveyed at the diachronic register but not adopted. The second follows from it — *receive the observation, decline the explanation*: where a source's compositional observation is sound but its account of how the text came to be lies off the project's register, the observation is received at the final-form level and the explanation set aside, so that Bultmann's chain-locking and Boyarin's catchword chain are received as evidence of integrated composition while their cultic-hymn and midrashic-genre explanations are declined. The third is the *co-primary discrimination*: the synchronic staircase and the diachronic run of tenses are two dimensions of one composition, held together and separated only by register, so that neither borrows the other's witnesses — the figure anchored by Nässelqvist and Miller, the tenses by Ridderbos and Waetjen. The fourth is a discipline of *sourcing*: each source is engaged only where the record shows it actually treats the question, and the places where a standard authority is silent are honored rather than filled. Above all, the discrimination stated at the outset holds throughout: the unit is deliberate composition, not deliberate verse.
 
-[^text]: The working text and punctuation are those settled in the commentary's [treatment of the text](/commentary/john/1-4-to-5/01-the-text/): under the adopted reading the words ὃ γέγονεν close verse 3 and stand as the subject carried across the sentence-boundary into verse 4a — *what has come to be, in him was life.* On the seam and on the preference for the imperfect ἦν over the present ἐστιν at verse 4a (the present judged an adjustment to agree with the preceding perfect γέγονεν), see H. A. G. Houghton, *A Textual Commentary on the Greek New Testament* (companion to the sixth edition of the United Bible Societies' text; Deutsche Bibelgesellschaft, 2025), pp. 196–197. Primary-text (apparatus) register.
+[^text]: The working text and punctuation are those settled in the commentary's [treatment of the text](/commentary/john/1-4-to-5/01-the-text/): under the adopted reading the full stop falls after οὐδὲ ἕν, and the words ὃ γέγονεν open the sentence of verse 4 as the subject of verse 4a — *what has come to be, in him was life.* On the seam and on the preference for the imperfect ἦν over the present ἐστιν at verse 4a (the present judged an adjustment to agree with the preceding perfect γέγονεν), see H. A. G. Houghton, *A Textual Commentary on the Greek New Testament* (companion to the sixth edition of the United Bible Societies' text; Deutsche Bibelgesellschaft, 2025), pp. 196–197. Primary-text (apparatus) register.
 
 [^colometry]: Dan Nässelqvist, "The Question of Punctuation in John 1:3–4: Arguments from Ancient Colometry," *Journal of Biblical Literature* 137 (2018): 175–191 — the *gradatio* "clearly used" (p. 179), displayed colometrically at pp. 186–187. Primary-text engagement on the load-bearing colometric locus.
 

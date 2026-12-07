@@ -2,7 +2,7 @@
 title: "The Word in the Beginning"
 description: "John 1:1–3 — the Prologue's opening movement: the Word's eternal ontology, the Word's relation to God, the Word's full deity, and the Word's creational agency, with the v. 3 → v. 4 architectural pivot."
 date: 2026-06-06
-revised: 2026-11-18
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -27,9 +27,9 @@ diagram:
 
 **John 1:1–3 (NA28)**
 
-> Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν. πάντα δι' αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν ὃ γέγονεν.
+> Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν. πάντα δι' αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν. ὃ γέγονεν
 
-> *(En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos. houtos ēn en archē pros ton theon. panta di' autou egeneto, kai chōris autou egeneto oude hen ho gegonen.)*
+> *(En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos. houtos ēn en archē pros ton theon. panta di' autou egeneto, kai chōris autou egeneto oude hen. ho gegonen)*
 
 **John 1:1–3 (the commentary's translation)**
 
@@ -40,7 +40,7 @@ Notes on the rendering:
 - **1:1c**, θεὸς ἦν ὁ λόγος: "the Word was God". The article marks ὁ λόγος as subject, and the anarthrous θεός is a predicate that is qualitative, not indefinite ([the Word's full deity](/commentary/john/1-1-to-3/08-theos-en-ho-logos/)).
 - **1:2**, οὗτος: "this one". The demonstrative is resumptive-emphatic, gathering v. 1 onto a single subject ([the hinge of verse 2](/commentary/john/1-1-to-3/10-houtos/)).
 - **1:3**, ἐγένετο: "came to be", the aorist of entry into existence, in contrast with the fourfold ἦν ([the Word in the beginning](/commentary/john/1-1-to-3/06-en-arche/); [universal scope and agency](/commentary/john/1-1-to-3/11-panta-di-autou/)). οὐδὲ ἕν: "not even one thing", the emphatic two-word form the working text reads ([the absolute foreclosure](/commentary/john/1-1-to-3/12-oude-hen/)).
-- **Punctuation:** the full stop falls after οὐδὲ ἕν, and ὃ γέγονεν opens v. 4 ([the text](/commentary/john/1-1-to-3/01-the-text/); [the architectural pivot](/commentary/john/1-1-to-3/13-creational-pivot/)). That is why the rendering stops where it does, and why the [1:4–5 page](/commentary/john/1-4-to-5/) begins "⁴ … in him was life".
+- **Punctuation:** the full stop falls after οὐδὲ ἕν, and ὃ γέγονεν opens v. 4 ([the text](/commentary/john/1-1-to-3/01-the-text/); [the architectural pivot](/commentary/john/1-1-to-3/13-creational-pivot/)). That is why the rendering stops where it does, and why the [1:4–5 page](/commentary/john/1-4-to-5/) begins "³ … what has come to be, ⁴ in him was life".
 
 The English is the commentary's own translation of the working text; on how it is made, and on the English used for passages the commentary does not argue, see [The Text and Its Translation](/translation/).
 
