@@ -2,7 +2,7 @@
 title: "Pastoral Hearing and Forward Arc"
 description: "Closing: the unit’s pastoral hearing and its forward arc toward the Word made flesh."
 date: 2026-10-11
-revised: 2026-11-16
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -40,7 +40,7 @@ The unit hands its work forward on every register the Prologue runs. What it hel
 **Into the third movement.** Immediately ahead lies the seam the movement itself makes. After verse 13 the next sentence opens with *and*. It is the first connective since verse 12's *but*, and [it opens something new](/commentary/john/1-6-to-13/). The Word, ὁ λόγος, is named again for the first time since verse 1, and the Prologue's third movement begins. That movement is where the following are taken up.
 
 **At verse 14.**
-- *The frame.* This movement stands enclosed between verse 4 and verse 14 — the life that was the light of men on one side, the glory beheld on the other. That the two are a pair the evangelist built is held here with confidence, and not yet closed. It awaits the treatment of verse 14, where the expectation is that it will rise. The place of this whole movement within the Prologue rises with it.
+- *The frame.* This movement stands enclosed between verse 4 and verse 14 — the life that was the light of men on one side, the glory beheld on the other. That the two are a pair the evangelist built is held here with high confidence, as this commentary's own reading. [At verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/) the two were found to be one reality, the life now seen as glory; but no one read there says the evangelist built them as a pair. The place of this whole movement within the Prologue is held as that pair is held.
 - *The working calibration.* This unit's imperfects were read under [the working calibration adopted at verse 9](/commentary/john/1-6-to-13/11-true-light-coming/) — the light as always coming. Under it, the right to become God's children was held not to be confined to the Word's arrival in the flesh. That calibration is reassessed where its own question lies, at the Word's becoming flesh, and every reading held under it moves with it. Among the evidence that will press there is Raymond Brown's account of the Spirit's begetting. Brown recalls 7:39 — "For there was as yet no Spirit, since Jesus had not been glorified" — and, reading what John says of the Spirit elsewhere, writes that only the giving of the Spirit begets God's children.[^brown]
 - *The one life.* [The one life this commentary has traced](/commentary/john/1-6-to-13/21-advent-in-retrospect/) reaches its nearer end there, where the light of verse 4 is disclosed as glory. That end is engaged at verse 14, and not here.
 - *Two becomings.* At verse 6 the Prologue applied its verb of becoming, ἐγένετο, to a person for the first time: a man came to be, on mission. At verse 14 it applies the same verb to the Word himself, who *became* flesh. The pairing of the man who came to be on mission with the Word who became flesh is [registered at verse 6](/commentary/john/1-6-to-13/10-witness-sent/) and carried forward to verse 14, where its weight belongs.

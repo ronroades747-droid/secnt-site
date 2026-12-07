@@ -2,7 +2,7 @@
 title: "Architecture: What the Architecture Theologically Carries"
 description: "What the movement’s architecture theologically carries, before the verse-by-verse exegesis begins."
 date: 2026-09-21
-revised: 2026-12-02
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -55,7 +55,7 @@ Nothing in this section adds a claim of its own. Each of the three carries the c
 
 Two of the three stand on how this unit is composed — where its seams fall, what its tenses do, and where its one present sits. That question is held with very high confidence, and not because many readers agree, though many do: the settled readings of these verses were not reached independently of one another, and the movement is what they jointly require. The reception as the movement's close, and the believing as its only open door, rest there.
 
-The first of the three is held differently, and only in part. That the turn is composed as the Gospel's own turn belongs with them — the correspondence is in the two verses themselves. That this turn is then realized at the Gospel's own seam, where the household that refused him is replaced by the household he loves, reaches past this movement into the book. That is held at high confidence and provisionally, as everything reaching beyond the unit is held here: it waits on the third movement of the Prologue, which has not yet been read, and on the Volume Summary and Conclusion, which seats the readings that range across it. The expected movement of that register is upward.
+The first of the three is held differently, and only in part. That the turn is composed as the Gospel's own turn belongs with them — the correspondence is in the two verses themselves. That this turn is then realized at the Gospel's own seam, where the household that refused him is replaced by the household he loves, reaches past this movement into the book. That is held at high confidence and provisionally, as everything reaching beyond the unit is held here. [The Prologue's third movement](/commentary/john/1-14-to-18/) has since been read, and did not take this reading up; it passes, at that strength, to the Volume Summary and Conclusion, which seats the readings that range across the Prologue. The expected movement of that register is upward.
 
 What the shape teaches is therefore held firmly at its centre and more loosely at its edge, which is the grip the architecture itself has been held with throughout.
 
