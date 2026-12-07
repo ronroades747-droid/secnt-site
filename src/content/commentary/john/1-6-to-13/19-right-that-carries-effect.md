@@ -2,6 +2,7 @@
 title: "Theology: Children of God — A Right That Carries Its Effect"
 description: "The theology of v. 12: the right to become children of God as a right that carries its effect."
 date: 2026-10-07
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
