@@ -2,7 +2,7 @@
 title: "Architecture: The Co-Articulation of Beats and Tenses"
 description: "The rhetorical articulation and the temporal plan superimposed on one verse line: two dimensions of a single composition, each resting on its own witnesses at its own register."
 date: 2026-09-20
-revised: 2026-12-02
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -70,7 +70,7 @@ The correspondence set out in this section adds to that. Two descriptions of the
 
 One question inside the unit is held less firmly. How the interior of verses 9 to 11 is to be read — what exactly is happening there, and to whom — is held at high confidence rather than very high, and capped there deliberately, because the readings available for those verses do not separate as cleanly as the seams around them do. That is treated at those verses.
 
-The second question is where this unit stands in the Prologue as a whole — [the frame](/commentary/john/1-6-to-13/05-the-frame/), [the turn's realization in the Gospel](/commentary/john/1-6-to-13/06-gospel-facing-register/), the pairing of verse 1 with verse 10, and the inversion of the first movement's plan. That is held at a different register and with a different grip: high, and provisional; moderate-to-high at the inversion taken alone. Three reasons are principled rather than a hedge. This second movement presupposes a third, and the third has not yet been read here. The frame's inner pair waits on the treatment of verse 14. And the Prologue-wide readings belong to the Volume Summary and Conclusion, which seats them. The expected movement of that register is upward, as the third movement is read.
+The second question is where this unit stands in the Prologue as a whole — [the frame](/commentary/john/1-6-to-13/05-the-frame/), [the turn's realization in the Gospel](/commentary/john/1-6-to-13/06-gospel-facing-register/), the pairing of verse 1 with verse 10, and the inversion of the first movement's plan. That is held at a different register and with a different grip: high, and provisional; moderate-to-high at the inversion taken alone. The reasons are principled rather than a hedge. The frame's inner pair was assessed at [the treatment of verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/) and is held as this commentary's own reading, since no one read directly states it as a bracket. The Prologue-wide readings belong to the Volume Summary and Conclusion, which seats them. The third movement, which this one presupposes, [has since been read and seated](/commentary/john/1-14-to-18/), and seating it did not raise this register. The expected movement of that register is upward, when the Volume Summary and Conclusion reads the three movements together.
 
 The architecture has now been read whole. What remains is what it carries: the next section asks what this shape teaches.
 

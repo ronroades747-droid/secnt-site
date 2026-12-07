@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The scholarly record on John 1:6–13: the commentators and grammarians engaged, and where this commentary stands with them and against them."
 date: 2026-10-09
-revised: 2026-11-18
+revised: 2026-12-07
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -203,6 +203,6 @@ Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testa
 
 [^tenses]: Barth, *Witness to the Word*, p. 87; Barrett, pp. 159, 164; Harris, p. 22; Carson, p. 138; Schnackenburg, vol. 1, pp. 258, 264; McHugh, pp. 43, 46–47; Westcott, p. 9; Michaels, p. 71; Calvin, vol. 1, pp. 38–40; Lincoln, pp. 101–102; Keener, pp. 394–395; Waetjen, p. 276.
 
-[^reach]: Barth, *Witness to the Word*, p. 33; Westcott, pp. 2, 8; Brown, *John (I–XII)*, p. 29; Harris, pp. 16, 31; Lincoln, p. 102; Bultmann, pp. 46, 48. The frame and the realization at 13:1 are held provisionally, pending the Prologue's next movement.
+[^reach]: Barth, *Witness to the Word*, p. 33; Westcott, pp. 2, 8; Brown, *John (I–XII)*, p. 29; Harris, pp. 16, 31; Lincoln, p. 102; Bultmann, pp. 46, 48. The frame and the realization at 13:1 are held provisionally: the frame as this commentary's own reading, assessed at the Prologue's next movement and not raised; the realization at 13:1 as a reading that passes, at its present strength, to the Volume Summary and Conclusion.
 
 [^loci]: Calvin, vol. 1, pp. 35–44, read directly at every verse. The developments are set out at [the world and its Maker](/commentary/john/1-6-to-13/17-world-and-its-maker/), [his own](/commentary/john/1-6-to-13/18-israel-first-not-only/), [the right that carries its effect](/commentary/john/1-6-to-13/19-right-that-carries-effect/), [the Word gives and God begets](/commentary/john/1-6-to-13/20-word-gives-god-begets/), and [the advent told in retrospect](/commentary/john/1-6-to-13/21-advent-in-retrospect/).
