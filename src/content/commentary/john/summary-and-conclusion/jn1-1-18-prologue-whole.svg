@@ -1,0 +1,83 @@
+<svg viewBox="0 0 1440 960" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pwTitle pwDesc" preserveAspectRatio="xMidYMid meet">
+<title id="pwTitle">The Prologue whole: three movements in progression, framed, opening onto the reader's day, and centred at 1:14.</title>
+<desc id="pwDesc">The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18, left to right, with no concentric design. Above, the frame: solid arcs from verse 1 and verse 3 to verse 18; an arc from verse 1 to verse 14, the hinge; and a dashed arc from verse 4 to verse 14, held provisionally. At verse 14 the centre is marked, the climax and the decisive turning point; verse 18 is the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14, the last decisive. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day.</desc>
+<style>
+    /* --- family theming interface: light page renders from in-file fallbacks;
+           dark slide renders when the host sets color / --color-gold / --color-meta / --color-goldtext --- */
+    .gk    { font-family:'SBL BibLit','Cardo','Gentium Plus','Charis SIL','Source Serif 4',Georgia,serif; fill:currentColor; }
+    .gkd   { font-family:'SBL BibLit','Cardo','Gentium Plus','Charis SIL','Source Serif 4',Georgia,serif; fill:var(--color-meta,#6b6b6b); }
+    .ink   { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:currentColor; }
+    .inkb  { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:currentColor; font-weight:600; }
+    .desc  { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:currentColor; font-style:italic; }
+    .lbl   { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:var(--color-meta,#6b6b6b); }
+    .note  { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:var(--color-meta,#6b6b6b); font-style:italic; }
+    .tab   { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:var(--color-meta,#6b6b6b); letter-spacing:2px; }
+    .glab  { font-family:'Source Serif 4','EB Garamond',Georgia,'Times New Roman',serif; fill:var(--color-goldtext,#8a6608); font-style:italic; }
+
+    .panel { fill:none; stroke:currentColor; stroke-width:1.6; }
+    .hl    { fill:none; stroke:var(--color-gold,#b8860b); stroke-width:3.4; }
+    .rule  { stroke:var(--color-gold,#b8860b); stroke-width:2.4; fill:none; stroke-linecap:round; }
+    .spine { stroke:var(--color-gold,#b8860b); stroke-width:2.6; fill:none; stroke-linejoin:round; stroke-linecap:round; }
+    .arcS  { stroke:var(--color-gold,#b8860b); stroke-width:2.6; fill:none; stroke-linecap:round; }
+    .arcP  { stroke:var(--color-gold,#b8860b); stroke-width:2.2; fill:none; stroke-linecap:round; stroke-dasharray:7 6; opacity:0.6; }
+    .node  { fill:var(--color-gold,#b8860b); }
+    .noded { fill:var(--color-meta,#6b6b6b); }
+    .pring { fill:none; stroke:var(--color-gold,#b8860b); stroke-width:2; opacity:0.6; }
+    .brk   { stroke:var(--color-meta,#6b6b6b); stroke-width:1; fill:none; }
+  </style>
+<text x="720" y="46" class="ink" text-anchor="middle" font-size="34">The Prologue Whole</text>
+<text x="720" y="80" class="lbl" text-anchor="middle" font-size="21">John 1:1–18 in three movements · framed · opening onto the reader&#x27;s day · centred at 1:14</text>
+<rect x="70" y="470" width="410" height="112" rx="3" class="panel"/>
+<text x="275.0" y="500" class="tab" text-anchor="middle" font-size="21">FIRST MOVEMENT</text>
+<text x="275.0" y="536" class="ink" text-anchor="middle" font-size="28">1:1–5</text>
+<text x="275.0" y="568" class="desc" text-anchor="middle" font-size="22">the Word in the beginning</text>
+<rect x="505" y="470" width="385" height="112" rx="3" class="panel"/>
+<text x="697.5" y="500" class="tab" text-anchor="middle" font-size="21">SECOND MOVEMENT</text>
+<text x="697.5" y="536" class="ink" text-anchor="middle" font-size="28">1:6–13</text>
+<text x="697.5" y="568" class="desc" text-anchor="middle" font-size="22">the light coming, received</text>
+<rect x="915" y="470" width="455" height="112" rx="3" class="panel"/>
+<text x="1142.5" y="500" class="tab" text-anchor="middle" font-size="21">THIRD MOVEMENT</text>
+<text x="1142.5" y="536" class="ink" text-anchor="middle" font-size="28">1:14–18</text>
+<text x="1142.5" y="568" class="desc" text-anchor="middle" font-size="22">the Word become flesh</text>
+<path d="M110,470 C110,40 1330,40 1330,470" class="arcS"/>
+<text x="720.0" y="135.5" class="lbl" text-anchor="middle" font-size="21">v. 1 / v. 18 — with God · in the bosom of the Father</text>
+<path d="M235,470 C235,140 1330,140 1330,470" class="arcS"/>
+<text x="782.5" y="210.5" class="lbl" text-anchor="middle" font-size="21">v. 3 / v. 18 — the maker of all makes the Father known</text>
+<path d="M110,470 C110,235 950,235 950,470" class="arcS"/>
+<text x="520" y="330" class="lbl" text-anchor="middle" font-size="21">v. 1 / v. 14 — the hinge</text>
+<path d="M330,470 C330,340 950,340 950,470" class="arcP"/>
+<text x="640" y="418" class="note" text-anchor="middle" font-size="21">v. 4 / v. 14 — provisional</text>
+<circle cx="110" cy="470" r="6" class="node"/>
+<circle cx="235" cy="470" r="6" class="node"/>
+<circle cx="330" cy="470" r="6" class="node"/>
+<circle cx="950" cy="470" r="6" class="node"/>
+<circle cx="1330" cy="470" r="6" class="node"/>
+<circle cx="950" cy="526.0" r="0" class="node"/>
+<text x="962" y="618" class="glab" text-anchor="start" font-size="21">v. 14 · the centre: climax and decisive turn</text>
+<text x="1330" y="618" class="lbl" text-anchor="middle" font-size="21"></text>
+<text x="1355" y="456" class="lbl" text-anchor="middle" font-size="21"></text>
+<text x="1324" y="650" class="lbl" text-anchor="end" font-size="21">v. 18 · the summit</text>
+<path d="M70,702 L1385,702" class="spine"/>
+<path d="M1385,694 L1400,702 L1385,710" class="node"/>
+<text x="70" y="688" class="note" text-anchor="start" font-size="21">the tense-spine: turns into time at each ἐγένετο</text>
+<line x1="235" y1="688" x2="235" y2="716" class="rule"/>
+<text x="235" y="744" text-anchor="middle" font-size="22"><tspan class="gk">ἐγένετο</tspan><tspan class="lbl"> · v. 3</tspan></text>
+<line x1="545" y1="688" x2="545" y2="716" class="rule"/>
+<text x="545" y="744" text-anchor="middle" font-size="22"><tspan class="gk">ἐγένετο</tspan><tspan class="lbl"> · v. 6</tspan></text>
+<line x1="950" y1="688" x2="950" y2="716" class="hl"/>
+<text x="950" y="744" text-anchor="middle" font-size="22"><tspan class="gk">ἐγένετο</tspan><tspan class="inkb"> · v. 14 · decisive</tspan></text>
+<text x="70" y="790" class="note" text-anchor="start" font-size="21">opening onto the reader&#x27;s day</text>
+<circle cx="430" cy="820" r="9" class="pring"/>
+<text x="430" y="856" class="lbl" text-anchor="middle" font-size="21">v. 5</text>
+<text x="430" y="884" text-anchor="middle" font-size="22" class="gk">φαίνει</text>
+<circle cx="625" cy="820" r="9" class="pring"/>
+<text x="625" y="856" class="lbl" text-anchor="middle" font-size="21">v. 9</text>
+<text x="625" y="884" text-anchor="middle" font-size="22" class="gk">φωτίζει</text>
+<circle cx="815" cy="820" r="9" class="node"/>
+<text x="815" y="856" class="lbl" text-anchor="middle" font-size="21">v. 12</text>
+<text x="815" y="884" text-anchor="middle" font-size="22" class="gk">τοῖς πιστεύουσιν</text>
+<circle cx="1080" cy="820" r="9" class="node"/>
+<text x="1080" y="856" class="lbl" text-anchor="middle" font-size="21">v. 15</text>
+<text x="1080" y="884" text-anchor="middle" font-size="22" class="gk">μαρτυρεῖ</text>
+<text x="720" y="928" class="lbl" text-anchor="middle" font-size="21">○ a present reaching back to creation     ● the reader&#x27;s own day</text>
+</svg>
