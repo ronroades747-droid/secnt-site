@@ -2,7 +2,7 @@
 title: "Theology: The Architectural Pivot at v. 3"
 description: "Locus Five (the integrative Locus): the doctrinal articulation of what the v. 3 → v. 4 architectural pivot theologically carries, integrating Loci One through Four."
 date: 2026-07-15
-revised: 2026-08-26
+revised: 2026-12-08
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -50,6 +50,8 @@ This develops the architectural frame the earlier section drew; it does not repe
 ## The register of the claim
 
 The pivot is read at two registers, held deliberately apart. Taken as it operates here — the perfect ὃ γέγονεν bridging the creation that came to be to the life that is in him — the reading is the field's settled judgment, carried from [the exegesis of the pivot](/commentary/john/1-1-to-3/13-creational-pivot/) and not reopened in the theology. What would unsettle it is narrow and named there: a reopening of the punctuation on which the perfect's place in the temporal spine depends, and that is settled. Taken as the wider claim — that verse 3 is the architecturally pivotal verse of the Prologue, the fulcrum on which the whole unit turns from eternal being to created becoming — the reading is held with confidence but provisionally. That claim reaches beyond this passage to the shape of the Prologue as a whole and to the cumulative, cross-passage evidence a full argument for it would require; the grounding this hinge supplies is real, but the broader reading is not thereby closed, and it stands open under the commentary's standing discipline of revision until the wider engagement is done.[^register] The two are not confused: the pivot at this point of the text is settled; the Prologue-wide architecture it grounds is supported and still under way.
+
+*Added 8 December 2026.* The wider claim held open here has since been answered, at [the Prologue's centre](/commentary/john/summary-and-conclusion/#the-centre) in the volume's Summary and Conclusion. The Prologue turns from the eternal into the temporal at each ἐγένετο of its spine, at verses 3, 6 and 14, and its decisive turn and its climax fall at verse 14. The turn at verse 3 to verse 4 is the first of those turns. The claim that verse 3 is the fulcrum of the whole Prologue is not carried forward. The pivot at this point of the text stands as settled above.
 
 With the pivot the unit's theology closes and stands as one confession. The Word who eternally was, in personal communion with God, himself God by nature, is the agent through whom all things came to be — and the One in whom what has come to be has its life. The architecture fixed the Christology before a word of the earthly ministry was told; the exegesis established, clause by clause, what the unit predicates of that One; and these developments confessed what those resolutions teach the church to say of him. What the life in the Word is, and how it becomes the light that shines in the darkness, the Gospel takes up at verse 4 — the threshold at which this unit closes and the next begins.
 
