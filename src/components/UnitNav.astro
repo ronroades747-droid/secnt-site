@@ -40,7 +40,8 @@ if (landing && isVisible(landing)) {
   add(SEGMENT_OF['unit-landing'], {
     id: landing.id,
     url: commentaryUrl(landing.id),
-    label: 'Introduction',
+    // A volume bibliography is its own one page, not a unit's introduction.
+    label: landing.data.sectionType === 'bibliography' ? 'Bibliography' : 'Introduction',
   });
 }
 for (const s of sections) {
