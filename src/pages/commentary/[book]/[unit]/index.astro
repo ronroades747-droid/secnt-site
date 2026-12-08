@@ -31,7 +31,7 @@ import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, c
 
 export async function getStaticPaths() {
   const landings = (await getCollection('commentary'))
-    .filter((e) => e.data.sectionType === 'unit-landing' && isVisible(e));
+    .filter((e) => (e.data.sectionType === 'unit-landing' || e.data.sectionType === 'bibliography') && isVisible(e));
   const lectures = await getCollection('lectures');
   const cards = await getCollection('cards');
   return landings.map((entry) => {

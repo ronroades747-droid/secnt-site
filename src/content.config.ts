@@ -55,6 +55,10 @@ const sectionType = z.enum([
   'theology',
   'engagement',
   'pastoral',
+  // A volume's bibliography (corpus Development Plan decision 7, the Editor's
+  // rulings of 8 Dec 2026): one page after the closing unit, rendered by the
+  // unit route and reached from the volume Contents, never a section.
+  'bibliography',
 ]);
 
 // SPDX license identifier. Locked as an enum to prevent silent drift (the

@@ -175,5 +175,7 @@ export const asDiagrams = (
 // the whole volume's range, so a chapter/verse sort would place it first; every
 // unit ordering puts it last instead. 1 for the closing unit, else 0.
 export function closingRank(id: string): number {
+  // The volume bibliography follows the closing unit (the Editor, 8 Dec 2026).
+  if (id.endsWith('/bibliography')) return 2;
   return id.endsWith('/summary-and-conclusion') || id.includes('/summary-and-conclusion/') ? 1 : 0;
 }

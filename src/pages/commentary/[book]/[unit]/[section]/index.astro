@@ -17,7 +17,7 @@ import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, c
 
 export async function getStaticPaths() {
   const sections = (await getCollection('commentary'))
-    .filter((e) => e.data.sectionType !== 'unit-landing' && isVisible(e));
+    .filter((e) => e.data.sectionType !== 'unit-landing' && e.data.sectionType !== 'bibliography' && isVisible(e));
   const lectures = await getCollection('lectures');
   // The section's quotation cards, found from the collection by their
   // `section` reference (corpus Loop Rev 36), never from a list kept by hand.

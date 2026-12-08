@@ -36,7 +36,7 @@ const { Content } = await render(entry);
 // `outline` field on the volume frontmatter.)
 const VOLUME_OUTLINE: Record<
   string,
-  { passageRef: string; chapter: number; verseStart: number; title?: string; blurb?: string }[]
+  { passageRef: string; chapter: number; verseStart: number; title?: string; blurb?: string; entryId?: string; rowLabel?: string }[]
 > = {
   john: [
     { passageRef: '1:1\u20133', chapter: 1, verseStart: 1 },
@@ -47,6 +47,10 @@ const VOLUME_OUTLINE: Record<
     // analogue §III.2–3, 8 Dec 2026): last on the Contents by ruling, so the
     // outline's order, not the verse sort, places it.
     { passageRef: '1:1\u201318', chapter: 1, verseStart: 1, title: 'The Prologue Whole: Summary and Conclusion' },
+    // The volume bibliography (corpus Development Plan decision 7; the Editor's
+    // rulings of 8 Dec 2026): last, after the closing unit. Not a unit landing,
+    // so it is named by its entry id and shown as one row.
+    { passageRef: '1:1\u201318', chapter: 1, verseStart: 1, title: 'Bibliography', entryId: 'john/bibliography', rowLabel: 'Works consulted' },
   ],
 };
 
@@ -108,6 +112,21 @@ const outline = VOLUME_OUTLINE[entry.data.book] ?? [];
 const groups: Group[] = [];
 const usedRefs = new Set<string>();
 for (const o of outline) {
+  if (o.entryId) {
+    const page = allCommentary.find((e) => e.id === o.entryId && isVisible(e));
+    if (page) {
+      groups.push({
+        forthcoming: false,
+        passageRef: page.data.passageRef,
+        title: page.data.title,
+        landingUrl: commentaryUrl(page.id),
+        rows: [{ label: o.rowLabel ?? page.data.title, pageUrl: commentaryUrl(page.id) }],
+        chapter: page.data.chapter,
+        verseStart: page.data.verseStart ?? 0,
+      });
+    }
+    continue;
+  }
   const u = byRef.get(o.passageRef);
   if (u) {
     groups.push(buildGroup(u));
@@ -124,6 +143,7 @@ for (const o of outline) {
     });
   }
 }
+const outlineGroupCount = groups.length;
 // Defensive: any published unit not named in the outline (a passage beyond the
 // Prologue) is appended so a real unit is never hidden by an unextended list.
 for (const u of realUnits) {
@@ -132,7 +152,7 @@ for (const u of realUnits) {
 // The outline's own order governs the groups it names (the closing unit is
 // listed last and covers the whole range, so a verse sort would misplace it).
 // Units beyond the outline are verse-sorted and follow it.
-const outlineCount = outline.length;
+const outlineCount = outlineGroupCount;
 const extras = groups.slice(outlineCount).sort((a, b) => a.chapter - b.chapter || a.verseStart - b.verseStart);
 groups.splice(outlineCount, extras.length, ...extras);
 
