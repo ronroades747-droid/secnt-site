@@ -13,6 +13,11 @@ license: CC-BY-4.0
 hasLecture: true
 passageComplete: false
 draft: false
+diagram:
+  src: ./jn1-1-18-prologue-whole.svg
+  alt: "The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18. Arcs above join verse 1 and verse 3 to verse 18, and verse 1 to verse 14, the hinge; a dashed arc joins verse 4 to verse 14, held provisionally. Verse 14 is marked as the centre, the climax and the decisive turn, and verse 18 as the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day."
+  caption: "The Prologue whole: three movements in progression, framed so that the end answers the beginning, opening onto the reader's day in every part, and centred on the Word become flesh at 1:14."
+  position: anchor
 ---
 
 The commentary has read the Prologue of John in four units: [the Word in the beginning](/commentary/john/1-1-to-3/) (1:1–3), [the life that was the light](/commentary/john/1-4-to-5/) (1:4–5), [the light coming into the world and received](/commentary/john/1-6-to-13/) (1:6–13), and [the Word become flesh](/commentary/john/1-14-to-18/) (1:14–18). This unit is written after them. It reads nothing in them afresh. It gathers what they settled into one account of the Prologue, and it concludes.
@@ -124,6 +129,8 @@ Whether the Prologue has a centre depends on what "centre" means. The midpoint o
 
 Read together, the positions give the Prologue one shape. It is a movement in three parts that opens onto the reader's present in every part. It answers its beginning twice: at its centre, where the Word who *was* God *became* flesh, and at its close, where the only Son, himself God, is in the bosom of the Father and has made him known. And it turns into time more than once before it turns decisively at verse 14. Each part of that sentence is held at its own confidence, as set out above, and saying them together raises none of them.
 
+<!-- diagram -->
+
 ## Held and Surveyed
 
 These questions are reported, not decided. Each is labelled as held or as surveyed.
@@ -202,7 +209,7 @@ The Prologue is composed, and it can be taught whole as it was composed. Each un
 
 **Then the centre.** Everything before verse 14 prepares it: *and the Word became flesh*. The one who was with God and was God came to be what he was not, and remained who he was. He dwelt among us, and those who saw him beheld his glory. Here the Prologue reaches its height and turns into history. The teacher can tell a congregation that this is the place the whole passage was built to arrive at.
 
-**Then the close.** From his fullness we have all received, grace in place of grace. The law was given through Moses, and the grace and the truth came through Jesus Christ. And no one has ever seen God, but the only Son, himself God, who is at the Father's side, has made him known. The end answers the beginning. The Word who was with God is the Son at the Father's side, and the one through whom all things were made is the one who has made the Father known.
+**Then the close.** From his fullness we have all received, grace in place of grace. The law was given through Moses, and the grace and the truth came through Jesus Christ. And no one has ever seen God, but the only Son, himself God, who is in the bosom of the Father, has made him known. The end answers the beginning. The Word who was with God is the Son in the bosom of the Father, and the one through whom all things were made is the one who has made the Father known.
 
 **Where the hearer stands.** In every movement the Prologue opens onto the hearer's own day: the light *shines*, the true light *enlightens*, there are those who *believe*, and John *bears witness* still. The evangelist tells a life already lived, from its far side, and he leaves the door open in each part. That is a word a congregation can be given whole. The light still shines and has not been overcome. The witness still sounds. The right to become God's children is given to those who believe. And the God no one has seen has been made known in his Son.
 
