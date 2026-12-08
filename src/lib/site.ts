@@ -169,3 +169,11 @@ export type DiagramField = {
 export const asDiagrams = (
   d: DiagramField | DiagramField[] | undefined | null
 ): DiagramField[] => (d == null ? [] : Array.isArray(d) ? d : [d]);
+
+// The volume's closing unit (the Volume Summary and Conclusion; series slug
+// `summary-and-conclusion`, Cycle Plan analogue §III.2, 8 Dec 2026). It covers
+// the whole volume's range, so a chapter/verse sort would place it first; every
+// unit ordering puts it last instead. 1 for the closing unit, else 0.
+export function closingRank(id: string): number {
+  return id.endsWith('/summary-and-conclusion') || id.includes('/summary-and-conclusion/') ? 1 : 0;
+}

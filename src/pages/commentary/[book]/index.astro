@@ -43,6 +43,10 @@ const VOLUME_OUTLINE: Record<
     { passageRef: '1:4\u20135', chapter: 1, verseStart: 4 },
     { passageRef: '1:6\u201313', chapter: 1, verseStart: 6 },
     { passageRef: '1:14\u201318', chapter: 1, verseStart: 14 },
+    // The volume's closing unit (Volume Summary and Conclusion, Cycle Plan
+    // analogue §III.2–3, 8 Dec 2026): last on the Contents by ruling, so the
+    // outline's order, not the verse sort, places it.
+    { passageRef: '1:1\u201318', chapter: 1, verseStart: 1, title: 'The Prologue Whole: Summary and Conclusion' },
   ],
 };
 
@@ -125,7 +129,12 @@ for (const o of outline) {
 for (const u of realUnits) {
   if (!usedRefs.has(u.data.passageRef)) groups.push(buildGroup(u));
 }
-groups.sort((a, b) => a.chapter - b.chapter || a.verseStart - b.verseStart);
+// The outline's own order governs the groups it names (the closing unit is
+// listed last and covers the whole range, so a verse sort would misplace it).
+// Units beyond the outline are verse-sorted and follow it.
+const outlineCount = outline.length;
+const extras = groups.slice(outlineCount).sort((a, b) => a.chapter - b.chapter || a.verseStart - b.verseStart);
+groups.splice(outlineCount, extras.length, ...extras);
 
 const bookDisplay = entry.data.bookDisplay;
 ---

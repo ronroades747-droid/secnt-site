@@ -25,7 +25,7 @@
 // omitted and the Commentary panel takes the full width.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { SITE, commentaryUrl, articleUrl, formatDate, isVisible } from '../lib/site';
+import { SITE, commentaryUrl, articleUrl, formatDate, isVisible, closingRank } from '../lib/site';
 import { PODCAST } from '../../podcast/lib/episodes';
 
 const volumes = (await getCollection('volumes'))
@@ -38,6 +38,7 @@ const byReadingOrder = (
   a: (typeof allCommentary)[number],
   b: (typeof allCommentary)[number]
 ) =>
+  closingRank(a.id) - closingRank(b.id) ||
   a.data.chapter - b.data.chapter ||
   (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) ||
   a.data.sectionNumber - b.data.sectionNumber;
