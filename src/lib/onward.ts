@@ -8,7 +8,7 @@
 // A draft is never linked, and a version page (the `versions` collection) is
 // never read here at all, so neither can enter any onward link.
 import { getCollection } from 'astro:content';
-import { commentaryUrl, articleUrl, volumeUrl, isVisible } from './site';
+import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank } from './site';
 
 type Entry = any; // a commentary entry
 
@@ -61,6 +61,7 @@ async function volumes() {
       .filter((e) => e.data.sectionType === 'unit-landing' && e.data.book === book)
       .sort(
         (a, b) =>
+          closingRank(a.id) - closingRank(b.id) ||
           a.data.chapter - b.data.chapter ||
           (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) ||
           a.id.localeCompare(b.id)
