@@ -140,7 +140,7 @@ These questions are reported, not decided. Each is labelled as held or as survey
 
 **The question.** Houghton's textual commentary on the United Bible Societies' edition advises against the name this volume bears: "Even though UBS6 treats John 1:1–18 as a single unit, the division in manuscripts is less clear and it is advisable not to describe this section as a 'prologue'."[^houghton] For the manuscript datum he refers to a study by P. J. Williams, which the commentary knows only through his note. He adds that "it is also possible to argue" that the Baptist's speech, which begins at verse 15, "could extend as far as the end of 1:18", though translations customarily end it at verse 15.
 
-**The earlier voices.** The extended speech has an ancient advocate. Origen holds that the Baptist's testimony runs through verse 18, and against Heracleon, who gave verse 18 to the disciple, he defends that last verse as the Baptist's. He argues the speech unbroken again later in the same book: "It is very forced to suppose that the word of the Baptist is suddenly and unseasonably, as it were, broken off by the word of the disciple."[^origen] Barth reports that the early church had "no doubt that the Baptist's statement included vv. 15–18, so that the Baptist utters the final words of the prologue, which the new beginning in v. 19 fits in with so well that it is hard to see the break between prologue and Gospel". That sentence reports the early church's reading, but Barth then takes verses 16–18 as the Baptist's himself, with a qualification: "we have to take it with a pinch of salt when vv. 16–18 are called a continuation of the Baptist's address."[^barth113]
+**The earlier voices.** The extended speech has an ancient advocate. Origen holds that the Baptist's testimony runs through verse 18, and against Heracleon, who gave verse 18 to the disciple, he defends that last verse as the Baptist's. He argues the speech unbroken again later in the same book: "It is very forced to suppose that the word of the Baptist is suddenly and unseasonably, as it were, broken off by the word of the disciple."[^origen] Barth reports that the early church had "no doubt that the Baptist's statement included vv. 15–18, so that the Baptist utters the final words of the prologue, which the new beginning in v. 19 fits in with so well that it is hard to see the break between prologue and Gospel". That sentence reports the early church's reading, but Barth then takes verses 16–18 as the Baptist's himself, with a qualification: "we have to take it with a pinch of salt when vv. 16–18 are called a continuation of the Baptist's address."[^barth113] Among modern readers, Waetjen carries the Baptist's speech through verse 18: in his reading, "John's speech-event ends in his going behind the Logos and focusing on its Originator, God the Creator."[^waetjen]
 
 **The two-part division.** A related proposal divides the Prologue in two: a prologue proper at 1:1–5 and an account of the incarnation at 1:6–18. Westcott records it. Köstenberger adopts it, citing the scribal evidence for a 1:1–5 prologue, Williams among it: "I am inclined to follow the ancient evidence on this point and to regard 1:1–5 as the prologue."[^eec] On his own later page, however, 1:6–13 is one large parenthesis followed by a resumption at verse 14, so that the two parts already contain the three.
 
@@ -250,6 +250,8 @@ The Prologue is composed, and it can be taught whole as it was composed. Each un
 
 [^barth113]: Barth, *Witness to the Word*, pp. 112–113.
 
+[^waetjen]: Herman C. Waetjen, "Logos πρὸς τὸν θεόν and the Objectification of Truth in the Prologue of the Fourth Gospel," *Catholic Biblical Quarterly* 63 (2001), pp. 282–284; the words quoted at p. 284.
+
 [^eec]: Andreas J. Köstenberger, *John 1–21* (Evangelical Exegetical Commentary; Bellingham, WA: Logos, 2026), vol. 1, p. 43 and n. 2; the parenthesis, vol. 1, p. 66.
 
 [^westcott]: B. F. Westcott, *The Gospel according to St John* (London: John Murray, 1882), p. 16.
@@ -258,4 +260,4 @@ The Prologue is composed, and it can be taught whole as it was composed. Each un
 
 [^carson]: D. A. Carson, *The Gospel According to John*, Pillar New Testament Commentary (Grand Rapids: Eerdmans / Leicester: Apollos, 1991), p. 111.
 
-[^jeremias]: Joachim Jeremias, *Der Prolog des Johannesevangeliums (Johannes 1,1–18)* (Calwer Hefte 88; Stuttgart: Calwer, 1967), p. 15. The translation is the commentary's.
+[^jeremias]: Joachim Jeremias, *Der Prolog des Johannesevangeliums (Johannes 1,1–18)* (Calwer Hefte; Stuttgart: Calwer, 1967), p. 15. The translation is the commentary's.
