@@ -7,13 +7,16 @@
 // Canonical order: units in the order of the text (chapter, then first verse
 // of the unit landing), and within a unit the landing's lecture first, then
 // the section lectures by sectionNumber — the order of the commentary's own
-// contents page. Previous/Next run straight through the units (§3.1).
+// contents page. Previous/Next run straight through the units (§3.1). The
+// volume's closing unit (the Prologue Whole: Summary and Conclusion) covers
+// the whole range, so it would tie with the first unit on chapter and verse;
+// closingRank puts it last, as every other unit ordering on the site does.
 //
 // Visibility: a lecture is an episode when it and the commentary entry it
 // teaches are both visible by secnt.org's own gate (isVisible), so draft
 // staging works here exactly as it does there.
 import { getCollection } from 'astro:content';
-import { SITE, isVisible, normalizeId } from '../../src/lib/site';
+import { SITE, isVisible, normalizeId, closingRank } from '../../src/lib/site';
 
 export const PODCAST = {
   origin: 'https://podcast.secnt.org',
@@ -98,6 +101,7 @@ export async function getEpisodes() {
     .filter((c) => c.data.sectionType === 'unit-landing' && isVisible(c))
     .sort(
       (a, b) =>
+        closingRank(a.id) - closingRank(b.id) ||
         a.data.chapter - b.data.chapter ||
         (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) ||
         a.id.localeCompare(b.id)
