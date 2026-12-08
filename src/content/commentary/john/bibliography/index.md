@@ -51,7 +51,7 @@ Brown, Raymond E. *The Gospel according to John (XIII–XXI)*. Anchor Bible 29A.
 
 Bultmann, Rudolf. *The Gospel of John: A Commentary*. Translated by G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches. Philadelphia: Westminster, 1971.
 
-Calvin, John. *Commentary on the Gospel according to John*. Translated by William Pringle. 2 vols. [Edinburgh: Calvin Translation Society, 1847–1848].
+Calvin, John. *Commentary on the Gospel according to John*. Translated by William Pringle. 2 vols. Edinburgh: Calvin Translation Society, 1847.
 
 Carson, D. A. *The Gospel according to John*. Pillar New Testament Commentary. Grand Rapids: Eerdmans, 1991.
 
@@ -75,7 +75,7 @@ Ridderbos, Herman N. *The Gospel according to John: A Theological Commentary*. T
 
 Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. Herder's Theological Commentary on the New Testament. New York: Herder and Herder; London: Burns & Oates, 1968.
 
-Westcott, B. F. *The Gospel according to St. John: Introduction and Notes on the Authorized Version*. [London: John Murray, 1882].
+Westcott, B. F. *The Gospel according to St John: The Authorised Version, with Introduction and Notes*. London: John Murray, 1882.
 
 ## Monographs and Articles
 
@@ -99,7 +99,7 @@ Brown, Jeannine K. "Creation's Renewal in the Gospel of John." *Catholic Biblica
 
 Burney, C. F. *The Aramaic Origin of the Fourth Gospel*. Oxford: Clarendon Press, 1922.
 
-Calvin, John. *Institutes of the Christian Religion*. Translated by Henry Beveridge. Electronic edition.
+Calvin, John. *Institutes of the Christian Religion*. Translated by Henry Beveridge. 3 vols. Edinburgh: Calvin Translation Society, 1845–1846.
 
 Calvin, John. *Institutes of the Christian Religion: 1536 Edition*. Translated and annotated by Ford Lewis Battles. Rev. ed. Grand Rapids: Eerdmans, 1986.
 
