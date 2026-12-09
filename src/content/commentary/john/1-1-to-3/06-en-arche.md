@@ -2,7 +2,7 @@
 title: "Exegesis: Ἐν ἀρχῇ ἦν ὁ λόγος — The Word in the Beginning"
 description: "The opening clause of the Prologue: the Word's eternal ontology framed by the timeless-eternal ἦν and the temporal-anteriority register of ἐν ἀρχῇ."
 date: 2026-06-13
-revised: 2026-11-18
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -55,7 +55,7 @@ The two orders the verb establishes are the foundation the rest of v. 1 builds o
 
 [^locumtenens]: Karl Barth names the title's function with a single image: in the Prologue "the Word is a locum tenens" — a placeholder — for the one who later in the Gospel is called, especially, the Son, so that the title can be read before it is understood and its value solved in the person of Jesus Christ. *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr., Eugene, OR: Wipf and Stock, 2003), 74. The disappearance of ὁ λόγος as a title after 1:14 is the function completing itself.
 
-[^imperfect]: Murray J. Harris identifies the imperfect here as signifying timeless existence — "was already eternally existing" — and reads the Prologue's occurrences of ἐγένετο as constative aorists, each marking a coming-into-being at a point: *John*, Exegetical Guide to the Greek New Testament (Nashville: B&H Academic, 2015), 18 (cf. John F. McHugh, *A Critical and Exegetical Commentary on John 1–4*, International Critical Commentary [London: T&T Clark, 2009], 9, rendering ἦν "there existed"). Zerwick and Grosvenor parse ἦν as the imperfect of duration and note the fourfold ἦν as opposed to the ἐγένετο of v. 3: *A Grammatical Analysis of the Greek New Testament*, vol. 1, Gospels–Acts (Rome: Biblical Institute Press, 1974), 285. The contrast is the argument, not an accident of style.
+[^imperfect]: Murray J. Harris identifies the imperfect here as signifying timeless existence — "was already eternally existing" — and reads the Prologue's occurrences of ἐγένετο as constative aorists, each marking a coming-into-being at a point: *John*, Exegetical Guide to the Greek New Testament (Nashville: B&H Academic, 2015), 18 (cf. John F. McHugh, *A Critical and Exegetical Commentary on John 1–4*, International Critical Commentary [London: T&T Clark, 2009], 9, rendering ἦν "there existed"). Zerwick and Grosvenor parse ἦν as the imperfect of duration and note the fourfold ἦν as opposed to the ἐγένετο of v. 3: *A Grammatical Analysis of the Greek New Testament*, 5th rev. ed. (Rome: Editrice Pontificio Istituto Biblico, 1996), 285. The contrast is the argument, not an accident of style.
 
 [^eight]: The 8:58 parallel — ἐγὼ εἰμί set against Abraham's γενέσθαι, the same opposition of the two orders — is named independently by Carson, *Gospel according to John*, 114, and Schnackenburg, *Gospel according to St John*, 1:232, who reads the imperfect ἦν as expressing, from the believer's standpoint, what Christ says of himself at 8:58 in the timeless present (his n. 32). That the glory the Son had with the Father before the world existed (17:5) is the content of the ἦν is developed with the relational claim in the treatment of the Word's communion with God.
 

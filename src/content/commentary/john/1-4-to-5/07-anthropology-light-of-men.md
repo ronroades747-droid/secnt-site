@@ -2,7 +2,7 @@
 title: "Exegesis: Τὸ φῶς τῶν ἀνθρώπων — Anthropology, the Light of Men"
 description: "The second clause (1:4b): the life-light identification, the sense of φῶς, and the universal scope and plenary genitive of “the light of men.”"
 date: 2026-08-10
-revised: 2026-11-17
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -61,7 +61,7 @@ The anthropology tread thus lands as one teachable claim: the divine life the Wo
 
 [^israel]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 30, reading οἱ ἴδιοι at 1:11 as "his own people," the nation of Israel as a whole; Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), pp. 258–261, finding "no compelling reason" for the restriction and leaning to mankind, with Israel as representative. The split is real and is left standing here deliberately: it belongs to the reception question of 1:11, where this commentary will adjudicate it in the next unit. What is fixed on this page is only that the *scope* of 1:4b is not where that question is settled.
 
-[^calvin]: John Calvin, *Commentary on the Gospel according to John*, trans. William Pringle, 2 vols. (Edinburgh: Calvin Translation Society, 1847–1848), 1:31–32 and 1:38. At 1:4 (1:31–32) Calvin reads the light of men as the endowment of understanding with which humanity was created — men "were not created like the beasts, but having been endued with reason, they had obtained a higher rank" — an anthropological-categorical reading, not a soteriological restriction; at 1:9 (1:38) he rejects the restrictive reading explicitly: from this light "the rays are diffused over all mankind," and "There is no man, therefore, whom some perception of the eternal light does not reach." The commentary's point in citing him is precise: the restricted reading is sometimes attributed to the Reformed tradition with Calvin as its supposed anchor, and Calvin, read directly, declines the role.
+[^calvin]: John Calvin, *Commentary on the Gospel according to John*, trans. William Pringle, 2 vols. (Edinburgh: Calvin Translation Society, 1847), 1:31–32 and 1:38. At 1:4 (1:31–32) Calvin reads the light of men as the endowment of understanding with which humanity was created — men "were not created like the beasts, but having been endued with reason, they had obtained a higher rank" — an anthropological-categorical reading, not a soteriological restriction; at 1:9 (1:38) he rejects the restrictive reading explicitly: from this light "the rays are diffused over all mankind," and "There is no man, therefore, whom some perception of the eternal light does not reach." The commentary's point in citing him is precise: the restricted reading is sometimes attributed to the Reformed tradition with Calvin as its supposed anchor, and Calvin, read directly, declines the role.
 
 [^faces]: The objective face: McHugh, *John 1–4*, pp. 10–17 — the *par-excellence* light is the unique source of light *for* humankind, the recipient toward whom it is turned. The possessive face: Westcott, *St. John*, p. 4 — "Man as made in the image of God stood in a special relation to the Word"; Calvin on 1:4, CTS 1:31–32 (the endowment of reason that sets humanity above the beasts); Harris, *John* (EGGNT), p. 23 — the light as the divine image, tied to Gen 1:27.
 
