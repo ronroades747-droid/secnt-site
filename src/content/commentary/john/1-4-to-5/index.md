@@ -2,7 +2,7 @@
 title: "The Light Shines in the Darkness"
 description: "John 1:4–5 — the close of the Prologue’s first movement: the life in the Word, the light of men, the light shining in the darkness, and the darkness’s failure to overcome it."
 date: 2026-07-21
-revised: 2026-12-07
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -83,7 +83,7 @@ Four disciplines govern the composition. The first is *final-form composition*: 
 
 [^genesis]: On the christological transposition of Genesis 1:1–5 as a sustained structural feature of the unit, Carlos Raúl Sosa Siliezar, *Creation Imagery in the Gospel of John* (Library of New Testament Studies 546; T&T Clark, 2015); see also M. J. J. Menken on the Genesis echo (p. 90) and Elaine Pagels, "Exegesis of Genesis 1 in the Gospels of Thomas and John," *Journal of Biblical Literature* 118 (1999), at p. 489.
 
-[^rhythmical]: The "rhythmical prose" verdict is the mainstream of recent interpreters: Leon Morris, *The Gospel according to John*, rev. ed. (NICNT; Eerdmans, 1995), pp. 63–64; C. K. Barrett, *The Gospel according to St John*, 2nd ed. (Westminster, 1978), pp. 149–151; Carson, *John*, pp. 112–113. The reading is *deliberate composition, not deliberate verse* — elevated prose read as the evangelist's final-form work, not a reconstructed hymn.
+[^rhythmical]: The "rhythmical prose" verdict is the mainstream of recent interpreters: Leon Morris, *The Gospel according to John*, rev. ed. (NICNT; Eerdmans, 1995), pp. 63–64; C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), pp. 149–151; Carson, *John*, pp. 112–113. The reading is *deliberate composition, not deliberate verse* — elevated prose read as the evangelist's final-form work, not a reconstructed hymn.
 
 [^katelaben]: The aorist οὐ κατέλαβεν is read both-and — the darkness neither *comprehended* nor *overcame* the light, the "comprehend" sense foregrounded and the "overcome" sense real; the later summons of 12:35 confirms the "overcome" register. Treated in full in the commentary's [soteriology](/commentary/john/1-4-to-5/09-soteriology-not-overcome/) of 1:5b.
 

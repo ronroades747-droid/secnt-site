@@ -2,7 +2,7 @@
 title: "The Word in the Beginning"
 description: "John 1:1–3 — the Prologue's opening movement: the Word's eternal ontology, the Word's relation to God, the Word's full deity, and the Word's creational agency, with the v. 3 → v. 4 architectural pivot."
 date: 2026-06-06
-revised: 2026-12-07
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -126,7 +126,7 @@ Brown, *The Gospel according to John I–XII* (Anchor Bible, Doubleday, 1966), s
 
 McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary, T&T Clark, 2009), supplies the most recent ICC-grade engagement on the unit's grammar and exegesis. McHugh on the v. 1 / v. 18 *kolpos*-bracket is load-bearing in the foyer-bracket pattern; McHugh on the macro-tense pattern's structural-classification function is load-bearing in the macro-tense spine.
 
-Barrett, *The Gospel according to St. John* (2nd ed., Westminster, 1978), supplies primary-text Tier 1 engagement on the v. 1 / v. 18 bracket and on the unit's exegetical decisions; engaged in the foyer-bracket pattern and at clause-level resolutions in the exegesis.
+Barrett, *The Gospel according to St John* (2nd ed., SPCK, 1978), supplies primary-text Tier 1 engagement on the v. 1 / v. 18 bracket and on the unit's exegetical decisions; engaged in the foyer-bracket pattern and at clause-level resolutions in the exegesis.
 
 Westcott, *The Gospel according to St. John* (Murray, 1882), supplies the historically-foundational Tier 1 engagement on the v. 1 / v. 18 bracket; engaged in the foyer-bracket pattern alongside Schnackenburg, McHugh, Brown, and Barrett as the fifth tradition in the multi-tradition convergence on the *kolpos*-bracket pattern.
 
