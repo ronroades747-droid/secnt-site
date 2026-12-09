@@ -2,7 +2,7 @@
 title: "The Word Became Flesh"
 description: "The Prologue’s third and last movement. The Word who was with God became flesh and dwelt among us, and we beheld his glory, … full of grace and truth. John bears witness still: the one who came after him ranks before him, because he was before him. From his fullness we have all received — grace in place of grace. For the law was given through Moses; the grace and the truth came to be through Jesus Christ. No one has ever seen God. The only Son, himself God, who is in the bosom of the Father — he has made him known. One composed movement in three parts — the confession (1:14), the witness (1:15), the ground and the declaration (1:16–18) — told in retrospect from a completed life, and closing the Prologue’s frame where it began, with God."
 date: 2026-11-03
-revised: 2026-12-01
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -196,7 +196,7 @@ The editions were checked at first hand. The Nestle-Aland edition, text and appa
 - Abbott's *Johannine Grammar*, for the three ὅτι and the connectives of verses 16–18;
 - Robertson, at the highest register at verse 16 and at the reference register elsewhere, and Harner, at the reference register.
 
-Moulton stays reached through others' citation, not yet in the corpus, and his reports are recorded where they conflict.[^grammar]
+Moulton, first reached through others' citation, has since been read at the pages that bear on verses 15 and 18.[^grammar]
 
 **The recorded silences.** They are load-bearing, and they were tested at the source before they were asserted. Two classes are distinct.
 - **Silences that hold.** These are confirmed at the source. Among them: Metzger and Houghton carry no unit at 1:14, 1:15, 1:16 or 1:17; the Nestle-Aland edition prints no punctuation unit at 1:15–16; Colwell, Menken, Dyer and Walker are silent at the unit's loci; Harner is silent at 1:17 and 1:18, having treated 1:14; and Nolland is silent by citation, his allusion to verse 14 engaged at the unit's architecture. Among the summit's load-bearing negatives, no source in the sweep presses origin into μονογενής at 1:18 except Robertson and Gordley's unargued translation.[^silences]

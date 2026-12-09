@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The substantive engagement with the literature that shaped the cycle’s resolutions."
 date: 2026-08-27
-revised: 2026-11-18
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -69,19 +69,19 @@ The reader who wishes to follow any of these resolutions further will find, on t
 
 ## Works Consulted
 
-Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906.
+Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906. Repr., Farnborough: Gregg International, 1968.
 
 Barrett, C. K. *The Gospel according to St John: An Introduction with Commentary and Notes on the Greek Text*. 2nd ed. London: SPCK, 1978.
 
-Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. Grand Rapids: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
+Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. [Grand Rapids]: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
 
-Bavinck, Herman. *Reformed Dogmatics*. Vol. 2, *God and Creation*. Edited by John Bolt. Translated by John Vriend. Grand Rapids: Baker Academic, 2004.
+Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Translated by John Vriend. 4 vols. Grand Rapids: Baker Academic, 2003–2008.
 
 Boyarin, Daniel. "The Gospel of the Memra: Jewish Binitarianism and the Prologue to John." *Harvard Theological Review* 94, no. 3 (2001): 243–284.
 
-Brooks, James A. *The New Testament Text of Gregory of Nyssa*. New Testament in the Greek Fathers 2. Atlanta: Scholars Press, 1991.
+Brooks, James A. *The New Testament Text of Gregory of Nyssa*. The New Testament in the Greek Fathers 2. Atlanta: Scholars Press, 1991.
 
-Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. Garden City, NY: Doubleday, 1966.
+Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. [Garden City, NY]: Doubleday, 1966. Repr., New Haven: Yale University Press, 2008.
 
 Bultmann, Rudolf. *The Gospel of John: A Commentary*. Translated by G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches. Philadelphia: Westminster, 1971.
 
@@ -93,9 +93,9 @@ Dodd, C. H. *The Interpretation of the Fourth Gospel*. Cambridge: Cambridge Univ
 
 Elowsky, Joel C., ed. *John 1–10*. Ancient Christian Commentary on Scripture: New Testament IVa. Downers Grove, IL: InterVarsity Press, 2006.
 
-Gordley, Matthew E. "The Johannine Prologue and Jewish Didactic Hymn Traditions." *Journal of Biblical Literature* 128, no. 4 (2009): 781–802.
+Gordley, Matthew. "The Johannine Prologue and Jewish Didactic Hymn Traditions: A New Case for Reading the Prologue as a Hymn." *Journal of Biblical Literature* 128, no. 4 (2009): 781–802.
 
-Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. Nashville: B&H Academic, 2015.
+Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. [Nashville]: B&H Academic, 2015.
 
 Houghton, H. A. G. *A Textual Commentary on the Greek New Testament: A Companion to the Sixth Edition of the United Bible Societies' Greek New Testament*. Stuttgart: Deutsche Bibelgesellschaft, 2025.
 
@@ -103,9 +103,9 @@ Keener, Craig S. *The Gospel of John: A Commentary*. 2 vols. Grand Rapids: Baker
 
 Koester, Craig R. *Symbolism in the Fourth Gospel: Meaning, Mystery, Community*. 2nd ed. Minneapolis: Fortress, 2003.
 
-Lincoln, Andrew T. *The Gospel according to Saint John*. Black's New Testament Commentaries. London: Continuum, 2005.
+Lincoln, Andrew T. *The Gospel according to Saint John*. Black's New Testament Commentaries 4. London: Continuum, 2005. Repr., Peabody, MA: Hendrickson, 2006.
 
-McHugh, John F. *A Critical and Exegetical Commentary on John 1–4*. International Critical Commentary. London: T&T Clark, 2009.
+McHugh, John F. *A Critical and Exegetical Commentary on John 1–4*. Edited by Graham N. Stanton. International Critical Commentary. London: T&T Clark, 2009.
 
 Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
 
@@ -121,15 +121,15 @@ Origen. *Commentary on the Gospel according to John, Books 1–10*. Translated b
 
 Pagels, Elaine H. "Exegesis of Genesis 1 in the Gospels of Thomas and John." *Journal of Biblical Literature* 118, no. 3 (1999): 477–496.
 
-Ridderbos, Herman. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
+Ridderbos, Herman N. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
 
 Ridderbos, Herman. "The Structure and Scope of the Prologue to the Gospel of John." *Novum Testamentum* 8, no. 2/4 (1966): 180–201.
 
 Roades, Ronald E. "The Text of the Gospel of John in the Writings of Gregory of Nyssa." MA thesis, Wheaton College, 1974.
 
-Robertson, A. T. *Word Pictures in the New Testament*. Vol. 5. Nashville: Broadman, 1932.
+Robertson, Archibald Thomas. *Word Pictures in the New Testament*. Vol. 5. Nashville: Broadman, 1932.
 
-Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. New York: Herder and Herder, 1968.
+Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. Herder's Theological Commentary on the New Testament. New York: Herder and Herder; London: Burns & Oates, 1968.
 
 Sosa Siliezar, Carlos Raúl. *Creation Imagery in the Gospel of John*. Library of New Testament Studies 546. London: Bloomsbury T&T Clark, 2015.
 
@@ -139,9 +139,9 @@ Waetjen, Herman C. "Logos πρὸς τὸν θεόν and the Objectification of 
 
 Wallace, Daniel B. *Greek Grammar beyond the Basics: An Exegetical Syntax of the New Testament*. Grand Rapids: Zondervan, 1996.
 
-Westcott, B. F. *The Gospel according to St. John: Introduction and Notes on the Authorized Version*. London: John Murray, 1882.
+Westcott, B. F. *The Gospel according to St John: The Authorised Version, with Introduction and Notes*. London: John Murray, 1882.
 
-Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. Vol. 1, *Gospels–Acts*. Rome: Biblical Institute Press, 1974.
+Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. 5th rev. ed. Rome: Editrice Pontificio Istituto Biblico, 1996.
 
 [^schnackenburg]: Schnackenburg, *The Gospel according to St John* I; primary-text Tier 1, engaged across the unit — the ζωή-question and the sense of φῶς within the Prologue chapter; the survey of the strophe analyses at pp. 224–229; and the κατέλαβεν adjudication at pp. 245–249, where the "grasp" reading is preferred and equated with the οὐκ ἔγνω of verse 10 and the οὐ παρέλαβον of verse 11.
 
