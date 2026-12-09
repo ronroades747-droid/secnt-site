@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The cycle's substantive engagement with the scholarly literature that has shaped its resolutions, with engagement-layer disclosure of the load-bearing modern Tier 1 sources."
 date: 2026-07-15
-revised: 2026-11-18
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -65,17 +65,17 @@ The reader who wishes to follow any of these resolutions further will find, on t
 
 ## Works Consulted
 
-Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906.
+Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906. Repr., Farnborough: Gregg International, 1968.
 
-Barrett, C. K. *The Gospel according to St. John*. 2nd ed. Philadelphia: Westminster, 1978.
+Barrett, C. K. *The Gospel according to St John: An Introduction with Commentary and Notes on the Greek Text*. 2nd ed. London: SPCK, 1978.
 
-Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. Grand Rapids: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
+Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. [Grand Rapids]: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
 
-Bavinck, Herman. *Reformed Dogmatics*. Vol. 2, *God and Creation*. Edited by John Bolt. Translated by John Vriend. Grand Rapids: Baker Academic, 2004.
+Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Translated by John Vriend. 4 vols. Grand Rapids: Baker Academic, 2003–2008.
 
-Brooks, James A. *The New Testament Text of Gregory of Nyssa*. New Testament in the Greek Fathers 2. Atlanta: Scholars Press, 1991.
+Brooks, James A. *The New Testament Text of Gregory of Nyssa*. The New Testament in the Greek Fathers 2. Atlanta: Scholars Press, 1991.
 
-Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. Garden City, NY: Doubleday, 1966.
+Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. [Garden City, NY]: Doubleday, 1966. Repr., New Haven: Yale University Press, 2008.
 
 Bultmann, Rudolf. *The Gospel of John: A Commentary*. Translated by G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches. Philadelphia: Westminster, 1971.
 
@@ -85,19 +85,19 @@ Carson, D. A. *The Gospel according to John*. Pillar New Testament Commentary. G
 
 Cohee, Peter. "John 1.3–4." *New Testament Studies* 41 (1995): 470–477.
 
-Colwell, E. C. "A Definite Rule for the Use of the Article in the Greek New Testament." *Journal of Biblical Literature* 52 (1933): 12–21.
+Colwell, E. C. "A Definite Rule for the Use of the Article in the Greek New Testament." *Journal of Biblical Literature* 52, no. 1 (1933): 12–21.
 
 Dodd, C. H. *The Interpretation of the Fourth Gospel*. Cambridge: Cambridge University Press, 1953.
 
-Elowsky, Joel C., ed. *John 1–10*. Ancient Christian Commentary on Scripture: New Testament IVa. Downers Grove, IL: InterVarsity Press, 2007.
+Elowsky, Joel C., ed. *John 1–10*. Ancient Christian Commentary on Scripture: New Testament IVa. Downers Grove, IL: InterVarsity Press, 2006.
 
 Evans, Craig A. *Word and Glory: On the Exegetical and Theological Background of John's Prologue*. Journal for the Study of the New Testament Supplement Series 89. Sheffield: JSOT Press, 1993.
 
 Harner, Philip B. "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1." *Journal of Biblical Literature* 92, no. 1 (1973): 75–87.
 
-Harris, Murray J. *Jesus as God: The New Testament Use of Theos in Reference to Jesus*. Grand Rapids: Baker, 1992.
+Harris, Murray J. *Jesus as God: The New Testament Use of* Theos *in Reference to Jesus*. [Grand Rapids]: Baker, 1992. Repr., Eugene, OR: Wipf and Stock, 2008.
 
-Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. Nashville: B&H Academic, 2015.
+Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. [Nashville]: B&H Academic, 2015.
 
 Houghton, H. A. G. *A Textual Commentary on the Greek New Testament: A Companion to the Sixth Edition of the United Bible Societies' Greek New Testament*. Stuttgart: Deutsche Bibelgesellschaft, 2025.
 
@@ -105,9 +105,9 @@ Keener, Craig S. *The Gospel of John: A Commentary*. 2 vols. Grand Rapids: Baker
 
 Köstenberger, Andreas J. *A Theology of John's Gospel and Letters*. Biblical Theology of the New Testament. Grand Rapids: Zondervan Academic, 2009.
 
-McHugh, John F. *A Critical and Exegetical Commentary on John 1–4*. International Critical Commentary. London: T&T Clark, 2009.
+McHugh, John F. *A Critical and Exegetical Commentary on John 1–4*. Edited by Graham N. Stanton. International Critical Commentary. London: T&T Clark, 2009.
 
-Metzger, Bruce M. *A Textual Commentary on the Greek New Testament*. 2nd ed. Stuttgart: Deutsche Bibelgesellschaft, 1994.
+Metzger, Bruce M. *A Textual Commentary on the Greek New Testament: A Companion Volume to the United Bible Societies' Greek New Testament (Fourth Revised Edition)*. 2nd ed. Stuttgart: Deutsche Bibelgesellschaft, 1994.
 
 Michaels, J. Ramsey. *The Gospel of John*. New International Commentary on the New Testament. Grand Rapids: Eerdmans, 2010.
 
@@ -119,21 +119,21 @@ Origen. *Commentary on the Gospel according to John, Books 1–10*. Translated b
 
 Origen. *Commentary on the Gospel according to John, Books 13–32*. Translated by Ronald E. Heine. Fathers of the Church 89. Washington, DC: Catholic University of America Press, 1993.
 
-Ridderbos, Herman. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
+Ridderbos, Herman N. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
 
 Ridderbos, Herman. "The Structure and Scope of the Prologue to the Gospel of John." *Novum Testamentum* 8, no. 2/4 (1966): 180–201.
 
 Roades, Ronald E. "The Text of the Gospel of John in the Writings of Gregory of Nyssa." MA thesis, Wheaton College, 1974.
 
-Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. New York: Herder and Herder, 1968.
+Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. Herder's Theological Commentary on the New Testament. New York: Herder and Herder; London: Burns & Oates, 1968.
 
 Sosa Siliezar, Carlos Raúl. *Creation Imagery in the Gospel of John*. Library of New Testament Studies 546. London: Bloomsbury T&T Clark, 2015.
 
 Wallace, Daniel B. *Greek Grammar beyond the Basics: An Exegetical Syntax of the New Testament*. Grand Rapids: Zondervan, 1996.
 
-Westcott, B. F. *The Gospel according to St. John: Introduction and Notes on the Authorized Version*. London: John Murray, 1882.
+Westcott, B. F. *The Gospel according to St John: The Authorised Version, with Introduction and Notes*. London: John Murray, 1882.
 
-Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. Vol. 1, Gospels–Acts. Rome: Biblical Institute Press, 1974.
+Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. 5th rev. ed. Rome: Editrice Pontificio Istituto Biblico, 1996.
 
 [^1]: Schnackenburg, *The Gospel according to St John* I, Prologue chapter, pp. 221–249; primary-text Tier 1, engaged across the unit; the methodologically-distinct-register convergence at "with God" (Koine sense granted, relational reading substantive) and the substantive-engagement-against pattern at the verse 3 / verse 4 boundary (his reading held against, his question answered).
 

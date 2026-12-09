@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The scholarly record on John 1:14–18: the commentators and grammarians engaged, and where this commentary stands with them and against them."
 date: 2026-11-29
-revised: 2026-12-01
+revised: 2026-12-09
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -80,17 +80,17 @@ What this unit leaves open is named as open. The pairing of the two present brea
 
 ## Works Consulted
 
-Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906.
+Abbott, Edwin A. *Johannine Grammar*. London: Adam and Charles Black, 1906. Repr., Farnborough: Gregg International, 1968.
 
 Abbott, Edwin A. *Johannine Vocabulary: A Comparison of the Words of the Fourth Gospel with Those of the Three*. London: Adam and Charles Black, 1905.
 
 Aland, Barbara, Kurt Aland, Johannes Karavidopoulos, Carlo M. Martini, and Bruce M. Metzger, eds. *Novum Testamentum Graece*. 28th rev. ed. Stuttgart: Deutsche Bibelgesellschaft, 2012.
 
-Aland, Kurt. "Über die Bedeutung eines Punktes: Eine Untersuchung zu Joh. 1,3.4." In *Neutestamentliche Entwürfe*, 351–391. Theologische Bücherei 63. Munich: Chr. Kaiser, 1979.
+Aland, Kurt. "Eine Untersuchung zu Joh 1 3.4: Über die Bedeutung eines Punktes." *Zeitschrift für die neutestamentliche Wissenschaft* 59 (1968): 174–209. Repr. as "Über die Bedeutung eines Punktes: Eine Untersuchung zu Joh. 1,3.4." In *Neutestamentliche Entwürfe*, 351–391. Theologische Bücherei 63. Munich: Chr. Kaiser, 1979.
 
 Barrett, C. K. *The Gospel according to St John: An Introduction with Commentary and Notes on the Greek Text*. 2nd ed. London: SPCK, 1978.
 
-Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. Grand Rapids: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
+Barth, Karl. *Witness to the Word: A Commentary on John 1*. Edited by Walther Fürst. Translated by Geoffrey W. Bromiley. [Grand Rapids]: Eerdmans, 1986. Repr., Eugene, OR: Wipf and Stock, 2003.
 
 Bavinck, Herman. *Reformed Dogmatics*. Edited by John Bolt. Translated by John Vriend. 4 vols. Grand Rapids: Baker Academic, 2003–2008.
 
@@ -98,17 +98,15 @@ Bernard, J. H. *A Critical and Exegetical Commentary on the Gospel according to 
 
 Beutler, Johannes. *A Commentary on the Gospel of John*. Translated by Michael Tait. Grand Rapids: Eerdmans, 2017.
 
-Black, Matthew. "Does an Aramaic Tradition Underlie John i. 16?" *Journal of Theological Studies* 42 (1941): 69–70.
+Blass, F., and A. Debrunner. *A Greek Grammar of the New Testament and Other Early Christian Literature*. Translated and revised by Robert W. Funk. Chicago: University of Chicago Press, 1961.
 
-Blass, Friedrich, and Albert Debrunner. *A Greek Grammar of the New Testament and Other Early Christian Literature*. Translated and revised by Robert W. Funk. Chicago: University of Chicago Press, 1961.
+Boismard, M.-E. "« Dans le sein du Père » (Jo., I, 18)." *Revue biblique* 59, no. 1 (1952): 23–39.
 
-Boismard, M.-É. "« Dans le sein du Père » (Jo., I, 18)." *Revue biblique* 59, no. 1 (1952): 23–39.
-
-Boismard, M.-É. *Le Prologue de saint Jean*. Lectio Divina 11. Paris: Éditions du Cerf, 1953.
+Boismard, M.-E. *Le Prologue de saint Jean*. Lectio Divina 11. Paris: Éditions du Cerf, 1953.
 
 Borgen, Peder. "Logos Was the True Light: Contributions to the Interpretation of the Prologue of John." *Novum Testamentum* 14, no. 2 (1972): 115–130.
 
-Borgen, Peder. "Observations on the Targumic Character of the Prologue of John." *New Testament Studies* 16 (1970): 288–295.
+Borgen, Peder. "Observations on the Targumic Character of the Prologue of John." *New Testament Studies* 16 ([1970]): 288–295.
 
 Boyarin, Daniel. "The Gospel of the Memra: Jewish Binitarianism and the Prologue to John." *Harvard Theological Review* 94, no. 3 (2001): 243–284.
 
@@ -116,15 +114,15 @@ Brooks, James A. *The New Testament Text of Gregory of Nyssa*. The New Testament
 
 Brown, Jeannine K. "Creation's Renewal in the Gospel of John." *Catholic Biblical Quarterly* 72, no. 2 (2010): 275–290.
 
-Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. Garden City, NY: Doubleday, 1966. Repr., New Haven: Yale University Press, 2008.
+Brown, Raymond E. *The Gospel according to John (I–XII)*. Anchor Bible 29. [Garden City, NY]: Doubleday, 1966. Repr., New Haven: Yale University Press, 2008.
 
-Brown, Raymond E. *The Gospel according to John (XIII–XXI)*. Anchor Bible 29A. Garden City, NY: Doubleday, 1970. Repr., New Haven: Yale University Press, 2008.
+Brown, Raymond E. *The Gospel according to John (XIII–XXI)*. Anchor Bible 29A. [Garden City, NY]: Doubleday, 1970. Repr., New Haven: Yale University Press, 2008.
 
 Bultmann, Rudolf. *The Gospel of John: A Commentary*. Translated by G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches. Philadelphia: Westminster, 1971.
 
 Burney, C. F. *The Aramaic Origin of the Fourth Gospel*. Oxford: Clarendon Press, 1922.
 
-Calvin, John. *Commentary on the Gospel according to John*. Translated by William Pringle. 2 vols. Edinburgh: Calvin Translation Society, 1847–1848.
+Calvin, John. *Commentary on the Gospel according to John*. Translated by William Pringle. 2 vols. Edinburgh: Calvin Translation Society, 1847.
 
 Calvin, John. *Institutes of the Christian Religion*. Translated by Henry Beveridge. Electronic edition.
 
@@ -132,19 +130,19 @@ Calvin, John. *Institutes of the Christian Religion: 1536 Edition*. Translated a
 
 Carson, D. A. *The Gospel according to John*. Pillar New Testament Commentary. Grand Rapids: Eerdmans, 1991.
 
-Chrysostom, John. *The Homilies of S. John Chrysostom, Archbishop of Constantinople, on the Gospel of St. John*. Part 1, Homilies 1–41. Translated by G. T. Stupart. Library of Fathers of the Holy Catholic Church. Oxford: John Henry Parker, 1848.
+Chrysostom, John. *The Homilies of S. John Chrysostom, Archbishop of Constantinople, on the Gospel of St. John*. Part 1, Homilies 1–41. Translated by G. T. Stupart. Library of Fathers of the Holy Catholic Church. Oxford: John Henry Parker; London: F. and J. Rivington, 1848.
 
-Clement of Alexandria. *Protrepticus und Paedagogus*. Edited by Otto Stählin. Clemens Alexandrinus 1. Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte 12. Leipzig: J. C. Hinrichs, 1905.
+Clement of Alexandria. *Protrepticus und Paedagogus*. Edited by Otto Stählin. Clemens Alexandrinus 1. Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte [12]. Leipzig: J. C. Hinrichs, 1905.
 
 Colwell, E. C. "A Definite Rule for the Use of the Article in the Greek New Testament." *Journal of Biblical Literature* 52, no. 1 (1933): 12–21.
 
-Cranfield, C. E. B. "John 1:14: 'Became'." *Expository Times* 93 (1981–82): 215.
+Cranfield, C. E. B. "John 1:14: 'Became.'" *Expository Times* [93] ([1981–82]): 215.
 
-Culpepper, R. Alan. "The Pivot of John's Prologue." *New Testament Studies* 27, no. 1 (1980): 1–31.
+Culpepper, R. Alan. "The Pivot of John's Prologue." *New Testament Studies* 27, no. 1 ([1980]): 1–31.
 
 Cyril of Alexandria. *Commentary on John*. Vol. 1. Translated by David R. Maxwell. Edited by Joel C. Elowsky. Ancient Christian Texts. Downers Grove, IL: InterVarsity Press, 2013.
 
-Cyril of Alexandria. *Commentary on the Gospel according to S. John*. Vol. 1, *S. John I–VIII*. Library of Fathers of the Holy Catholic Church 43. Oxford: James Parker, 1874.
+Cyril of Alexandria. *Commentary on the Gospel according to S. John*. Vol. 1, *S. John I–VIII*. Library of Fathers of the Holy Catholic Church [43]. Oxford: James Parker; London: Rivingtons, 1874.
 
 Danker, Frederick William, ed. *A Greek-English Lexicon of the New Testament and Other Early Christian Literature*. 3rd ed. Chicago: University of Chicago Press, 2000.
 
@@ -152,9 +150,9 @@ de la Potterie, Ignace. "L'emploi dynamique de εἰς dans saint Jean et ses in
 
 de la Potterie, Ignace. *La vérité dans saint Jean*. Vol. 1, *Le Christ et la vérité; L'Esprit et la vérité*. Analecta Biblica 73. Rome: Biblical Institute Press, 1977.
 
-Dodd, C. H. *The Interpretation of the Fourth Gospel*. Cambridge: Cambridge University Press, 1953. Repr., 2005.
+Dodd, C. H. *The Interpretation of the Fourth Gospel*. Cambridge: Cambridge University Press, 1953.
 
-Dyer, Jacob A. "The Unappreciated Light." *Journal of Biblical Literature* 79, no. 2 (1960): 170–171.
+Dyer, Jacob A. "The Unappreciated Light." *Journal of Biblical Literature* [79], no. [2] ([1960]): 170–171.
 
 Edwards, Ruth B. "Χάριν ἀντὶ χάριτος (John 1.16): Grace and the Law in the Johannine Prologue." *Journal for the Study of the New Testament* 32 (1988): 3–15.
 
@@ -164,29 +162,29 @@ Evans, Craig A. *Word and Glory: On the Exegetical and Theological Background of
 
 Fee, Gordon D. "The Text of John in Origen and Cyril of Alexandria: A Contribution to Methodology in the Recovery and Analysis of Patristic Citations." *Biblica* 52, no. 3 (1971): 357–394.
 
-Feuillet, André. *Le Prologue du quatrième Évangile: Étude de théologie johannique*. Paris: Desclée de Brouwer, 1968.
+Feuillet, A. *Le Prologue du quatrième Évangile: Étude de théologie johannique*. [Paris]: Desclée De Brouwer, 1968.
 
-Gordley, Matthew. "The Johannine Prologue and Jewish Didactic Hymn Traditions." *Journal of Biblical Literature* 128, no. 4 (2009): 781–802.
+Gordley, Matthew. "The Johannine Prologue and Jewish Didactic Hymn Traditions: A New Case for Reading the Prologue as a Hymn." *Journal of Biblical Literature* 128, no. 4 (2009): 781–802.
 
 Gregory of Nyssa. *Contra Eunomium libri*. Pars altera. Edited by Werner Jaeger. Gregorii Nysseni Opera 2. Berlin: Weidmann, 1921.
 
-Gregory of Nyssa. *Contra Eunomium libri*. Pars altera. Edited by Werner Jaeger. Gregorii Nysseni Opera 2. Leiden: Brill, 1960.
+Gregory of Nyssa. *Contra Eunomium libri*. Pars altera. Edited by Werner Jaeger. 2nd ed. Gregorii Nysseni Opera 2. Leiden: Brill, 1960.
 
 Gregory of Nyssa. *In Canticum Canticorum*. Edited by Hermann Langerbeck. Gregorii Nysseni Opera 6. Leiden: Brill, 1960.
 
 Harner, Philip B. "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1." *Journal of Biblical Literature* 92, no. 1 (1973): 75–87.
 
-Harris, Murray J. *Jesus as God: The New Testament Use of Theos in Reference to Jesus*. Grand Rapids: Baker, 1992. Repr., Eugene, OR: Wipf and Stock, 2008.
+Harris, Murray J. *Jesus as God: The New Testament Use of* Theos *in Reference to Jesus*. [Grand Rapids]: Baker, 1992. Repr., Eugene, OR: Wipf and Stock, 2008.
 
-Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. Nashville: B&H Academic, 2015.
+Harris, Murray J. *John*. Exegetical Guide to the Greek New Testament. [Nashville]: B&H Academic, 2015.
 
-Hippolytus. *Contra Noetum*. Edited and translated by Robert Butterworth. Heythrop Monographs 2. London: Heythrop Monographs, 1977.
+Hippolytus of Rome. *Contra Noetum*. Edited and translated by Robert Butterworth. Heythrop Monographs [2]. London: Heythrop Monographs, 1977.
 
-Hofius, Otfried. "»Der in des Vaters Schoß ist« Joh 1,18." *Zeitschrift für die neutestamentliche Wissenschaft* 80 (1989): 163–171.
+Hofius, Otfried. "»Der in des Vaters Schoß ist« Joh 1,18." *Zeitschrift für die neutestamentliche Wissenschaft* [80] ([1989]): 163–171.
 
 Hofius, Otfried. "Struktur und Gedankengang des Logos-Hymnus in Joh 1 1–18." *Zeitschrift für die neutestamentliche Wissenschaft* 78 (1987): 1–25.
 
-Hooker, Morna D. "John the Baptist and the Johannine Prologue." *New Testament Studies* 16, no. 4 (1970): 354–358.
+Hooker, Morna. "John the Baptist and the Johannine Prologue." *New Testament Studies* 16 ([1970]): 354–358.
 
 Houghton, H. A. G. *A Textual Commentary on the Greek New Testament: A Companion to the Sixth Edition of the United Bible Societies' Greek New Testament*. Stuttgart: Deutsche Bibelgesellschaft, 2025.
 
@@ -196,7 +194,7 @@ Jeremias, Joachim. *Der Prolog des Johannesevangeliums (Johannes 1,1–18)*. Cal
 
 Jongkind, Dirk, ed. *The Greek New Testament, Produced at Tyndale House, Cambridge*. Wheaton, IL: Crossway; Cambridge: Cambridge University Press, 2017.
 
-Käsemann, Ernst. "The Structure and Purpose of the Prologue to John's Gospel." In *New Testament Questions of Today*, translated by W. J. Montague, 138–167. Philadelphia: Fortress, 1969. Repr., 1979.
+Käsemann, Ernst. "The Structure and Purpose of the Prologue to John's Gospel." In *New Testament Questions of Today*, translated by W. J. Montague, 138–167. Philadelphia: Fortress, 1969.
 
 Keener, Craig S. *The Gospel of John: A Commentary*. 2 vols. Grand Rapids: Baker Academic, 2012. First published Hendrickson, 2003.
 
@@ -210,9 +208,9 @@ Köstenberger, Andreas J., with T. Desmond Alexander. *Salvation to the Ends of 
 
 Lacan, Marc-François. "L'œuvre du Verbe incarné: le don de la vie (Jo., 1,4)." *Recherches de science religieuse* 45 (1957): 61–78.
 
-Lamarche, Paul. "Le Prologue de Jean." *Recherches de science religieuse* 52, no. 4 (1964): 497–537.
+Lamarche, Paul. "Le Prologue de Jean." *Recherches de science religieuse* 52 (1964): 497–537.
 
-Lincoln, Andrew T. *The Gospel according to Saint John*. Black's New Testament Commentaries. London: Continuum, 2005. Repr., Peabody, MA: Hendrickson, 2006.
+Lincoln, Andrew T. *The Gospel according to Saint John*. Black's New Testament Commentaries 4. London: Continuum, 2005. Repr., Peabody, MA: Hendrickson, 2006.
 
 Lindars, Barnabas. *The Gospel of John*. New Century Bible. London: Oliphants, 1972.
 
@@ -250,23 +248,23 @@ Nolland, John. "The Thought in John 1:3c–4." *Tyndale Bulletin* 62, no. 2 (201
 
 Origen. *Commentary on the Gospel according to John, Books 1–10*. Translated by Ronald E. Heine. Fathers of the Church 80. Washington, DC: Catholic University of America Press, 1989.
 
-Origen. *Der Johanneskommentar*. Edited by Erwin Preuschen. Origenes Werke 4. Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte 10. Leipzig: J. C. Hinrichs, 1903.
+Origen. *Der Johanneskommentar*. Edited by Erwin Preuschen. Origenes Werke 4. Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte [10]. Leipzig: J. C. Hinrichs, 1903.
 
 Pagels, Elaine H. "Exegesis of Genesis 1 in the Gospels of Thomas and John." *Journal of Biblical Literature* 118, no. 3 (1999): 477–496.
 
 Pancaro, Severino. *The Law in the Fourth Gospel: The Torah and the Gospel, Moses and Jesus, Judaism and Christianity according to John*. Supplements to Novum Testamentum 42. Leiden: Brill, 1975.
 
-Philo. *On the Posterity of Cain and His Exile*. In *Philo*, vol. 2, translated by F. H. Colson and G. H. Whitaker, 323–439. Loeb Classical Library 227. Cambridge, MA: Harvard University Press, 1929. Repr., 1968.
+Philo. *On the Posterity of Cain and His Exile*. In *Philo*, vol. 2, translated by F. H. Colson and G. H. Whitaker, 323–439. Loeb Classical Library [227]. Cambridge, MA: Harvard University Press; London: Heinemann, 1929.
 
 Pryor, John W. "Jesus and Israel in the Fourth Gospel: John 1:11." *Novum Testamentum* 32, no. 3 (1990): 201–218.
 
-Ridderbos, Herman. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
+Ridderbos, Herman N. *The Gospel according to John: A Theological Commentary*. Translated by John Vriend. Grand Rapids: Eerdmans, 1997.
 
-Ridderbos, Herman. "The Structure and Scope of the Prologue to the Gospel of John." *Novum Testamentum* 8 (1966): 180–201.
+Ridderbos, Herman. "The Structure and Scope of the Prologue to the Gospel of John." *Novum Testamentum* 8, no. 2/4 (1966): 180–201.
 
 Roades, Ronald E. "The Text of the Gospel of John in the Writings of Gregory of Nyssa." MA thesis, Wheaton College, 1974.
 
-Robertson, A. T. *Word Pictures in the New Testament*. Vol. 5. Nashville: Broadman, 1932.
+Robertson, Archibald Thomas. *Word Pictures in the New Testament*. Vol. 5. Nashville: Broadman, 1932.
 
 Schnackenburg, Rudolf. *The Gospel according to St John*. Vol. 1. Translated by Kevin Smyth. Herder's Theological Commentary on the New Testament. New York: Herder and Herder; London: Burns & Oates, 1968.
 
@@ -278,11 +276,11 @@ Thyen, Hartwig. *Studien zum Corpus Iohanneum*. Wissenschaftliche Untersuchungen
 
 Tobin, Thomas H. "The Prologue of John and Hellenistic Jewish Speculation." *Catholic Biblical Quarterly* 52, no. 2 (1990): 252–269.
 
-Torrance, Thomas F. *Calvin's Doctrine of Man*. Grand Rapids: Eerdmans, 1957. Repr., Eugene, OR: Wipf and Stock, 2001.
+Torrance, Thomas F. *Calvin's Doctrine of Man*. [Grand Rapids]: Eerdmans, 1957. Repr., Eugene, OR: Wipf and Stock, 2001.
 
 Torrance, Thomas F. *The Trinitarian Faith: The Evangelical Theology of the Ancient Catholic Church*. 2nd ed. London: Bloomsbury T&T Clark, 2016.
 
-Turner, Nigel. *Syntax*. Vol. 3 of *A Grammar of New Testament Greek*, by James Hope Moulton. Edinburgh: T&T Clark, 1963.
+Turner, Nigel. *Syntax*. Vol. 3 of *A Grammar of New Testament Greek*, by J. H. Moulton. [Edinburgh]: T&T Clark, 1963. Repr., London: Continuum, n.d.
 
 Waetjen, Herman C. "Logos πρὸς τὸν θεόν and the Objectification of Truth in the Prologue of the Fourth Gospel." *Catholic Biblical Quarterly* 63, no. 2 (2001): 265–286.
 
@@ -290,9 +288,7 @@ Walker, Norman. "An Awkward Reading in the Damascus Document." *Journal of Bibli
 
 Wallace, Daniel B. *Greek Grammar beyond the Basics: An Exegetical Syntax of the New Testament*. Grand Rapids: Zondervan, 1996.
 
-Westcott, B. F. *The Gospel according to St. John: Introduction and Notes on the Authorized Version*. London: John Murray, 1882.
-
-Zahn, Theodor. *Das Evangelium des Johannes*. 5th–6th ed. Kommentar zum Neuen Testament 4. Leipzig: A. Deichert, 1921.
+Westcott, B. F. *The Gospel according to St John: The Authorised Version, with Introduction and Notes*. London: John Murray, 1882.
 
 Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. 5th rev. ed. Rome: Editrice Pontificio Istituto Biblico, 1996.
 
