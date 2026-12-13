@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The substantive engagement with the literature that shaped the cycle’s resolutions."
 date: 2026-08-27
-revised: 2026-12-09
+revised: 2026-12-13
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -107,7 +107,7 @@ Lincoln, Andrew T. *The Gospel according to Saint John*. Black's New Testament C
 
 McHugh, John F. *A Critical and Exegetical Commentary on John 1–4*. Edited by Graham N. Stanton. International Critical Commentary. London: T&T Clark, 2009.
 
-Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
+Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise, 83–98. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
 
 Michaels, J. Ramsey. *The Gospel of John*. New International Commentary on the New Testament. Grand Rapids: Eerdmans, 2010.
 

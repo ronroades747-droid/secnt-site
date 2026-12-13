@@ -2,6 +2,7 @@
 title: "Bibliography"
 description: "The works the commentary consulted in reading John 1:1–18, across its four units and its Summary and Conclusion, gathered into one list. Grouped by class and set in SBL form, each line written from the title page and copyright page of the copy the commentary read."
 date: 2026-12-08
+revised: 2026-12-13
 book: john
 chapter: 1
 passageRef: "1:1–18"
@@ -159,7 +160,7 @@ McReynolds, Paul R. "John 1:18 in Textual Variation and Translation." In *New Te
 
 Meagher, John C. "John 1:14 and the New Temple." *Journal of Biblical Literature* 88, no. 1 (1969): 57–68.
 
-Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
+Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise, 83–98. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
 
 Michaels, J. Ramsey. "Origen and the Text of John 1:15." In *New Testament Textual Criticism: Its Significance for Exegesis; Essays in Honour of Bruce M. Metzger*, edited by Eldon Jay Epp and Gordon D. Fee, 87–104. Oxford: Clarendon Press, 1981.
 
