@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The scholarly record on John 1:14–18: the commentators and grammarians engaged, and where this commentary stands with them and against them."
 date: 2026-11-29
-revised: 2026-12-09
+revised: 2026-12-13
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -222,7 +222,7 @@ McReynolds, Paul R. "John 1:18 in Textual Variation and Translation." In *New Te
 
 Meagher, John C. "John 1:14 and the New Temple." *Journal of Biblical Literature* 88, no. 1 (1969): 57–68.
 
-Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
+Menken, Maarten J. J. "Genesis in John's Gospel and 1 John." In *Genesis in the New Testament*, edited by Maarten J. J. Menken and Steve Moyise, 83–98. Library of New Testament Studies 466. London: Bloomsbury T&T Clark, 2012.
 
 Metzger, Bruce M. *A Textual Commentary on the Greek New Testament: A Companion Volume to the United Bible Societies' Greek New Testament (Third Edition)*. London: United Bible Societies, 1971. Corrected ed., 1975.
 
