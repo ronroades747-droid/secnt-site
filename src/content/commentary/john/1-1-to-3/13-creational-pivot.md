@@ -16,7 +16,7 @@ diagram:
   caption: "The creational pivot: the macro-tense spine turns and returns across the v. 3 → v. 4 boundary. Eternal being (ἦν) descends into created becoming (ἐγένετο) at v. 3, and the perfect ὃ γέγονεν bridges back up to being at v. 4a — δι' αὐτοῦ giving way to ἐν αὐτῷ, outward agency to in-him locus."
   position: anchor
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

@@ -10,7 +10,7 @@ verseStart: 1
 verseEnd: 1
 sectionType: synthesis
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

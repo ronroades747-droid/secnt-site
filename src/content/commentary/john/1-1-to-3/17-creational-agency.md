@@ -11,7 +11,7 @@ verseStart: 1
 verseEnd: 3
 sectionType: theology
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

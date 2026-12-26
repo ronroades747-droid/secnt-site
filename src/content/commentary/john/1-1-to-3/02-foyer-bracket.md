@@ -16,7 +16,7 @@ diagram:
   caption: "The Prologue's foyer-bracket: the foyer's opening terms answered by the closure's terms across the unit's two ends. Solid arcs are the established pairs (v. 1 / v. 18; v. 3 / v. 18); the dashed arc is the v. 4 / v. 14 pair engaged at John 1:14."
   position: anchor
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 <!-- diagram -->

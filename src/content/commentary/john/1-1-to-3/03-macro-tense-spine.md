@@ -16,7 +16,7 @@ diagram:
   caption: "The macro-tense spine: the Prologue's governing tenses read along the line. Four ἦν at the opening (vv. 1–2), the turn to ἐγένετο and ὃ γέγονεν at v. 3, and ἦν recurring down the unit's length — eternal being set against created becoming."
   position: anchor
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
