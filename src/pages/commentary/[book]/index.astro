@@ -27,7 +27,8 @@ const crumbs = [{ label: 'Commentaries', href: COMMENTARIES_URL }, { label: book
     <VolumeNav book={book} />
     <article class="reading reading--wide">
       <Breadcrumb crumbs={crumbs} />
-      <h1>{entry.data.title}</h1>
+      {entry.data.passage && <p class="passage-ref">{entry.data.passage}</p>}
+      <h1>{entry.data.listTitle ?? entry.data.title}</h1>
       <Content />
       {first && (
         <p class="next-link">

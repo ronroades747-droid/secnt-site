@@ -3,6 +3,8 @@ title: "Commentary on the Prologue of John"
 description: "A verse-by-verse commentary on the Prologue of John (1:1–18) for scholars, ministers, teachers, and students — the work of text, language, and meaning that stands beneath the sermon."
 book: john
 bookDisplay: John
+listTitle: "The Prologue to the Gospel of John"
+passage: "John 1:1–18"
 date: 2026-05-30
 revised: 2026-12-08
 license: CC-BY-4.0

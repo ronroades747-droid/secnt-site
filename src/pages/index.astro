@@ -102,11 +102,23 @@ const latest = [...latestCommentary, ...latestArticles]
       {volumes.length > 0 && (
         <section class="home-door" aria-labelledby="commentaries">
           <h2 id="commentaries">Commentaries</h2>
-          <ul class="home-list">
+          <ul class="article-cards">
             {volumes.map((v) => (
-              <li><a href={commentaryUrl(v.data.book)}>{v.data.bookDisplay}</a></li>
+              <li>
+                <a class="unit-card" href={commentaryUrl(v.data.book)}>
+                  <span class="unit-card__verses">{v.data.passage ?? v.data.bookDisplay}</span>
+                  <span class="unit-card__title">{v.data.listTitle ?? v.data.title}</span>
+                </a>
+              </li>
             ))}
-            {IN_PRODUCTION.map((name) => <li>{name} <span class="home-list__note">(in production)</span></li>)}
+            {IN_PRODUCTION.map((name) => (
+              <li>
+                <span class="unit-card unit-card--soon">
+                  <span class="unit-card__verses">In production</span>
+                  <span class="unit-card__title">{name}</span>
+                </span>
+              </li>
+            ))}
           </ul>
         </section>
       )}

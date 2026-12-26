@@ -118,6 +118,10 @@ const volumes = defineCollection({
       description: z.string(),
       book: z.string(),
       bookDisplay: z.string(),
+      // The commentary's name on the home page's list, and the small line above
+      // it (the Editor, 26 Dec 2026). Absent → the title and the book.
+      listTitle: z.string().optional(),
+      passage: z.string().optional(),
       author: z.string().default('Ronald E. Roades'),
       date: z.coerce.date(),
       updated: z.coerce.date().optional(),

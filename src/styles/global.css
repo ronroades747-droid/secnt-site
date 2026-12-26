@@ -423,11 +423,13 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 .volume-nav__ref { display: block; color: var(--color-meta); font-size: 0.82rem; font-weight: 400; }
 .unit-nav .volume-nav__parts { margin: 0.1rem 0 0.6rem; padding-left: 0.85rem; border-left: 1px solid var(--color-border); }
 .unit-nav .volume-nav__parts a, .unit-nav .volume-nav__parts .unit-nav__current { font-size: 0.9rem; padding: 0.22rem 0; }
-.volume-nav__parts summary { cursor: pointer; font-size: 0.9rem; padding: 0.25rem 0; }
-.volume-nav__parts summary:hover { color: var(--color-gold); }
-.unit-nav .volume-nav__parts details > ol { padding-left: 0.85rem; }
-.home-list { margin: 0; padding-left: 1.25rem; font-size: 1.1rem; }
-.home-list__note { color: var(--color-meta); font-size: 0.95rem; }
+.volume-nav__head { margin: 0 0 0.3rem; font-size: 0.95rem; font-weight: 600; }
+.volume-nav ol + .volume-nav__head { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid var(--color-border); }
+.volume-nav__studies > summary { cursor: pointer; font-size: 0.95rem; padding: 0.25rem 0; }
+.volume-nav__studies > summary:hover { color: var(--color-gold); }
+.volume-nav__strand { margin: 0.45rem 0 0; color: var(--color-meta); font-size: 0.82rem; }
+.volume-nav__studies a, .volume-nav__studies .unit-nav__current { font-size: 0.9rem; padding: 0.22rem 0; }
+.unit-card--soon .unit-card__title { color: var(--color-meta); }
 
 /* A reshaped section's front page (corpus FWI-195): the passage as the menu,
    the link from a verse to its study, and the studies behind the section. */

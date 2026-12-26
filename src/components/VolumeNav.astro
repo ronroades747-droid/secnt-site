@@ -2,9 +2,9 @@
 // The left bar of a commentary (corpus FWI-195; the Editor's ruling of 26 Dec
 // 2026): the whole volume in one list, the same on every page of it, so no
 // separate contents page is needed. The volume's Introduction, its sections in
-// the order of the text, the Summary and Conclusion, and the Bibliography. The
-// section being read is opened: on its commentary page, the page's own parts;
-// on a study, the section's studies by strand, the strand in use open.
+// the order of the text, the Summary and Conclusion, and the Bibliography; the
+// section being read opened to its verses. Then, at the end, every study of the
+// volume, by section and strand, the section being read open.
 //
 // Derived from the published pages. On a phone it is one closed control above
 // the title.
@@ -34,7 +34,8 @@ const items = await Promise.all(
       ref: u.id.endsWith('/summary-and-conclusion') ? null : u.landing.data.passageRef,
       title: u.id.endsWith('/summary-and-conclusion') ? 'Summary and Conclusion' : u.landing.data.title,
       parts: onFront ? headings.filter((h) => h.depth === 2) : [],
-      strands: open && !onFront ? await strandsOf(u.id) : [],
+      open,
+      strands: await strandsOf(u.id),
     };
   }),
 );
@@ -43,6 +44,7 @@ const items = await Promise.all(
   <details class="unit-nav__control" data-volume-nav>
     <summary class="unit-nav__summary">Contents of this commentary</summary>
     <div class="unit-nav__sections">
+      <p class="volume-nav__head">Commentary</p>
       <ol>
         <li>
           {currentId ? <a href={volumeUrl(book)}>Introduction</a> : <span class="unit-nav__current" aria-current="page">Introduction</span>}
@@ -57,24 +59,7 @@ const items = await Promise.all(
             {it.parts.length > 0 && (
               <ol class="volume-nav__parts">
                 {it.parts.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
-                <li><a href="#studies">Studies</a></li>
               </ol>
-            )}
-            {it.strands.length > 0 && (
-              <div class="volume-nav__parts">
-                {it.strands.map((s) => (
-                  <details open={s.items.some((x) => x.id === currentId)}>
-                    <summary>{s.label}</summary>
-                    <ol>
-                      {s.items.map((x) => (
-                        <li>
-                          {x.id === currentId ? <span class="unit-nav__current" aria-current="page">{x.text}</span> : <a href={x.url}>{x.text}</a>}
-                        </li>
-                      ))}
-                    </ol>
-                  </details>
-                ))}
-              </div>
             )}
           </li>
         ))}
@@ -84,6 +69,24 @@ const items = await Promise.all(
           </li>
         )}
       </ol>
+      <p class="volume-nav__head">Studies</p>
+      {items.filter((it) => it.strands.length > 0).map((it) => (
+        <details class="volume-nav__studies" open={it.open}>
+          <summary>{it.ref}</summary>
+          {it.strands.map((s) => (
+            <>
+              <p class="volume-nav__strand">{s.label}</p>
+              <ol>
+                {s.items.map((x) => (
+                  <li>
+                    {x.id === currentId ? <span class="unit-nav__current" aria-current="page">{x.text}</span> : <a href={x.url}>{x.text}</a>}
+                  </li>
+                ))}
+              </ol>
+            </>
+          ))}
+        </details>
+      ))}
     </div>
   </details>
   <script is:inline>

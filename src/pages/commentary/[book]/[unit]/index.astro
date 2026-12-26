@@ -50,6 +50,13 @@ const { book } = splitCommentaryId(entry.id);
 const { Content, headings, remarkPluginFrontmatter } = await render(entry);
 // THE RESHAPED FORM (corpus FWI-195): see `front` in content.config.ts.
 const front = entry.data.front;
+// A verse's place on the page. Verses may be taken together ("Verses 6–8").
+const verseSlug = (v: number) =>
+  headings.find((h) => {
+    const m = h.text.match(/^Verses? (\d+)(?:–(\d+))?$/);
+    return m && v >= +m[1] && v <= +(m[2] ?? m[1]);
+  })?.slug ?? `verse-${v}`;
+
 // The footnote apparatus, lifted out of the body by rehype-footnotes-apart so
 // the Next link can stand between the body text and the footnotes (Release D).
 const footnotesHtml: string | undefined = remarkPluginFrontmatter?.footnotesHtml;
@@ -111,7 +118,7 @@ const citation = cite({
       {front && (
         <ol class="passage-menu" aria-label={`${bookDisplay} ${d.passageRef}`}>
           {front.passage.map((x) => (
-            <li><a href={`#verse-${x.v}`}><span class="passage-menu__v">{x.v}</span><span>{x.text}</span></a></li>
+            <li><a href={`#${verseSlug(x.v)}`}><span class="passage-menu__v">{x.v}</span><span>{x.text}</span></a></li>
           ))}
         </ol>
       )}
