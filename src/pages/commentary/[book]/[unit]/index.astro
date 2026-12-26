@@ -19,7 +19,6 @@ import Diagram from '../../../../components/Diagram.astro';
 import PageDownloads from '../../../../components/PageDownloads.astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import UnitNav from '../../../../components/UnitNav.astro';
-import FrontNav from '../../../../components/FrontNav.astro';
 import StudyShelf from '../../../../components/StudyShelf.astro';
 import PrevNext from '../../../../components/PrevNext.astro';
 import PageDates from '../../../../components/PageDates.astro';
@@ -51,6 +50,9 @@ const { book } = splitCommentaryId(entry.id);
 const { Content, headings, remarkPluginFrontmatter } = await render(entry);
 // THE RESHAPED FORM (corpus FWI-195): see `front` in content.config.ts.
 const front = entry.data.front;
+// The passage links to each verse; this line links to what stands after the
+// verses (an excursus, the theology of the section). A front page has no rail.
+const afterVerses = front ? headings.filter((h) => h.depth === 2 && !/^(Overview|Verse \d+)$/.test(h.text)) : [];
 // The footnote apparatus, lifted out of the body by rehype-footnotes-apart so
 // the Next link can stand between the body text and the footnotes (Release D).
 const footnotesHtml: string | undefined = remarkPluginFrontmatter?.footnotesHtml;
@@ -92,8 +94,8 @@ const citation = cite({
   structured={{ crumbs, isPartOf: { name: volumeTitle, url: volumeUrl(book) } }}
   pageMeta={{ date: d.date, revised: d.revised, license: d.license, passageRef: d.passageRef }}
   scholar={{ title: d.title, publicationDate: d.date, pdfUrl: commentaryPdfUrl(entry.id) }}>
-  <div class="unit-layout">
-    {front ? <FrontNav unitId={entry.id} headings={headings} /> : <UnitNav unitId={entry.id} />}
+  <div class:list={{ 'unit-layout': !front }}>
+    {!front && <UnitNav unitId={entry.id} />}
     <article class="reading reading--wide">
       <Breadcrumb crumbs={crumbs} />
       {d.passageRef && <p class="passage-ref">John {d.passageRef}</p>}
@@ -115,6 +117,12 @@ const citation = cite({
             <li><a href={`#verse-${x.v}`}><span class="passage-menu__v">{x.v}</span><span>{x.text}</span></a></li>
           ))}
         </ol>
+      )}
+      {front && (
+        <p class="front-links">
+          {afterVerses.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+          <a href="#studies">Studies behind this section</a>
+        </p>
       )}
 
       <Content />
