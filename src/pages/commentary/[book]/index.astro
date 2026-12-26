@@ -15,7 +15,7 @@ export async function getStaticPaths() {
   return vols.map((entry) => ({ params: { book: entry.data.book }, props: { entry } }));
 }
 const { entry } = Astro.props;
-const { Content } = await render(entry);
+const { Content, headings } = await render(entry);
 const { book, bookDisplay } = entry.data;
 const first = (await getVolume(book))?.units[0]?.landing;
 const crumbs = [{ label: 'Commentaries', href: COMMENTARIES_URL }, { label: bookDisplay }];
@@ -24,8 +24,8 @@ const crumbs = [{ label: 'Commentaries', href: COMMENTARIES_URL }, { label: book
   structured={{ crumbs }}
   pageMeta={{ date: entry.data.date, revised: entry.data.revised, license: entry.data.license }}>
   <div class="unit-layout">
-    <VolumeNav book={book} />
-    <article class="reading reading--wide">
+    <VolumeNav book={book} headings={headings} />
+    <article class="reading reading--wide volume-intro">
       <Breadcrumb crumbs={crumbs} />
       {entry.data.passage && <p class="passage-ref">{entry.data.passage}</p>}
       <h1>{entry.data.listTitle ?? entry.data.title}</h1>

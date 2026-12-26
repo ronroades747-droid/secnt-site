@@ -1,50 +1,23 @@
 ---
-// The home page: two equal doors (Web Dev Ask "The site refocused on the
-// written record", §4.3, Release B; the Editor's rulings 12 and 20 of
-// 12 Nov 2026, and of 13 Nov 2026, "1-4 as recommended"). Top to bottom:
-//   1. the opening line, in the Editor's voice, as the page's h1;
-//   2. two panels of equal weight, side by side on a wide screen and stacked
-//      on a phone: Commentary (the units as text cards, and a "Read the
-//      commentary" button) and Articles (each article's title, provenance and
-//      description, and a "Read the articles" button);
-//   3. the Latest strip: the two newest pages of either kind, from their own
-//      dates (two by the Editor's word of 13 Nov 2026);
-//   4. the description paragraphs (the first conformed, §8 item (a)), the
-//      Editor's welcome, and the About links.
+// The home page (the Editor's rulings of 26 Dec 2026; corpus FWI-195). Top to
+// bottom: the opening line, as the page's h1; two lists side by side, the
+// Commentaries and the Articles, each work linked to its own first page; the
+// invitation, the Editor's welcome, and the About links.
 //
-// It revises the page of PR #109 and the Editor's changes of 13 Nov 2026:
-// the text-only unit cards are kept; the "Watch the lectures" button is gone
-// (the lectures are reached by each commentary page's "Watch the lecture"
-// link); and the Articles list that stood after Latest becomes the second
-// panel.
-//
-// NOTHING HERE IS LISTED BY HAND. The volumes, units, articles and the Latest
-// strip are read from the content collections, and `isVisible` gates every
-// one of them, so a draft shows nothing and a newly published page appears
-// without an edit here. Until an article is published the Articles panel is
-// omitted and the Commentary panel takes the full width.
+// The two lists are read from the content collections and gated by `isVisible`,
+// so a draft shows nothing and a newly published work appears without an edit
+// here. Until an article is published the Commentaries take the full width.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { SITE, commentaryUrl, articleUrl, formatDate, isVisible, closingRank, IN_PRODUCTION } from '../lib/site';
+import { SITE, commentaryUrl, articleUrl, isVisible, IN_PRODUCTION } from '../lib/site';
 import { PODCAST } from '../../podcast/lib/episodes';
 
 const volumes = (await getCollection('volumes'))
   .filter(isVisible)
   .sort((a, b) => a.data.title.localeCompare(b.data.title));
-const allCommentary = (await getCollection('commentary')).filter(isVisible);
 
-// Reading order: chapter, then first verse (the unit), then section number.
-const byReadingOrder = (
-  a: (typeof allCommentary)[number],
-  b: (typeof allCommentary)[number]
-) =>
-  closingRank(a.id) - closingRank(b.id) ||
-  a.data.chapter - b.data.chapter ||
-  (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) ||
-  a.data.sectionNumber - b.data.sectionNumber;
-
-// The commentaries are listed by book; each opens on its own first page.
-const bookDisplayOf = new Map(volumes.map((v) => [v.data.book, v.data.bookDisplay]));
+// The SECNT Lectures block is hidden for now (the Editor, 26 Dec 2026).
+const SHOW_LECTURES = false;
 
 // --- Articles ----------------------------------------------------------------
 // Parent articles only (chapters excluded), newest first.
@@ -52,36 +25,6 @@ const articles = (await getCollection('articles'))
   .filter((a) => !a.id.includes('/') && isVisible(a))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-// --- Latest ------------------------------------------------------------------
-// The two most recently published pages of either kind, newest first, read
-// from each page's own `date` (the publication date; the Editor's ruling,
-// 12 Nov 2026). Not `revised`, which a conform sweep moves on many older
-// pages at once. Commentary pages published the same day fall back to reading
-// order, latest first.
-const LATEST_COUNT = 2;
-type Latest = { href: string; title: string; meta: string; date: Date };
-const latestCommentary = allCommentary
-  // A volume bibliography is not new commentary (the Editor, 8 Dec 2026).
-  .filter((e) => e.data.sectionType !== 'bibliography')
-  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || byReadingOrder(b, a))
-  .map((e): Latest => ({
-    href: commentaryUrl(e.id),
-    title: e.data.title,
-    meta: `${bookDisplayOf.get(e.data.book) ?? ''} ${e.data.passageRef}`.trim(),
-    date: e.data.date,
-  }));
-const latestArticles = articles.map((a): Latest => ({
-  href: articleUrl(a.id),
-  title: a.data.title,
-  meta: 'Article',
-  date: a.data.date,
-}));
-// A stable merge: on a tie of dates the commentary page comes first.
-const latest = [...latestCommentary, ...latestArticles]
-  .map((x, i) => ({ x, i }))
-  .sort((a, b) => b.x.date.valueOf() - a.x.date.valueOf() || a.i - b.i)
-  .slice(0, LATEST_COUNT)
-  .map(({ x }) => x);
 ---
 <BaseLayout
   title={SITE.wordmark}
@@ -125,21 +68,17 @@ const latest = [...latestCommentary, ...latestArticles]
 
       {articles.length > 0 && (
         <section class="home-door" aria-labelledby="door-articles">
-          <h2 id="door-articles"><a href="/articles/">Articles</a></h2>
+          <h2 id="door-articles">Articles</h2>
           <ul class="article-cards">
             {articles.map((a) => (
               <li>
                 <a class="unit-card" href={articleUrl(a.id)}>
                   {a.data.provenance && <span class="unit-card__verses">{a.data.provenance}</span>}
                   <span class="unit-card__title">{a.data.title}</span>
-                  <span class="article-card__desc">{a.data.description}</span>
                 </a>
               </li>
             ))}
           </ul>
-          <p class="home-door__action">
-            <a class="button button--primary" href="/articles/">Read the articles</a>
-          </p>
         </section>
       )}
     </div>
@@ -150,42 +89,17 @@ const latest = [...latestCommentary, ...latestArticles]
         read from PODCAST so the two pages cannot drift apart. The "Search for"
         line is also written in podcast/public/feed.xsl and the show page:
         change all three together. */}
-    <section class="home-lectures" aria-labelledby="home-lectures">
-      <h2 id="home-lectures"><a href={`${PODCAST.origin}/`}>{PODCAST.title}</a></h2>
-      <p>{PODCAST.description}</p>
-      <div class="home-lectures__follow">
-        <h3>Follow as a podcast</h3>
-        <p>Search for <strong>{PODCAST.title}</strong> in Apple Podcasts or Pocket Casts.</p>
-      </div>
-    </section>
-
-    {latest.length > 0 && (
-      <section class="home-latest" aria-labelledby="latest">
-        <h2 id="latest">Latest</h2>
-        <ol class="latest-list">
-          {latest.map((p) => (
-            <li>
-              <a href={p.href}>{p.title}</a>
-              <span class="latest-list__meta">
-                {p.meta} · <time datetime={p.date.toISOString().slice(0, 10)}>{formatDate(p.date)}</time>
-              </span>
-            </li>
-          ))}
-        </ol>
+    {SHOW_LECTURES && (
+      <section class="home-lectures" aria-labelledby="home-lectures">
+        <h2 id="home-lectures"><a href={`${PODCAST.origin}/`}>{PODCAST.title}</a></h2>
+        <p>{PODCAST.description}</p>
+        <div class="home-lectures__follow">
+          <h3>Follow as a podcast</h3>
+          <p>Search for <strong>{PODCAST.title}</strong> in Apple Podcasts or Pocket Casts.</p>
+        </div>
       </section>
     )}
 
-    <p>
-      A verse-by-verse commentary on the New Testament, taken up across the
-      range of its writings — each volume carried through to a complete whole.
-      The published Commentary is paired, section by section, with audiovisual
-      Lectures that teach the same scholarly work — the writing for readers at
-      depth, the lectures for teachers and students, on the series' lecture
-      site. Particular questions that warrant fuller treatment are developed as
-      scholarly articles, published here and submitted for peer review in
-      journals in the field. The series is freely available under a Creative
-      Commons Attribution 4.0 license.
-    </p>
     <p>
       SECNT is also an invitation into a new genre of biblical scholarship. The
       Commentary teaches the text’s own compositional architecture — the

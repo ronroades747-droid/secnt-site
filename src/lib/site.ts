@@ -36,9 +36,9 @@ export const COMMENTARIES_URL = '/#commentaries';
 // Named on that list, without a link, until the first section is published.
 export const IN_PRODUCTION = ['Jude'];
 
-export const NAV: { label: string; href: string; match?: string }[] = [
-  { label: 'Commentaries', href: COMMENTARIES_URL, match: '/commentary/' },
-  { label: 'Articles', href: '/articles/' },
+// The banner's links. The commentaries and the articles are not among them: the
+// home page lists each one (the Editor, 26 Dec 2026).
+export const NAV = [
   { label: 'About', href: '/about/' },
   { label: 'Methodology', href: '/methodology/' },
   { label: 'Architecture Principles', href: '/architecture-principles/' },

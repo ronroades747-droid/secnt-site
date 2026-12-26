@@ -16,7 +16,7 @@ import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
 interface Props {
   book: string;
   currentId?: string; // the commentary entry shown; undefined on the volume's own page
-  headings?: { depth: number; slug: string; text: string }[]; // a section's commentary page
+  headings?: { depth: number; slug: string; text: string }[]; // a commentary page's, or the Introduction's
 }
 const { book, currentId, headings = [] } = Astro.props;
 const volume = await getVolume(book);
@@ -48,6 +48,11 @@ const items = await Promise.all(
       <ol>
         <li>
           {currentId ? <a href={volumeUrl(book)}>Introduction</a> : <span class="unit-nav__current" aria-current="page">Introduction</span>}
+          {!currentId && headings.length > 0 && (
+            <ol class="volume-nav__parts">
+              {headings.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            </ol>
+          )}
         </li>
         {items.map((it) => (
           <li>
