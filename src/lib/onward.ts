@@ -126,7 +126,10 @@ export async function onwardFrom(pageId: string): Promise<Onward> {
   const pi = unit.pages.findIndex((p) => p.id === pageId);
   if (pi < 0) return { kind: 'none' };
 
-  const nextPage = unit.pages[pi + 1];
+  // A reshaped section's front page leads on to the next section, not into
+  // its own studies, which it links where they are needed (corpus FWI-195).
+  const isFront = pi === 0 && unit.landing.data.front;
+  const nextPage = isFront ? undefined : unit.pages[pi + 1];
   if (nextPage) {
     return {
       kind: 'page',

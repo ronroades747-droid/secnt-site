@@ -86,10 +86,10 @@ function buildGroup(landing: (typeof allCommentary)[number]): Group {
     .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber);
   const headLec = landing.data.hasLecture ? lectureFor(unitId) : null;
   const rows: Row[] = [
-    { label: 'Introduction', pageUrl: commentaryUrl(unitId), lectureUrl: headLec?.url },
+    { label: landing.data.front ? 'The commentary' : 'Introduction', pageUrl: commentaryUrl(unitId), lectureUrl: headLec?.url },
     ...sections.map((s) => {
       const lec = s.data.hasLecture ? lectureFor(s.id) : null;
-      return { label: s.data.title, pageUrl: commentaryUrl(s.id), lectureUrl: lec?.url, group: s.data.tocGroup };
+      return { label: s.data.title, pageUrl: commentaryUrl(s.id), lectureUrl: lec?.url, group: landing.data.front ? 'Studies' : s.data.tocGroup };
     }),
   ];
   return {

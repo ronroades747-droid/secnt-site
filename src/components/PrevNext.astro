@@ -21,7 +21,7 @@ const sections = all
 
 const seq: { id: string; url: string; label: string }[] = [];
 if (landing && isVisible(landing)) {
-  seq.push({ id: landing.id, url: commentaryUrl(landing.id), label: 'Introduction' });
+  seq.push({ id: landing.id, url: commentaryUrl(landing.id), label: landing.data.front ? 'The commentary' : 'Introduction' });
 }
 for (const s of sections) {
   seq.push({ id: s.id, url: commentaryUrl(s.id), label: s.data.title });

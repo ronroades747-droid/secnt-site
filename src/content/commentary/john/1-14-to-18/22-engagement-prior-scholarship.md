@@ -12,7 +12,7 @@ verseEnd: 18
 sectionType: engagement
 tocGroup: "The engagement and the pastoral close"
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

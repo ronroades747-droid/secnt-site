@@ -11,7 +11,7 @@ verseStart: 14
 verseEnd: 18
 sectionType: framing
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-14-18-frame-completed.svg

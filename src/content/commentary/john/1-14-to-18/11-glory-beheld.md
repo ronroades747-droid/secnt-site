@@ -12,7 +12,7 @@ verseEnd: 14
 sectionType: exegesis
 tocGroup: "Part one — the confession (1:14)"
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

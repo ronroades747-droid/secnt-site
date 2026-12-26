@@ -419,6 +419,25 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
   .unit-nav__summary { display: none; }
 }
 
+/* A reshaped section's front page (corpus FWI-195): the passage as the menu,
+   the link from a verse to its study, and the studies behind the section. */
+.passage-menu { list-style: none; margin: 0 0 2.5rem; padding: 0; border-top: var(--rule) solid var(--color-gold); }
+.passage-menu li { margin: 0; }
+.passage-menu a { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0.5rem; padding: 0.65rem 0; border-bottom: 1px solid var(--color-border); color: var(--color-text); text-decoration: none; line-height: 1.5; }
+.passage-menu a:hover { background: var(--color-surface); }
+.passage-menu__v { color: var(--color-gold); font-weight: 600; }
+.study-link { font-size: 0.98rem; }
+.study-shelf { margin: 3.5rem 0 0; padding: 1.5rem clamp(1rem, 3vw, 2rem) 2rem; background: var(--color-surface); }
+.study-shelf h2 { margin-top: 0; }
+.study-shelf__grid { columns: 17rem 2; column-gap: 2.5rem; }
+.study-shelf__grid > div { margin: 0 0 1.75rem; }
+.study-shelf h3 { break-after: avoid; }
+.study-shelf li { break-inside: avoid; }
+.study-shelf h3 { margin: 0 0 0.25rem; padding-top: 0.6rem; border-top: var(--rule) solid var(--color-gold); font-size: 1.1rem; }
+.study-shelf ul { list-style: none; margin: 0; padding: 0; }
+.study-shelf li { margin: 0; padding: 0.55rem 0; border-bottom: 1px solid var(--color-border); font-size: 0.98rem; line-height: 1.4; }
+.study-shelf__greek { display: block; color: var(--color-meta); font-size: 0.9rem; }
+
 /* Onward links (Release D, Ask §7, measures 2–5). The Next link sits between
    the body text and the footnotes; the same-question and related-article
    lines sit after the quotations line. Typographic, like the pager. */

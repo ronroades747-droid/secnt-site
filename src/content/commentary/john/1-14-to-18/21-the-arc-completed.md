@@ -11,7 +11,7 @@ verseEnd: 18
 sectionType: theology
 tocGroup: "The theology"
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-14-18-one-life-arc.svg

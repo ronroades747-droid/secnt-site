@@ -48,6 +48,9 @@ import { glob } from 'astro/loaders';
 // ---------------------------------------------------------------------------
 const sectionType = z.enum([
   'unit-landing',
+  // A unit landing's former text, moved behind a reshaped section as a study
+  // (corpus FWI-195; the Editor's rulings of 26 Dec 2026).
+  'introduction',
   'text-critical',
   'framing',
   'exegesis',
@@ -275,6 +278,16 @@ const commentary = defineCollection({
       // true in the same commit that publishes the passage's final pair and the
       // line retires itself. Ignored on section entries.
       passageComplete: z.boolean().default(false),
+
+      // Unit-landing only. THE RESHAPED FORM (corpus FWI-195, `Reshape/`; the
+      // Editor's rulings of 26 Dec 2026): the unit's own address carries a short
+      // commentary, verse by verse, and the unit's other pages stand behind it
+      // as studies. Present → the landing renders as that page. `passage` is the
+      // translation, one item per verse; it is the page's menu, and each verse
+      // links to its "Verse N" heading in the body.
+      front: z
+        .object({ passage: z.array(z.object({ v: z.number().int().positive(), text: z.string() })).min(1) })
+        .optional(),
     }),
 });
 

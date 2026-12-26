@@ -12,7 +12,7 @@ verseEnd: 17
 sectionType: exegesis
 tocGroup: "Part three — the ground and the declaration (1:16–18)"
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

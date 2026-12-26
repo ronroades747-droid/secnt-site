@@ -41,7 +41,7 @@ if (landing && isVisible(landing)) {
     id: landing.id,
     url: commentaryUrl(landing.id),
     // A volume bibliography is its own one page, not a unit's introduction.
-    label: landing.data.sectionType === 'bibliography' ? 'Bibliography' : 'Introduction',
+    label: landing.data.sectionType === 'bibliography' ? 'Bibliography' : landing.data.front ? 'The commentary' : 'Introduction',
   });
 }
 for (const s of sections) {

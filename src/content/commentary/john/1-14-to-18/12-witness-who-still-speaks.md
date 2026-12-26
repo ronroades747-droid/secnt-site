@@ -12,7 +12,7 @@ verseEnd: 15
 sectionType: exegesis
 tocGroup: "Part two — the witness (1:15)"
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

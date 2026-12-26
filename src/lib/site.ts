@@ -56,6 +56,7 @@ export const SEGMENT_ORDER = [
 
 export const SEGMENT_OF: Record<string, (typeof SEGMENT_ORDER)[number]> = {
   'unit-landing': 'Introduction',
+  introduction: 'Introduction',
   'text-critical': 'The Text',
   framing: 'Architecture',
   exegesis: 'Exegesis',
