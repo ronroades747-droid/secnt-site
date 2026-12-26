@@ -1,35 +1,11 @@
 ---
 // The studies behind a reshaped section (corpus FWI-195), grouped by strand.
 // Derived from the unit's published pages, so the list cannot drift.
-import { getCollection } from 'astro:content';
-import { commentaryUrl, isVisible } from '../lib/site';
+import { strandsOf } from '../lib/studies';
 
 interface Props { unitId: string }
 const { unitId } = Astro.props;
-
-const STRANDS: [string, string[]][] = [
-  ['Text', ['text-critical']],
-  ['Exegesis', ['exegesis', 'synthesis']],
-  ['Architecture', ['framing']],
-  ['Theology', ['theology']],
-  ['Background', ['introduction', 'engagement', 'pastoral']],
-];
-const pages = (await getCollection('commentary'))
-  .filter((e) => e.id.startsWith(unitId + '/') && isVisible(e))
-  .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber);
-
-// "Exegesis: ΓΡΕΕΚ — English" → the English leads, the Greek stands under it.
-const GREEK = /[\u0370-\u03FF\u1F00-\u1FFF]/;
-function split(title: string) {
-  const bare = title.replace(/^(The Text|Architecture|Exegesis|Theology): /, '');
-  const i = bare.indexOf(' — ');
-  if (i > 0 && GREEK.test(bare.slice(0, i))) return { text: bare.slice(i + 3), greek: bare.slice(0, i) };
-  return { text: bare, greek: null };
-}
-const shelves = STRANDS.map(([label, types]) => ({
-  label,
-  items: pages.filter((p) => types.includes(p.data.sectionType)).map((p) => ({ url: commentaryUrl(p.id), ...split(p.data.title) })),
-})).filter((s) => s.items.length > 0);
+const shelves = await strandsOf(unitId);
 ---
 <section class="study-shelf" id="studies">
   <h2>Studies behind this section</h2>

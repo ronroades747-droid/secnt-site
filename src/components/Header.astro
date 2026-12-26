@@ -24,7 +24,7 @@ const nav = NAV.filter((item) => item.href !== '/articles/' || hasArticles);
       <ul>
         {nav.map((item) => (
           <li>
-            <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+            <a href={item.href} aria-current={isCurrent(item.match ?? item.href) ? 'page' : undefined}>
               {item.label}
             </a>
           </li>

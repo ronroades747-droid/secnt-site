@@ -25,7 +25,7 @@
 // omitted and the Commentary panel takes the full width.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { SITE, commentaryUrl, articleUrl, formatDate, isVisible, closingRank } from '../lib/site';
+import { SITE, commentaryUrl, articleUrl, formatDate, isVisible, closingRank, IN_PRODUCTION } from '../lib/site';
 import { PODCAST } from '../../podcast/lib/episodes';
 
 const volumes = (await getCollection('volumes'))
@@ -43,24 +43,8 @@ const byReadingOrder = (
   (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) ||
   a.data.sectionNumber - b.data.sectionNumber;
 
-// --- Commentary: the units as cards -------------------------------------------
-// Each published unit landing of each published volume, in reading order,
-// as a text card: verses, title, and the reading link (no picture, by the
-// Editor's ruling of 13 Nov 2026 and §4.3).
+// The commentaries are listed by book; each opens on its own first page.
 const bookDisplayOf = new Map(volumes.map((v) => [v.data.book, v.data.bookDisplay]));
-const volumeUnits = volumes
-  .map((v) => ({
-    volume: v,
-    units: allCommentary
-      .filter((e) => e.data.sectionType === 'unit-landing' && e.data.book === v.data.book)
-      .sort(byReadingOrder)
-      .map((u) => ({
-        id: u.id,
-        title: u.data.title,
-        verses: `${v.data.bookDisplay} ${u.data.passageRef}`,
-      })),
-  }))
-  .filter((vu) => vu.units.length > 0);
 
 // --- Articles ----------------------------------------------------------------
 // Parent articles only (chapters excluded), newest first.
@@ -115,32 +99,15 @@ const latest = [...latestCommentary, ...latestArticles]
     </header>
 
     <div class={`home-doors${articles.length > 0 ? ' home-doors--two' : ''}`}>
-      {volumeUnits.length > 0 && (
-        <section class="home-door" aria-labelledby="door-commentary">
-          <h2 id="door-commentary"><a href="/commentary/">Commentary</a></h2>
-          {volumeUnits.map((vu) => (
-            <Fragment>
-              <p class="home-door__sub">
-                <a href={commentaryUrl(vu.volume.data.book)}>{vu.volume.data.title}</a>
-              </p>
-              <ul class="unit-cards">
-                {vu.units.map((u) => (
-                  <li>
-                    <a class="unit-card" href={commentaryUrl(u.id)}>
-                      <span class="unit-card__verses">{u.verses}</span>
-                      <span class="unit-card__title">{u.title}</span>
-                      <span class="unit-card__action">Start reading</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </Fragment>
-          ))}
-          <p class="home-door__action">
-            <a class="button button--primary" href={commentaryUrl(volumeUnits[0].volume.data.book)}>
-              Read the commentary
-            </a>
-          </p>
+      {volumes.length > 0 && (
+        <section class="home-door" aria-labelledby="commentaries">
+          <h2 id="commentaries">Commentaries</h2>
+          <ul class="home-list">
+            {volumes.map((v) => (
+              <li><a href={commentaryUrl(v.data.book)}>{v.data.bookDisplay}</a></li>
+            ))}
+            {IN_PRODUCTION.map((name) => <li>{name} <span class="home-list__note">(in production)</span></li>)}
+          </ul>
         </section>
       )}
 

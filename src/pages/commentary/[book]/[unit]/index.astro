@@ -18,7 +18,7 @@ import SectionQuotations from '../../../../components/SectionQuotations.astro';
 import Diagram from '../../../../components/Diagram.astro';
 import PageDownloads from '../../../../components/PageDownloads.astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
-import UnitNav from '../../../../components/UnitNav.astro';
+import VolumeNav from '../../../../components/VolumeNav.astro';
 import StudyShelf from '../../../../components/StudyShelf.astro';
 import PrevNext from '../../../../components/PrevNext.astro';
 import PageDates from '../../../../components/PageDates.astro';
@@ -28,7 +28,7 @@ import NextLink from '../../../../components/NextLink.astro';
 import OnwardLinks from '../../../../components/OnwardLinks.astro';
 import { verseLedTitle } from '../../../../lib/onward';
 import { pageVersions, versionUrl, cite } from '../../../../lib/record';
-import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams } from '../../../../lib/site';
+import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams, COMMENTARIES_URL } from '../../../../lib/site';
 
 export async function getStaticPaths() {
   const landings = (await getCollection('commentary'))
@@ -50,9 +50,6 @@ const { book } = splitCommentaryId(entry.id);
 const { Content, headings, remarkPluginFrontmatter } = await render(entry);
 // THE RESHAPED FORM (corpus FWI-195): see `front` in content.config.ts.
 const front = entry.data.front;
-// The passage links to each verse; this line links to what stands after the
-// verses (an excursus, the theology of the section). A front page has no rail.
-const afterVerses = front ? headings.filter((h) => h.depth === 2 && !/^(Overview|Verse \d+)$/.test(h.text)) : [];
 // The footnote apparatus, lifted out of the body by rehype-footnotes-apart so
 // the Next link can stand between the body text and the footnotes (Release D).
 const footnotesHtml: string | undefined = remarkPluginFrontmatter?.footnotesHtml;
@@ -69,7 +66,7 @@ const diagramsBottom = diagrams.filter((x) => (x.position ?? 'bottom') === 'bott
 const vols = await getCollection('volumes');
 const bookDisplay = vols.find((v) => v.data.book === book)?.data.bookDisplay ?? book;
 const crumbs = [
-  { label: 'Commentaries', href: '/commentary/' },
+  { label: 'Commentaries', href: COMMENTARIES_URL },
   { label: bookDisplay, href: volumeUrl(book) },
   { label: d.passageRef ? `${bookDisplay} ${d.passageRef}` : entry.id }, // final crumb unlinked
 ];
@@ -94,8 +91,8 @@ const citation = cite({
   structured={{ crumbs, isPartOf: { name: volumeTitle, url: volumeUrl(book) } }}
   pageMeta={{ date: d.date, revised: d.revised, license: d.license, passageRef: d.passageRef }}
   scholar={{ title: d.title, publicationDate: d.date, pdfUrl: commentaryPdfUrl(entry.id) }}>
-  <div class:list={{ 'unit-layout': !front }}>
-    {!front && <UnitNav unitId={entry.id} />}
+  <div class="unit-layout">
+    <VolumeNav book={book} currentId={entry.id} headings={headings} />
     <article class="reading reading--wide">
       <Breadcrumb crumbs={crumbs} />
       {d.passageRef && <p class="passage-ref">John {d.passageRef}</p>}
@@ -117,12 +114,6 @@ const citation = cite({
             <li><a href={`#verse-${x.v}`}><span class="passage-menu__v">{x.v}</span><span>{x.text}</span></a></li>
           ))}
         </ol>
-      )}
-      {front && (
-        <p class="front-links">
-          {afterVerses.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
-          <a href="#studies">Studies behind this section</a>
-        </p>
       )}
 
       <Content />

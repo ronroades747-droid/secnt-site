@@ -9,7 +9,6 @@ import { sitemapResponse, lastmod, type SitemapUrl } from '../lib/sitemap';
 export const GET: APIRoute = async () => {
   const urls: SitemapUrl[] = [
     { loc: canonical('/') },
-    { loc: canonical('/commentary/') },
     { loc: canonical('/articles/') },
   ];
 

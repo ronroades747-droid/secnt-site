@@ -1,0 +1,99 @@
+---
+// The left bar of a commentary (corpus FWI-195; the Editor's ruling of 26 Dec
+// 2026): the whole volume in one list, the same on every page of it, so no
+// separate contents page is needed. The volume's Introduction, its sections in
+// the order of the text, the Summary and Conclusion, and the Bibliography. The
+// section being read is opened: on its commentary page, the page's own parts;
+// on a study, the section's studies by strand, the strand in use open.
+//
+// Derived from the published pages. On a phone it is one closed control above
+// the title.
+import { getCollection } from 'astro:content';
+import { getVolume } from '../lib/onward';
+import { strandsOf } from '../lib/studies';
+import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
+
+interface Props {
+  book: string;
+  currentId?: string; // the commentary entry shown; undefined on the volume's own page
+  headings?: { depth: number; slug: string; text: string }[]; // a section's commentary page
+}
+const { book, currentId, headings = [] } = Astro.props;
+const volume = await getVolume(book);
+const units = volume?.units ?? [];
+const bibliography = (await getCollection('commentary')).find(
+  (e) => e.data.sectionType === 'bibliography' && e.data.book === book && isVisible(e),
+);
+const items = await Promise.all(
+  units.map(async (u) => {
+    const open = currentId === u.id || !!currentId?.startsWith(u.id + '/');
+    const onFront = currentId === u.id && !!u.landing.data.front;
+    return {
+      id: u.id,
+      url: commentaryUrl(u.id),
+      ref: u.id.endsWith('/summary-and-conclusion') ? null : u.landing.data.passageRef,
+      title: u.id.endsWith('/summary-and-conclusion') ? 'Summary and Conclusion' : u.landing.data.title,
+      parts: onFront ? headings.filter((h) => h.depth === 2) : [],
+      strands: open && !onFront ? await strandsOf(u.id) : [],
+    };
+  }),
+);
+---
+<nav class="unit-nav volume-nav" aria-label="Contents of this commentary">
+  <details class="unit-nav__control" data-volume-nav>
+    <summary class="unit-nav__summary">Contents of this commentary</summary>
+    <div class="unit-nav__sections">
+      <ol>
+        <li>
+          {currentId ? <a href={volumeUrl(book)}>Introduction</a> : <span class="unit-nav__current" aria-current="page">Introduction</span>}
+        </li>
+        {items.map((it) => (
+          <li>
+            {it.id === currentId ? (
+              <span class="unit-nav__current" aria-current="page">{it.ref && <span class="volume-nav__ref">{it.ref}</span>}{it.title}</span>
+            ) : (
+              <a href={it.url}>{it.ref && <span class="volume-nav__ref">{it.ref}</span>}{it.title}</a>
+            )}
+            {it.parts.length > 0 && (
+              <ol class="volume-nav__parts">
+                {it.parts.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+                <li><a href="#studies">Studies</a></li>
+              </ol>
+            )}
+            {it.strands.length > 0 && (
+              <div class="volume-nav__parts">
+                {it.strands.map((s) => (
+                  <details open={s.items.some((x) => x.id === currentId)}>
+                    <summary>{s.label}</summary>
+                    <ol>
+                      {s.items.map((x) => (
+                        <li>
+                          {x.id === currentId ? <span class="unit-nav__current" aria-current="page">{x.text}</span> : <a href={x.url}>{x.text}</a>}
+                        </li>
+                      ))}
+                    </ol>
+                  </details>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+        {bibliography && (
+          <li>
+            {currentId === bibliography.id ? <span class="unit-nav__current" aria-current="page">Bibliography</span> : <a href={commentaryUrl(bibliography.id)}>Bibliography</a>}
+          </li>
+        )}
+      </ol>
+    </div>
+  </details>
+  <script is:inline>
+    (function () {
+      var d = document.currentScript && document.currentScript.previousElementSibling;
+      if (!d || !d.hasAttribute('data-volume-nav')) return;
+      var wide = window.matchMedia('(min-width: 64rem)');
+      var sync = function () { d.open = wide.matches; };
+      sync();
+      if (wide.addEventListener) wide.addEventListener('change', sync);
+    })();
+  </script>
+</nav>

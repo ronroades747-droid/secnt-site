@@ -11,7 +11,7 @@ verseStart: 4
 verseEnd: 5
 sectionType: framing
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-4-5-coordinate-articulation.svg

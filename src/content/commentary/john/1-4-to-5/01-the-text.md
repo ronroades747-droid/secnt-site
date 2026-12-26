@@ -11,7 +11,7 @@ verseStart: 4
 verseEnd: 5
 sectionType: text-critical
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 The exegesis of these two verses proceeds through their four clauses in the order the evangelist composed them, and it proceeds on a fixed text. This first section establishes that text. The unit's text-critical situation is unusual in a clarifying way: nearly all of it is settled before the unit begins, inherited from the reading of John 1:1–3, and only one point of decision belongs to the unit itself. Naming which is which is part of the commentary's discipline of disclosure — the reader is shown where the working text rests on judgments made earlier and where it rests on a judgment made here.
