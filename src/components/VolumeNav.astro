@@ -2,7 +2,7 @@
 // The left bar of a commentary (corpus FWI-195; the Editor's ruling of 26 Dec
 // 2026): the whole volume in one list, the same on every page of it, so no
 // separate contents page is needed. The volume's Introduction, its sections in
-// the order of the text, the Summary and Conclusion, and the Bibliography; the
+// the order of the text, and the Bibliography; the
 // section being read opened to its verses. Then, at the end, every study of the
 // volume, by section and strand, the section being read open.
 //
@@ -10,7 +10,7 @@
 // the title.
 import { getCollection } from 'astro:content';
 import { getVolume } from '../lib/onward';
-import { strandsOf } from '../lib/studies';
+import { strandsOf, isWholeStudy } from '../lib/studies';
 import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
 
 interface Props {
@@ -20,7 +20,8 @@ interface Props {
 }
 const { book, currentId, headings = [] } = Astro.props;
 const volume = await getVolume(book);
-const units = volume?.units ?? [];
+const units = (volume?.units ?? []).filter((u) => !isWholeStudy(u.id));
+const whole = volume?.units.find((u) => isWholeStudy(u.id));
 const bibliography = (await getCollection('commentary')).find(
   (e) => e.data.sectionType === 'bibliography' && e.data.book === book && isVisible(e),
 );
@@ -31,8 +32,8 @@ const items = await Promise.all(
     return {
       id: u.id,
       url: commentaryUrl(u.id),
-      ref: u.id.endsWith('/summary-and-conclusion') ? null : u.landing.data.passageRef,
-      title: u.id.endsWith('/summary-and-conclusion') ? 'Summary and Conclusion' : u.landing.data.title,
+      ref: u.landing.data.passageRef,
+      title: u.landing.data.title,
       parts: onFront ? headings.filter((h) => h.depth === 2) : [],
       open,
       strands: await strandsOf(u.id),
@@ -75,6 +76,16 @@ const items = await Promise.all(
         )}
       </ol>
       <p class="volume-nav__head">Studies</p>
+      {whole && (
+        <details class="volume-nav__studies" open={currentId === whole.id || !currentId}>
+          <summary>The whole Prologue ({whole.landing.data.passageRef})</summary>
+          <ol>
+            <li>
+              {currentId === whole.id ? <span class="unit-nav__current" aria-current="page">{whole.landing.data.title}</span> : <a href={commentaryUrl(whole.id)}>{whole.landing.data.title}</a>}
+            </li>
+          </ol>
+        </details>
+      )}
       {items.filter((it) => it.strands.length > 0).map((it) => (
         <details class="volume-nav__studies" open={it.open}>
           <summary>{it.ref}</summary>

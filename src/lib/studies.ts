@@ -12,6 +12,21 @@ const STRANDS: [string, string[]][] = [
   ['Background', ['introduction', 'engagement', 'pastoral']],
 ];
 
+/** A section's pages in the order its studies are listed. */
+export const byStrand = (
+  a: { data: { sectionType: string; sectionNumber: number } },
+  b: { data: { sectionType: string; sectionNumber: number } },
+) => {
+  const rank = (t: string) => STRANDS.findIndex(([, types]) => types.includes(t));
+  return rank(a.data.sectionType) - rank(b.data.sectionType) || a.data.sectionNumber - b.data.sectionNumber;
+};
+
+/**
+ * The study of the whole Prologue. It is not a section of the commentary, which
+ * ends with the last section's text (the Editor, 26 Dec 2026).
+ */
+export const isWholeStudy = (unitId: string) => unitId.endsWith('/summary-and-conclusion');
+
 // "Exegesis: GREEK — English" → the English, with the Greek beside it.
 const GREEK = /[\u0370-\u03FF\u1F00-\u1FFF]/;
 function split(title: string) {

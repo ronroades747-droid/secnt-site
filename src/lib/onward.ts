@@ -9,6 +9,7 @@
 // never read here at all, so neither can enter any onward link.
 import { getCollection } from 'astro:content';
 import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank } from './site';
+import { byStrand, isWholeStudy } from './studies';
 
 type Entry = any; // a commentary entry
 
@@ -73,11 +74,12 @@ async function volumes() {
           landing,
           ...commentary
             .filter((e) => e.id.startsWith(landing.id + '/'))
-            .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber),
+            // A reshaped section's studies follow the order they are listed in.
+            .sort(landing.data.front ? byStrand : (a, b) => a.data.sectionNumber - b.data.sectionNumber),
         ],
         complete: landing.data.passageComplete === true,
       }));
-    cache.set(book, { book, bookDisplay: v.data.bookDisplay, title: v.data.title, units });
+    cache.set(book, { book, bookDisplay: v.data.bookDisplay, title: v.data.listTitle ?? v.data.title, units });
   }
   return cache;
 }
@@ -139,7 +141,9 @@ export async function onwardFrom(pageId: string): Promise<Onward> {
       },
     };
   }
-  const nextUnit = v.units[ui + 1];
+  // The commentary ends with its last section; the study of the whole is
+  // reached from the Introduction and the left bar.
+  const nextUnit = v.units[ui + 1] && !isWholeStudy(v.units[ui + 1].id) ? v.units[ui + 1] : undefined;
   if (nextUnit) {
     return { kind: 'unit', next: { url: commentaryUrl(nextUnit.id), label: unitLabel(v, nextUnit) } };
   }

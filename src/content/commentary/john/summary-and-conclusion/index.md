@@ -11,7 +11,7 @@ verseStart: 1
 verseEnd: 18
 sectionType: unit-landing
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 passageComplete: true
 draft: false
 diagram:
