@@ -9,6 +9,7 @@ sectionNumber: 4
 verseStart: 14
 verseEnd: 18
 sectionType: framing
+study: 75
 license: CC-BY-4.0
 hasLecture: false
 draft: false

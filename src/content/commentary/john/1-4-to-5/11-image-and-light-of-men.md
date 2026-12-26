@@ -10,6 +10,7 @@ sectionNumber: 11
 verseStart: 4
 verseEnd: 5
 sectionType: theology
+study: 34
 license: CC-BY-4.0
 hasLecture: false
 draft: false

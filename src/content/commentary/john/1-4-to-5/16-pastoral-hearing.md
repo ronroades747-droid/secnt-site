@@ -10,6 +10,7 @@ sectionNumber: 16
 verseStart: 4
 verseEnd: 5
 sectionType: pastoral
+study: 40
 license: CC-BY-4.0
 hasLecture: false
 draft: false

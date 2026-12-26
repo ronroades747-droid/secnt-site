@@ -10,6 +10,7 @@ sectionNumber: 8
 verseStart: 5
 verseEnd: 5
 sectionType: exegesis
+study: 27
 license: CC-BY-4.0
 hasLecture: false
 draft: false

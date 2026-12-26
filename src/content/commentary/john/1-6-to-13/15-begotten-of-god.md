@@ -10,6 +10,7 @@ sectionNumber: 15
 verseStart: 13
 verseEnd: 13
 sectionType: exegesis
+study: 47
 license: CC-BY-4.0
 hasLecture: false
 draft: false

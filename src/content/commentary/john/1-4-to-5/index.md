@@ -44,13 +44,13 @@ Everything that has come to be has its life in the Word. And that life was the l
 
 **In him was life.** Verse 3 said that all things were made *through* him. Now John says that they live *in* him. The life he means is first of all God's own life, which no one made. Every other life there is depends on it. The Word did not make the world and then leave it to run by itself.
 
-<p class="study-link">Study: <a href="/commentary/john/1-4-to-5/06-ontology-life-in-him/">Ontology, the Life in the Word</a></p>
+<p class="study-link">Study 25: <a href="/commentary/john/1-4-to-5/06-ontology-life-in-him/">Ontology, the Life in the Word</a></p>
 
 **The life was the light.** The same life, turned toward us, is light. It lets us see, and what it lets us see is God. John is not speaking here of sunlight, though Genesis is still in his mind, or only of human reason. The light is the Word himself, making God known. Later in the Gospel Jesus will say it in his own voice: "I am the light of the world" (8:12).
 
 **Of men.** John means the whole human race, everyone without exception. He is telling us whose light this is, and not yet who will receive it. We were made in God's image, and so we are the creatures who were made to receive this light. In that sense it is our own.
 
-<p class="study-link">Study: <a href="/commentary/john/1-4-to-5/07-anthropology-light-of-men/">Anthropology, the Light of Men</a></p>
+<p class="study-link">Study 26: <a href="/commentary/john/1-4-to-5/07-anthropology-light-of-men/">Anthropology, the Light of Men</a></p>
 
 ### What it means for us
 
@@ -74,13 +74,13 @@ The light goes on shining, and it shines in the darkness. The darkness did not o
 
 **In the darkness.** The darkness is the human race turned away from God. It is sin, and it is not knowing him. It is real, but it is not a second god, equal and opposite to the first, and it is not what we were made to be. Notice where the light shines. It does not shine *at* the darkness from a safe distance. It shines *in* it, and the darkness around it is still dark.
 
-<p class="study-link">Study: <a href="/commentary/john/1-4-to-5/08-cosmology-light-in-darkness/">Cosmology, the Light in the Darkness</a></p>
+<p class="study-link">Study 27: <a href="/commentary/john/1-4-to-5/08-cosmology-light-in-darkness/">Cosmology, the Light in the Darkness</a></p>
 
 **Did not overcome it.** The Greek word can mean two things. It can mean to grasp something with the mind, and it can mean to seize it and put it down. We think John means both, and English has to choose. The darkness did not understand the light. The next verses will show that, when the world does not know him. And the darkness could not put the light out.
 
 **It shines, and the darkness did not.** The shining goes on. The darkness has had its answer already, and it has failed.
 
-<p class="study-link">Study: <a href="/commentary/john/1-4-to-5/09-soteriology-not-overcome/">Soteriology, the Darkness's Failure</a></p>
+<p class="study-link">Study 28: <a href="/commentary/john/1-4-to-5/09-soteriology-not-overcome/">Soteriology, the Darkness's Failure</a></p>
 
 ### What it means for us
 

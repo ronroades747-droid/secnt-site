@@ -48,23 +48,23 @@ John makes three short statements about the Word, and each uses the same plain v
 
 **Was.** John does not mean that the Word is very old. He means that the Word had no beginning. Greek has a verb for things that come to be, and John uses it in verse 3 for everything else. He does not use it of the Word here.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/06-en-arche/">The Word in the Beginning</a></p>
+<p class="study-link">Study 7: <a href="/commentary/john/1-1-to-3/06-en-arche/">The Word in the Beginning</a></p>
 
 **The Word.** God spoke, and the world came to be. The word of the LORD came to the prophets. Jewish writers told of Wisdom, who was with God at creation, and Greek thinkers had a "word" of their own. John's first readers would have heard some of this. But he is not taking up an idea and fitting Jesus to it. He begins from Jesus and reaches for the highest word his readers had. What the title means, the Gospel will tell us by telling his story.
 
 **With God.** This is more than "beside God". The Word is turned toward God, in living fellowship with him. So the Word is someone and not something, and he is distinct from the God he is with. John comes back to this at the end of the Prologue, where the only Son is "in the bosom of the Father" (1:18).
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/07-pros-ton-theon/">The Word with God</a></p>
+<p class="study-link">Study 8: <a href="/commentary/john/1-1-to-3/07-pros-ton-theon/">The Word with God</a></p>
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
+<p class="study-link">Study 1: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
 
 **Was God.** The verse has been climbing to this. John does not say that the Word was *a god*, one divine being among others. He does not say only that the Word was *godlike*. Nor does he say that the Word and the Father are the same person, for the Word is *with* him. He says that the Word is, in his very nature, what God is. We hold nothing in this section more firmly.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/08-theos-en-ho-logos/">The Word's Full Deity</a></p>
+<p class="study-link">Study 9: <a href="/commentary/john/1-1-to-3/08-theos-en-ho-logos/">The Word's Full Deity</a></p>
 
 **Each half guards the other.** "With God" keeps us from thinking that the Word is only the Father under another name. "Was God" keeps us from thinking that he is something less than God. Drop either one, and the other will be misread.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/09-three-clauses-two-guards/">Three Clauses, Two Guards</a></p>
+<p class="study-link">Study 10: <a href="/commentary/john/1-1-to-3/09-three-clauses-two-guards/">Three Clauses, Two Guards</a></p>
 
 ### What it means for us
 
@@ -90,7 +90,7 @@ This one, the Word just described, was in the beginning with God.
 
 **What John repeats, and what he leaves.** He says again "in the beginning" and "with God". He does not say again "was God". He is getting ready for verse 3. Before he tells us that all things were made through the Word, he makes sure we remember that the Word is a person who is with God.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/10-houtos/">The Resumptive-Emphatic Hinge of Verse 2</a></p>
+<p class="study-link">Study 11: <a href="/commentary/john/1-1-to-3/10-houtos/">The Resumptive-Emphatic Hinge of Verse 2</a></p>
 
 ### What it means for us
 
@@ -114,15 +114,15 @@ Everything that exists came to be through the Word. Then John says it again from
 
 **Through him.** The Word was not a tool in God's hand, or a lesser helper standing between God and the world. He is with God, and he is God, and through him God made all things.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/11-panta-di-autou/">Universal Scope and Personally-Distinct Agency</a></p>
+<p class="study-link">Study 12: <a href="/commentary/john/1-1-to-3/11-panta-di-autou/">Universal Scope and Personally-Distinct Agency</a></p>
 
 **Not even one thing.** The second half does more than repeat the first. It shuts the door on every exception. Nothing was made apart from him, nothing was made by some go-between, and no rival had a hand in it.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/12-oude-hen/">The Absolute Foreclosure</a></p>
+<p class="study-link">Study 13: <a href="/commentary/john/1-1-to-3/12-oude-hen/">The Absolute Foreclosure</a></p>
 
 **Where the verse ends.** Many Bibles close verse 3 with the words "that has been made". The question is whether those words finish verse 3 or begin verse 4. We take them with verse 4: "What has come to be, in him was life." The evidence leans that way, but it is not beyond dispute, and one good modern edition of the Greek prints it the other way. What verse 3 says about creation is the same on either reading.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/01-the-text/">Settling the Form and the Punctuation</a></p>
+<p class="study-link">Study 6: <a href="/commentary/john/1-1-to-3/01-the-text/">Settling the Form and the Punctuation</a></p>
 
 ### What it means for us
 

@@ -10,6 +10,7 @@ sectionNumber: 16
 verseStart: 6
 verseEnd: 13
 sectionType: synthesis
+study: 48
 license: CC-BY-4.0
 hasLecture: false
 draft: false

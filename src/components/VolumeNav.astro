@@ -2,15 +2,15 @@
 // The left bar of a commentary (corpus FWI-195; the Editor's ruling of 26 Dec
 // 2026): the whole volume in one list, the same on every page of it, so no
 // separate contents page is needed. The volume's Introduction, its sections in
-// the order of the text, and the Bibliography; the
-// section being read opened to its verses. Then, at the end, every study of the
-// volume, by section and strand, the section being read open.
+// the order of the text, and the Bibliography; the section being read opened to
+// its verses. Then every study of the volume by its number: those of the whole
+// passage first, then each section's, by strand.
 //
 // Derived from the published pages. On a phone it is one closed control above
 // the title.
 import { getCollection } from 'astro:content';
 import { getVolume } from '../lib/onward';
-import { strandsOf, isWholeStudy } from '../lib/studies';
+import { strandsOf, wholeStudies, isWholeStudy } from '../lib/studies';
 import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
 
 interface Props {
@@ -20,14 +20,16 @@ interface Props {
 }
 const { book, currentId, headings = [] } = Astro.props;
 const volume = await getVolume(book);
-const units = (volume?.units ?? []).filter((u) => !isWholeStudy(u.id));
-const whole = volume?.units.find((u) => isWholeStudy(u.id));
+const units = (volume?.units ?? []).filter((u) => !isWholeStudy(u.landing));
+const whole = await wholeStudies(book);
+const onWhole = whole.some((x) => x.id === currentId);
+const wholeLabel = (await getCollection('volumes')).find((v) => v.data.book === book)?.data.wholeLabel ?? 'The whole passage';
 const bibliography = (await getCollection('commentary')).find(
   (e) => e.data.sectionType === 'bibliography' && e.data.book === book && isVisible(e),
 );
 const items = await Promise.all(
   units.map(async (u) => {
-    const open = currentId === u.id || !!currentId?.startsWith(u.id + '/');
+    const open = !onWhole && (currentId === u.id || !!currentId?.startsWith(u.id + '/'));
     const onFront = currentId === u.id && !!u.landing.data.front;
     return {
       id: u.id,
@@ -76,13 +78,11 @@ const items = await Promise.all(
         )}
       </ol>
       <p class="volume-nav__head">Studies</p>
-      {whole && (
-        <details class="volume-nav__studies" open={currentId === whole.id || !currentId}>
-          <summary>The whole Prologue ({whole.landing.data.passageRef})</summary>
+      {whole.length > 0 && (
+        <details class="volume-nav__studies" open={onWhole || !currentId}>
+          <summary>{wholeLabel}</summary>
           <ol>
-            <li>
-              {currentId === whole.id ? <span class="unit-nav__current" aria-current="page">{whole.landing.data.title}</span> : <a href={commentaryUrl(whole.id)}>{whole.landing.data.title}</a>}
-            </li>
+            {whole.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current volume-nav__study" aria-current="page"><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></span> : <a class="volume-nav__study" href={x.url}><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></a>}</li>)}
           </ol>
         </details>
       )}
@@ -95,7 +95,7 @@ const items = await Promise.all(
               <ol>
                 {s.items.map((x) => (
                   <li>
-                    {x.id === currentId ? <span class="unit-nav__current" aria-current="page">{x.text}</span> : <a href={x.url}>{x.text}</a>}
+                    {x.id === currentId ? <span class="unit-nav__current volume-nav__study" aria-current="page"><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></span> : <a class="volume-nav__study" href={x.url}><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></a>}
                   </li>
                 ))}
               </ol>

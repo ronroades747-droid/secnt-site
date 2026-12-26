@@ -9,6 +9,7 @@ sectionNumber: 7
 verseStart: 1
 verseEnd: 1
 sectionType: exegesis
+study: 8
 license: CC-BY-4.0
 hasLecture: false
 draft: false

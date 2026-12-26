@@ -15,6 +15,8 @@ diagram:
   alt: "The Prologue's macro-tense spine. The three governing verb-tenses are laid left to right along a single line: ἦν (being), ἐγένετο (coming-to-be), and ὃ γέγονεν (resulting-state). Four ἦν cluster at the opening across vv. 1–2; the line steps down at the turn, where the tense becomes ἐγένετο twice at v. 3 and then ὃ γέγονεν at the v. 3 → v. 4 boundary; the being-tense ἦν then recurs down the Prologue's length (vv. 9, 10, 15, 18). The line runs beneath the three movements — foyer (vv. 1–5), history (vv. 6–13), closure (vv. 14–18) — with the 1:1–3 unit marked at the opening."
   caption: "The macro-tense spine: the Prologue's governing tenses read along the line. Four ἦν at the opening (vv. 1–2), the turn to ἐγένετο and ὃ γέγονεν at v. 3, and ἦν recurring down the unit's length — eternal being set against created becoming."
   position: anchor
+study: 3
+studyScope: whole
 license: CC-BY-4.0
 hasLecture: false
 draft: false

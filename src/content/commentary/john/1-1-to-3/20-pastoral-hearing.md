@@ -9,6 +9,7 @@ sectionNumber: 20
 verseStart: 1
 verseEnd: 3
 sectionType: pastoral
+study: 23
 license: CC-BY-4.0
 hasLecture: false
 draft: false

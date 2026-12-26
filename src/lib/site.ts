@@ -33,6 +33,8 @@ export const SITE = {
 // first page (corpus FWI-195; the Editor's ruling of 26 Dec 2026). There is no
 // contents page between; /commentary/ redirects here.
 export const COMMENTARIES_URL = '/#commentaries';
+// So too the articles; /articles/ redirects here.
+export const ARTICLES_URL = '/#articles';
 // Named on that list, without a link, until the first section is published.
 export const IN_PRODUCTION = ['Jude'];
 

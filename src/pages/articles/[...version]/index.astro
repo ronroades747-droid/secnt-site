@@ -8,7 +8,7 @@ import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import PageRecord from '../../../components/PageRecord.astro';
-import { articleUrl, isVisible } from '../../../lib/site';
+import { articleUrl, isVisible, ARTICLES_URL } from '../../../lib/site';
 import { parseVersionId, pageVersions, cite, articleOrigin, formatIsoDate } from '../../../lib/record';
 
 export async function getStaticPaths() {
@@ -45,7 +45,7 @@ const pdf = vd.pdf ?? d.pdf;
   pageMeta={{ date: d.date, license: d.license, versionDate: date }} noindex>
   <article class="reading">
     <Breadcrumb crumbs={[
-      { label: 'Articles', href: '/articles/' },
+      { label: 'Articles', href: ARTICLES_URL },
       { label: d.title, href: articleUrl(page.id) },
       { label: `Version of ${formatIsoDate(date)}` },
     ]} />

@@ -122,6 +122,8 @@ const volumes = defineCollection({
       // it (the Editor, 26 Dec 2026). Absent → the title and the book.
       listTitle: z.string().optional(),
       passage: z.string().optional(),
+      // The heading of its studies of the whole passage, in the left bar.
+      wholeLabel: z.string().optional(),
       author: z.string().default('Ronald E. Roades'),
       date: z.coerce.date(),
       updated: z.coerce.date().optional(),
@@ -289,6 +291,11 @@ const commentary = defineCollection({
       // as studies. Present → the landing renders as that page. `passage` is the
       // translation, one item per verse; it is the page's menu, and each verse
       // links to its "Verse N" heading in the body.
+      // A study's number (corpus: Reshape/Studies — Numbered List.md). Given once
+      // and never changed, because the printed book carries it. `whole` marks a
+      // study of the whole passage, listed apart from the sections.
+      study: z.number().int().positive().optional(),
+      studyScope: z.enum(['whole']).optional(),
       front: z
         .object({ passage: z.array(z.object({ v: z.number().int().positive(), text: z.string() })).min(1) })
         .optional(),

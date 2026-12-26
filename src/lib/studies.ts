@@ -12,20 +12,13 @@ const STRANDS: [string, string[]][] = [
   ['Background', ['introduction', 'engagement', 'pastoral']],
 ];
 
-/** A section's pages in the order its studies are listed. */
-export const byStrand = (
-  a: { data: { sectionType: string; sectionNumber: number } },
-  b: { data: { sectionType: string; sectionNumber: number } },
-) => {
-  const rank = (t: string) => STRANDS.findIndex(([, types]) => types.includes(t));
-  return rank(a.data.sectionType) - rank(b.data.sectionType) || a.data.sectionNumber - b.data.sectionNumber;
-};
+type Page = { id: string; data: { study?: number; studyScope?: string } };
 
-/**
- * The study of the whole Prologue. It is not a section of the commentary, which
- * ends with the last section's text (the Editor, 26 Dec 2026).
- */
-export const isWholeStudy = (unitId: string) => unitId.endsWith('/summary-and-conclusion');
+/** Studies in the order of their numbers. */
+export const byNumber = (a: Page, b: Page) => (a.data.study ?? Infinity) - (b.data.study ?? Infinity);
+
+/** A study of the whole passage, not of one section. */
+export const isWholeStudy = (e: Page) => e.data.studyScope === 'whole';
 
 // "Exegesis: GREEK — English" → the English, with the Greek beside it.
 const GREEK = /[\u0370-\u03FF\u1F00-\u1FFF]/;
@@ -36,16 +29,25 @@ function split(title: string) {
   return { text: bare, greek: null };
 }
 
-export type Study = { id: string; url: string; text: string; greek: string | null };
+export type Study = { id: string; url: string; number?: number; text: string; greek: string | null };
 
+const studyOf = (p: any): Study => ({ id: p.id, url: commentaryUrl(p.id), number: p.data.study, ...split(p.data.title) });
+
+/** A section's own studies, by strand. */
 export async function strandsOf(unitId: string): Promise<{ label: string; items: Study[] }[]> {
   const pages = (await getCollection('commentary'))
-    .filter((e) => e.id.startsWith(unitId + '/') && isVisible(e))
-    .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber);
+    .filter((e) => e.id.startsWith(unitId + '/') && isVisible(e) && !isWholeStudy(e))
+    .sort(byNumber);
   return STRANDS.map(([label, types]) => ({
     label,
-    items: pages
-      .filter((p) => types.includes(p.data.sectionType))
-      .map((p) => ({ id: p.id, url: commentaryUrl(p.id), ...split(p.data.title) })),
+    items: pages.filter((p) => types.includes(p.data.sectionType)).map(studyOf),
   })).filter((s) => s.items.length > 0);
+}
+
+/** The studies of the whole passage. */
+export async function wholeStudies(book: string): Promise<Study[]> {
+  return (await getCollection('commentary'))
+    .filter((e) => e.data.book === book && isVisible(e) && isWholeStudy(e))
+    .sort(byNumber)
+    .map(studyOf);
 }

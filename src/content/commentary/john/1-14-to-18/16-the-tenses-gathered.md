@@ -10,6 +10,7 @@ verseStart: 14
 verseEnd: 18
 sectionType: synthesis
 tocGroup: "The synthesis close"
+study: 72
 license: CC-BY-4.0
 hasLecture: false
 draft: false

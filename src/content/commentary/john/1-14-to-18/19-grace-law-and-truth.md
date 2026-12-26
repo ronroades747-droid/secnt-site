@@ -10,6 +10,7 @@ verseStart: 14
 verseEnd: 18
 sectionType: theology
 tocGroup: "The theology"
+study: 82
 license: CC-BY-4.0
 hasLecture: false
 draft: false

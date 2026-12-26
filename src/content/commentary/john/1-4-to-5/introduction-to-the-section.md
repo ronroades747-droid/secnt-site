@@ -10,6 +10,7 @@ sectionNumber: 0
 verseStart: 4
 verseEnd: 5
 sectionType: introduction
+study: 38
 license: CC-BY-4.0
 hasLecture: false
 draft: false

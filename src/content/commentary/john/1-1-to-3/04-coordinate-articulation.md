@@ -15,6 +15,8 @@ diagram:
   alt: "The Prologue's two architectural mechanisms drawn on one baseline. Above, the foyer-bracket arcs: ARC 1 spans v. 1 to v. 18, ARC 2 spans v. 3 to v. 18, and a third, dimmed arc — the v. 4 / v. 14 pair, engaged at John 1:14 — is held provisional. Below, the macro-tense spine runs left to right: four ἦν cluster at vv. 1–2, the line steps down where the tense turns to ἐγένετο at v. 3 and ὃ γέγονεν at the v. 3 → v. 4 boundary. Two points where the arcs and the spine coincide are marked in gold: at the opening, where the v. 1 foyer pole meets the eternal-being ἦν, and — most sharply, tied together — at v. 3, where the foyer pole of the v. 3 / v. 18 bracket falls on the hinge at which the spine turns from being to becoming."
   caption: "Coordinate articulation: the synchronic foyer-bracket and the diachronic macro-tense spine on a single baseline. The two mechanisms meet at shared termini — at the opening, and most sharply at v. 3, where πάντα δι' αὐτοῦ ἐγένετο is at once a foyer pole and the hinge of the tense-spine. The v. 4 / v. 14 arc is shown dimmed: the one pair still to be discharged, at 1:14."
   position: anchor
+study: 4
+studyScope: whole
 license: CC-BY-4.0
 hasLecture: false
 draft: false

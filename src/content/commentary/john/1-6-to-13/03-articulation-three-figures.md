@@ -10,6 +10,7 @@ sectionNumber: 3
 verseStart: 6
 verseEnd: 13
 sectionType: framing
+study: 50
 license: CC-BY-4.0
 hasLecture: false
 draft: false

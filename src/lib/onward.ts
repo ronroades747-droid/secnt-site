@@ -8,8 +8,8 @@
 // A draft is never linked, and a version page (the `versions` collection) is
 // never read here at all, so neither can enter any onward link.
 import { getCollection } from 'astro:content';
-import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank } from './site';
-import { byStrand, isWholeStudy } from './studies';
+import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank, ARTICLES_URL } from './site';
+import { byNumber, isWholeStudy } from './studies';
 
 type Entry = any; // a commentary entry
 
@@ -74,8 +74,8 @@ async function volumes() {
           landing,
           ...commentary
             .filter((e) => e.id.startsWith(landing.id + '/'))
-            // A reshaped section's studies follow the order they are listed in.
-            .sort(landing.data.front ? byStrand : (a, b) => a.data.sectionNumber - b.data.sectionNumber),
+            // A reshaped section's studies follow their numbers.
+            .sort(landing.data.front ? byNumber : (a, b) => a.data.sectionNumber - b.data.sectionNumber),
         ],
         complete: landing.data.passageComplete === true,
       }));
@@ -118,32 +118,45 @@ export type Onward =
 const unitLabel = (v: Volume, u: Unit) =>
   `${v.bookDisplay} ${u.landing.data.passageRef} · ${u.landing.data.title}`;
 
+/**
+ * The run of pages a page is read in: the section's commentary page and its
+ * own studies; or, for a study of the whole passage, those studies alone.
+ */
+export function runOf(v: Volume, pageId: string): { pages: Entry[]; unitIndex: number } | null {
+  const whole = v.units.flatMap((u) => u.pages).filter(isWholeStudy).sort(byNumber);
+  if (whole.some((p) => p.id === pageId)) return { pages: whole, unitIndex: -1 };
+  const unitIndex = v.units.findIndex((u) => u.pages.some((p) => p.id === pageId));
+  if (unitIndex < 0) return null;
+  return { pages: v.units[unitIndex].pages.filter((p) => !isWholeStudy(p)), unitIndex };
+}
+
 export async function onwardFrom(pageId: string): Promise<Onward> {
   const book = pageId.split('/')[0];
   const v = await getVolume(book);
   if (!v) return { kind: 'none' };
-  const ui = v.units.findIndex((u) => pageId === u.id || pageId.startsWith(u.id + '/'));
-  if (ui < 0) return { kind: 'none' };
+  const run = runOf(v, pageId);
+  if (!run) return { kind: 'none' };
+  // After the studies of the whole passage, the first section.
+  const ui = run.unitIndex;
   const unit = v.units[ui];
-  const pi = unit.pages.findIndex((p) => p.id === pageId);
-  if (pi < 0) return { kind: 'none' };
+  const pi = run.pages.findIndex((p) => p.id === pageId);
 
   // A reshaped section's front page leads on to the next section, not into
   // its own studies, which it links where they are needed (corpus FWI-195).
-  const isFront = pi === 0 && unit.landing.data.front;
-  const nextPage = isFront ? undefined : unit.pages[pi + 1];
+  const isFront = pi === 0 && unit?.landing.data.front;
+  const nextPage = isFront ? undefined : run.pages[pi + 1];
   if (nextPage) {
     return {
       kind: 'page',
       next: {
         url: commentaryUrl(nextPage.id),
-        label: nextPage.data.sectionType === 'unit-landing' ? 'Introduction' : nextPage.data.title,
+        label: nextPage.id === unit?.id ? 'Introduction' : nextPage.data.title,
       },
     };
   }
   // The commentary ends with its last section; the study of the whole is
   // reached from the Introduction and the left bar.
-  const nextUnit = v.units[ui + 1] && !isWholeStudy(v.units[ui + 1].id) ? v.units[ui + 1] : undefined;
+  const nextUnit = v.units.slice(ui + 1).find((u) => !isWholeStudy(u.landing));
   if (nextUnit) {
     return { kind: 'unit', next: { url: commentaryUrl(nextUnit.id), label: unitLabel(v, nextUnit) } };
   }
@@ -152,7 +165,7 @@ export async function onwardFrom(pageId: string): Promise<Onward> {
   return {
     kind: 'volume',
     contents: { url: volumeUrl(book), label: v.title },
-    articles: hasArticles ? { url: '/articles/', label: 'Articles' } : null,
+    articles: hasArticles ? { url: ARTICLES_URL, label: 'Articles' } : null,
   };
 }
 

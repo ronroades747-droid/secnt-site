@@ -16,7 +16,7 @@ const shelves = await strandsOf(unitId);
         <h3>{s.label}</h3>
         <ul>
           {s.items.map((it) => (
-            <li><a href={it.url}>{it.text}</a>{it.greek && <span class="study-shelf__greek" lang="grc">{it.greek}</span>}</li>
+            <li>{it.number && <span class="study-shelf__n">{it.number}</span>}<a href={it.url}>{it.text}</a>{it.greek && <span class="study-shelf__greek" lang="grc">{it.greek}</span>}</li>
           ))}
         </ul>
       </div>

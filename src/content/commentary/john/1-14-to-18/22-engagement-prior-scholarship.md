@@ -11,6 +11,7 @@ verseStart: 14
 verseEnd: 18
 sectionType: engagement
 tocGroup: "The engagement and the pastoral close"
+study: 86
 license: CC-BY-4.0
 hasLecture: false
 draft: false

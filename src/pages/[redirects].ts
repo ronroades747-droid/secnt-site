@@ -23,7 +23,7 @@
 // 4. THE AID IMAGES. Removed after Release B on the Editor's word (13 Nov
 //    2026); anything under /slides/<aid>/ goes where that aid's page goes.
 import { getCollection } from 'astro:content';
-import { commentaryUrl, lectureUrl, normalizeId, isVisible, COMMENTARIES_URL } from '../lib/site';
+import { commentaryUrl, lectureUrl, normalizeId, isVisible, COMMENTARIES_URL, ARTICLES_URL } from '../lib/site';
 
 export function getStaticPaths() {
   return [{ params: { redirects: '_redirects' } }];
@@ -64,8 +64,8 @@ export async function GET() {
   rules.push(['/slides/', contents]);
   for (const cycle of cycles) rules.push([`/slides/${cycle.id}/`, contents]);
 
-  // 5. The former contents page of all commentaries.
-  rules.push(['/commentary/', COMMENTARIES_URL]);
+  // 5. The former contents pages: each work is listed on the home page.
+  rules.push(['/commentary/', COMMENTARIES_URL], ['/articles/', ARTICLES_URL]);
 
   const seen = new Set<string>();
   const lines: string[] = [];

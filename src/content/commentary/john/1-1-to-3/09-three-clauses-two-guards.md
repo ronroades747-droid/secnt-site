@@ -9,6 +9,7 @@ sectionNumber: 9
 verseStart: 1
 verseEnd: 1
 sectionType: synthesis
+study: 10
 license: CC-BY-4.0
 hasLecture: false
 draft: false

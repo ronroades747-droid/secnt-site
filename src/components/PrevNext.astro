@@ -4,7 +4,7 @@
 // straight through the unit without returning to the contents list. Draft-aware
 // via isVisible, so it only steps between published pairs.
 import { commentaryUrl } from '../lib/site';
-import { getVolume, onwardFrom } from '../lib/onward';
+import { getVolume, onwardFrom, runOf } from '../lib/onward';
 
 interface Props {
   unitId: string;
@@ -12,11 +12,12 @@ interface Props {
 }
 const { unitId, currentId } = Astro.props;
 
-const unit = (await getVolume(unitId.split('/')[0]))?.units.find((u) => u.id === unitId);
-const seq = (unit?.pages ?? []).map((p) => ({
+const volume = await getVolume(unitId.split('/')[0]);
+const run = volume && runOf(volume, currentId ?? unitId);
+const seq = (run?.pages ?? []).map((p) => ({
   id: p.id,
   url: commentaryUrl(p.id),
-  label: p.id === unitId ? (p.data.front ? 'The commentary' : 'Introduction') : p.data.title,
+  label: p.id === unitId && !p.data.study ? (p.data.front ? 'The commentary' : 'Introduction') : p.data.title,
 }));
 
 const current = currentId ?? unitId;

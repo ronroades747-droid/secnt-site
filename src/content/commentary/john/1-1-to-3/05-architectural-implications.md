@@ -9,6 +9,7 @@ sectionNumber: 5
 verseStart: 1
 verseEnd: 3
 sectionType: framing
+study: 15
 license: CC-BY-4.0
 hasLecture: false
 draft: false

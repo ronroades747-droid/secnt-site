@@ -10,6 +10,7 @@ sectionNumber: 15
 verseStart: 4
 verseEnd: 5
 sectionType: engagement
+study: 39
 license: CC-BY-4.0
 hasLecture: false
 draft: false

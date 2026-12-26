@@ -67,8 +67,8 @@ const articles = (await getCollection('articles'))
       )}
 
       {articles.length > 0 && (
-        <section class="home-door" aria-labelledby="door-articles">
-          <h2 id="door-articles">Articles</h2>
+        <section class="home-door" aria-labelledby="articles">
+          <h2 id="articles">Articles</h2>
           <ul class="article-cards">
             {articles.map((a) => (
               <li>

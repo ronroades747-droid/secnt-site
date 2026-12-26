@@ -10,6 +10,7 @@ sectionNumber: 17
 verseStart: 1
 verseEnd: 3
 sectionType: theology
+study: 19
 license: CC-BY-4.0
 hasLecture: false
 draft: false

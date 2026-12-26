@@ -15,6 +15,7 @@ diagram:
   alt: "The creational pivot of the macro-tense spine at the v. 3 → v. 4 hinge. A single line carries the spine: four ἦν cluster at the eternal-being level across vv. 1–2, the line steps down to ἐγένετο twice at v. 3 (πάντα δι' αὐτοῦ ἐγένετο, the outward agency of creation), then rises through the perfect ὃ γέγονεν — the standing result, marked as the bridge — and returns by an arrow up to the being-level at v. 4a (ζωὴ ἦν), where the preposition has shifted from the outward δι' αὐτοῦ to the in-him locus ἐν αὐτῷ. The unit 1:1–3 and the foyer (vv. 1–5) are marked beneath."
   caption: "The creational pivot: the macro-tense spine turns and returns across the v. 3 → v. 4 boundary. Eternal being (ἦν) descends into created becoming (ἐγένετο) at v. 3, and the perfect ὃ γέγονεν bridges back up to being at v. 4a — δι' αὐτοῦ giving way to ἐν αὐτῷ, outward agency to in-him locus."
   position: anchor
+study: 14
 license: CC-BY-4.0
 hasLecture: false
 draft: false

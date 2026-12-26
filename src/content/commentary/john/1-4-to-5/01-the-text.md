@@ -10,6 +10,7 @@ sectionNumber: 1
 verseStart: 4
 verseEnd: 5
 sectionType: text-critical
+study: 24
 license: CC-BY-4.0
 hasLecture: false
 draft: false

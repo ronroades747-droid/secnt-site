@@ -10,6 +10,8 @@ sectionNumber: 0
 verseStart: 1
 verseEnd: 18
 sectionType: unit-landing
+study: 5
+studyScope: whole
 license: CC-BY-4.0
 hasLecture: false
 passageComplete: true

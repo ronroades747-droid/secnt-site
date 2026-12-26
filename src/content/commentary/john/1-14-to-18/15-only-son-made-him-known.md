@@ -11,6 +11,7 @@ verseStart: 18
 verseEnd: 18
 sectionType: exegesis
 tocGroup: "Part three — the ground and the declaration (1:16–18)"
+study: 71
 license: CC-BY-4.0
 hasLecture: false
 draft: false

@@ -427,6 +427,9 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 .volume-nav__studies > summary:hover { color: var(--color-gold); }
 .volume-nav__strand { margin: 0.45rem 0 0; color: var(--color-meta); font-size: 0.82rem; }
 .volume-nav__studies a, .volume-nav__studies .unit-nav__current { font-size: 0.9rem; padding: 0.22rem 0; }
+.unit-nav a.volume-nav__study, .unit-nav span.volume-nav__study { display: flex; gap: 0.55rem; }
+.volume-nav__n { flex: 0 0 1.3rem; text-align: right; color: var(--color-meta); font-variant-numeric: tabular-nums; }
+.study-shelf__n { color: var(--color-meta); margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
 .unit-card--soon .unit-card__title { color: var(--color-meta); }
 
 /* A reshaped section's front page (corpus FWI-195): the passage as the menu,

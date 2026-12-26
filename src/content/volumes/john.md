@@ -5,6 +5,7 @@ book: john
 bookDisplay: John
 listTitle: "The Prologue to the Gospel of John"
 passage: "John 1:1–18"
+wholeLabel: "The whole Prologue (1:1–18)"
 date: 2026-05-30
 revised: 2026-12-08
 license: CC-BY-4.0
@@ -45,13 +46,13 @@ The second is *came to be*. All things *came to be* through him. A man *came*, s
 
 So the two verbs mark the line between God and everything he has made. The wonder of the Prologue is that the one who always *was* came to be what we are, and did not stop being who he was.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/03-macro-tense-spine/">The Macro-Tense Spine</a></p>
+<p class="study-link">Study 3: <a href="/commentary/john/1-1-to-3/03-macro-tense-spine/">The Macro-Tense Spine</a></p>
 
 ### The centre
 
 The Prologue rises to verse 14: "And the Word became flesh". It is the high point, and it is also the decisive turn, where eternity and history meet in one person. What comes before leads up to it. What comes after bears witness to it, tells what we have received from it, and ends with the Son making the Father known.
 
-<p class="study-link">Study: <a href="/commentary/john/summary-and-conclusion/">The Prologue Whole: Summary and Conclusion</a></p>
+<p class="study-link">Study 5: <a href="/commentary/john/summary-and-conclusion/">The Prologue Whole: Summary and Conclusion</a></p>
 
 ## The Foyer
 
@@ -69,9 +70,9 @@ We have found the picture truer still. The front of this foyer and the back of i
 
 So the reader is held, from the first verse to the last, inside the fellowship of the Father and the Son. Everything the Gospel goes on to tell takes place there. When we read of Jesus tired at a well, or weeping at a grave, or lifted up on a cross, we already know who he is.
 
-<p class="study-link">Study: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
+<p class="study-link">Study 1: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
 
-<p class="study-link">Study: <a href="/commentary/john/1-14-to-18/07-foyers-inner-pair/">The Foyer's Inner Pair</a></p>
+<p class="study-link">Study 2: <a href="/commentary/john/1-14-to-18/07-foyers-inner-pair/">The Foyer's Inner Pair</a></p>
 
 ## Where it reaches us
 

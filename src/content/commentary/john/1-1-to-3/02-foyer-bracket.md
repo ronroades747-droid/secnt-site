@@ -15,6 +15,8 @@ diagram:
   alt: "The Prologue's foyer-bracket pattern. A horizontal baseline runs through three labeled movements — the foyer (vv. 1–5), the historical middle (vv. 6–13), and the closure (vv. 14–18). Bracket-pairs arc above the line, joining the foyer's opening terms to the closure's answering terms: a solid arc from πρὸς τὸν θεόν (v. 1) to εἰς τὸν κόλπον τοῦ πατρός (v. 18), a second solid arc from πάντα δι' αὐτοῦ ἐγένετο (v. 3) to ἐκεῖνος ἐξηγήσατο (v. 18), and a third, dashed arc marking the provisional v. 4 / v. 14 pair (ζωή · φῶς answered by δόξα) engaged at John 1:14. The 1:1–3 unit is marked at the foyer end of the baseline."
   caption: "The Prologue's foyer-bracket: the foyer's opening terms answered by the closure's terms across the unit's two ends. Solid arcs are the established pairs (v. 1 / v. 18; v. 3 / v. 18); the dashed arc is the v. 4 / v. 14 pair engaged at John 1:14."
   position: anchor
+study: 1
+studyScope: whole
 license: CC-BY-4.0
 hasLecture: false
 draft: false

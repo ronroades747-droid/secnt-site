@@ -62,7 +62,7 @@ God sent a man named John. He came to bear witness to the light, so that everyon
 
 **He was not the light.** The evangelist says so outright. It is not a slight. It tells us exactly what the Baptist was for, and his greatness lies in it.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/10-witness-sent/">The Witness Sent to a Light He Was Not</a></p>
+<p class="study-link">Study 42: <a href="/commentary/john/1-6-to-13/10-witness-sent/">The Witness Sent to a Light He Was Not</a></p>
 
 ### What it means for us
 
@@ -88,7 +88,7 @@ The Word was the true light. That light shines on every human being, and it was 
 
 **Coming into the world.** Some older versions read this of "every man that cometh into the world". We take it of the light. In this Gospel "coming into the world" is what is said of Jesus, again and again. The light had been drawing near since creation, and through the law and the prophets. Now it was coming in person.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/11-true-light-coming/">The True Light, Coming into the World</a></p>
+<p class="study-link">Study 43: <a href="/commentary/john/1-6-to-13/11-true-light-coming/">The True Light, Coming into the World</a></p>
 
 ### What it means for us
 
@@ -112,7 +112,7 @@ He was in the world that he himself had made. And the world did not know him.
 
 **Did not know him.** This is more than failing to recognize a face. In the Bible, to know someone is to be bound to them, with mind and heart and will. The world would not have him. It was not a case of mistaken identity. It was a refusal, and it was guilty.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/12-world-did-not-know/">The World That Did Not Know Its Maker</a></p>
+<p class="study-link">Study 44: <a href="/commentary/john/1-6-to-13/12-world-did-not-know/">The World That Did Not Know Its Maker</a></p>
 
 ### What it means for us
 
@@ -138,7 +138,7 @@ He came to what belonged to him, and the people who were his own did not take hi
 
 **One refusal, told three times.** The darkness did not overcome or understand the light (verse 5). The world did not know him (verse 10). His own did not welcome him (verse 11). It is the same refusal, and each time it comes closer to home. Here the Prologue reaches its lowest point.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/13-his-own-welcome-refused/">His Own, and the Welcome Refused</a></p>
+<p class="study-link">Study 45: <a href="/commentary/john/1-6-to-13/13-his-own-welcome-refused/">His Own, and the Welcome Refused</a></p>
 
 ### What it means for us
 
@@ -166,7 +166,7 @@ Some did receive him. To all of them he gave the right to become God's children.
 
 **Believe in his name.** This tells us what receiving him is. His name stands for who he is. To believe in it is to take him for what verse 1 said he is, and to trust him.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/14-the-turn-children-of-god/">The Turn: A Right to Become Children of God</a></p>
+<p class="study-link">Study 46: <a href="/commentary/john/1-6-to-13/14-the-turn-children-of-god/">The Turn: A Right to Become Children of God</a></p>
 
 ### What it means for us
 
@@ -194,7 +194,7 @@ These children were not born in the way children are born. They were begotten by
 
 **Not the birth of Jesus.** A few early witnesses, none of them a Greek manuscript of the Gospel, read "who *was* begotten", and so make the verse speak of Jesus' own birth. Every Greek manuscript has the plural. The verse is about believers.
 
-<p class="study-link">Study: <a href="/commentary/john/1-6-to-13/15-begotten-of-god/">Begotten, Not of the World but of God</a></p>
+<p class="study-link">Study 47: <a href="/commentary/john/1-6-to-13/15-begotten-of-god/">Begotten, Not of the World but of God</a></p>
 
 ### What it means for us
 
