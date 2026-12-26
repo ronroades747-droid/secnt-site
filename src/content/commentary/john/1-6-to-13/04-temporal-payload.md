@@ -11,7 +11,7 @@ verseStart: 6
 verseEnd: 13
 sectionType: framing
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-6-13-advent-in-retrospect.svg

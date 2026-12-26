@@ -11,7 +11,7 @@ verseStart: 6
 verseEnd: 13
 sectionType: text-critical
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 The exegesis of this unit proceeds on a fixed text, and this first section establishes it. The situation is unusual in a way that clarifies rather than complicates: across eight verses there is exactly one point of decision, and it falls at the last of them. Verses 6 through 12 raise no textual question at all in any source this commentary engages. Verse 13 raises one, and it is among the most consequential in the Prologue — whether the verse describes the begetting of believers or the begetting of Christ. Naming which is which is part of the commentary's discipline of disclosure: the reader is shown where the working text rests on a judgment made here, and where it rests on nothing more contested than the agreement of the whole tradition.

@@ -11,7 +11,7 @@ verseStart: 11
 verseEnd: 11
 sectionType: exegesis
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-6-13-concentric-articulation.svg

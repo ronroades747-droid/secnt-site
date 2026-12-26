@@ -11,7 +11,7 @@ verseStart: 12
 verseEnd: 12
 sectionType: exegesis
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
