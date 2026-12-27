@@ -116,7 +116,7 @@ The Word gives the right and God does the begetting, and the giving rests on the
 
 It is the seed of the Gospel's "unless one is begotten from above" (3:3–8; ἐὰν μή τις γεννηθῇ ἄνωθεν), where the mode this verse withholds is supplied, and of the Epistle's "everyone who believes that Jesus is the Christ has been begotten of God" (1 John 5:1, ἐκ τοῦ θεοῦ γεγέννηται). And it is the movement's close. The sentence that opened with those who received him ends with God — which is what the reception, all along, was resting on.
 
-[^barth-attachment]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), pp. 81–82; the grammatical description is on p. 81, the material reference on p. 82, where the sentence continues: "although according to 2 John 1 taking hoi with tekna is not grammatically impossible."
+[^barth-attachment]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), pp. 81–82; the grammatical description is on p. 81, the material reference on p. 82, where the sentence continues: "although according to 2 John 1 taking hoi with tekna is not grammatically impossible."
 
 [^eec-disclaimer]: Andreas J. Köstenberger, *John 1–21* (Evangelical Exegetical Commentary; 2026), vol. 1, p. 65.
 

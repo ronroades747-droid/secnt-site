@@ -68,7 +68,7 @@ What it is to *become* a child of God, and how the Word's gift meets God's beget
 
 [^westcott-nature]: Westcott, *John*, p. 9.
 
-[^barth-enclosed]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 74, continuing: "In this light we can understand John's hesitation to say huioi instead of tekna."
+[^barth-enclosed]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 74, continuing: "In this light we can understand John's hesitation to say huioi instead of tekna."
 
 [^schnackenburg-acceptance]: Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (Herder and Herder, 1968), p. 263: the expression "implies the acceptance of Jesus to the full extent of his self-revelation."
 

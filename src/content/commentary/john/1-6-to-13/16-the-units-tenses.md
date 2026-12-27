@@ -110,7 +110,7 @@ And this is the co-articulation that [the architecture described](/commentary/jo
 
 [^barrett-stage]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (SPCK, 1978), p. 159: "The second division of the Prologue begins and for the first time the stage of history is reached."
 
-[^barth-total]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 87. The sentence is chiefly about verse 14 — "The egeneto signifies the epiphany, the concrete historical existence of the Word in all its breadth, just as the coming of the Baptist in v. 6 refers to his total appearance and not simply to the first moment of his activity" — and earlier on the same page Barth states the point generally: "In interpretation of the egeneto here as in vv. 3, 6, 12, one must not put the main accent on the idea of coming into being."
+[^barth-total]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 87. The sentence is chiefly about verse 14 — "The egeneto signifies the epiphany, the concrete historical existence of the Word in all its breadth, just as the coming of the Baptist in v. 6 refers to his total appearance and not simply to the first moment of his activity" — and earlier on the same page Barth states the point generally: "In interpretation of the egeneto here as in vv. 3, 6, 12, one must not put the main accent on the idea of coming into being."
 
 [^chrysostom]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; T&T Clark, 2009), p. 21, quoting Chrysostom.
 

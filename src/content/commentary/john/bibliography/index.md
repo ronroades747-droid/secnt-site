@@ -226,6 +226,8 @@ Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testa
 
 ## Ancient Sources
 
+Athanasius. *St. Athanasius: Select Works and Letters*. Edited by Archibald Robertson. A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series 4. New York: Christian Literature Company, 1892.
+
 Chrysostom, John. *The Homilies of S. John Chrysostom, Archbishop of Constantinople, on the Gospel of St. John*. Part 1, Homilies 1–41. Translated by G. T. Stupart. Library of Fathers of the Holy Catholic Church. Oxford: John Henry Parker; London: F. and J. Rivington, 1848.
 
 Clement of Alexandria. *Protrepticus und Paedagogus*. Edited by Otto Stählin. Clemens Alexandrinus 1. Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte [12]. Leipzig: J. C. Hinrichs, 1905.

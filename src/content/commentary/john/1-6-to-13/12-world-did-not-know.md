@@ -90,7 +90,7 @@ The second guard is the one the first movement established: the refusal is real,
 
 The verse thus lands as one teachable claim. He was in the world — and the world was his own handiwork, made through him — and yet the world did not know him. Not that it failed to identify him: it refused him, and what it refused was a whole relation, mind and heart and will together, owed to the one from whom it had its being. That is why the sentence is not a tragedy of mistaken identity but an indictment; and why, in this Gospel, it is not the last word. It is the seed of the Gospel's "the world has hated them" and its "the prince of this world has been condemned" (17:14; 16:11), and it sets up the movement's next step, in which the refusal narrows from the world to a people: the light came to what was its own.
 
-[^barth-v1]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), pp. 62–63.
+[^barth-v1]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), pp. 62–63.
 
 [^carson-pacing]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 112 — the threefold ὁ κόσμος of vv. 10–12 among the sets of linking words that lend the text its deliberate pacing.
 

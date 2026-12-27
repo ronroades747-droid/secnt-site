@@ -90,7 +90,7 @@ The exegesis treats the unit on its own terms. It permits forward gestures into 
 
 **The narrative's threshold.** The Gospel's narrative begins at 1:19, so no narrative stands around verse 15 for a historic present to enliven. The Baptist's "of whom I said" points to a proclamation the narrative gives at 1:27 and 1:30, cited here by anticipation (see the treatment of verse 15).
 
-**The beholding and its time.** The glory is seen in the signs (2:11; 11:40, through Schnackenburg). It is seen through the whole ministry, and conclusively at the death. Its fullness comes at the hour, which is the working calibration's terminus (above). The "we" who beheld are those who saw him in the flesh, in the sense of 1 John 1:1. The widening to every believer is the text's own, at verse 16 (see the treatments of verses 14b–d and 16).
+**The beholding and its time.** The glory is seen in the signs (2:11; 11:40, through Schnackenburg). It is seen through the whole ministry, and conclusively at the death. The perception of it reaches its fullness at the hour, which is the working calibration's terminus (above). The "we" who beheld are those who saw him in the flesh, in the sense of 1 John 1:1. The widening to every believer is the text's own, at verse 16 (see the treatments of verses 14b–d and 16).
 
 **The Son and the Father.** μονογενής is read with 1:18 and 3:16, so that the relation precedes the sending. That the Son came from the Father is the Gospel's constant thought, but it is taken from the context and not made the preposition's sense. At verse 18 the Johannine use of an attributive μονογενής with an articular noun (3:16, 18; 1 John 4:9) bears on the construal. The perfect of 3:13 bears against reading ἐξηγήσατο as "led the way" (see the treatment of verse 18).
 
@@ -223,7 +223,7 @@ Above all, the governing discrimination stated at the outset holds throughout: t
 
 [^text]: The working text is the critical editions' common text: Nestle-Aland, *Novum Testamentum Graece*, 28th ed. (Deutsche Bibelgesellschaft, 2012), text and apparatus, checked at first hand; the readings resolved, and the weight given each, are set out in the text-critical notes. The English for verses 16 and 18 is the rendering settled at those verses; the English for verses 14, 15 and 17 is composed from the readings settled there.
 
-[^edges]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr., Eugene, OR: Wipf and Stock, 2003), p. 85 — of μονογενής and ὁ πατήρ at verse 14 and again at verse 18; Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; Continuum, 2005), p. 103; Herman Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), p. 41.
+[^edges]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 85 — of μονογενής and ὁ πατήρ at verse 14 and again at verse 18; Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; Continuum, 2005), p. 103; Herman Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), p. 41.
 
 [^parts]: B. F. Westcott, *The Gospel according to St John* (Murray, 1882), p. 10.
 

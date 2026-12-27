@@ -90,7 +90,7 @@ There is something to try, for anyone who teaches this Gospel or is reading it t
 
 **The full study** is [Study 1, The Foyer-Bracket Pattern](/commentary/john/1-1-to-3/02-foyer-bracket/). [Study 2](/commentary/john/1-14-to-18/07-foyers-inner-pair/) weighs the third pair, the light and the glory, with the case against it. [Study 77](/commentary/john/1-14-to-18/06-the-framework/) asks whether the Prologue is built as a set of steps.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986), 42.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), 42.
 
 [^hooker]: Morna D. Hooker, "John the Baptist and the Johannine Prologue," *New Testament Studies* 16 (1970): 354–58, at 357. She reads the Prologue as two parallel sections, and does not call the two verses a pair.
 

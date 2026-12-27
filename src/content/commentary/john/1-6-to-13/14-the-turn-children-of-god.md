@@ -150,7 +150,7 @@ It is the seed of the Gospel's "whoever receives Me receives the One who sent Me
 
 [^mchugh-tradition]: McHugh, *John 1–4*, p. 44, referring back to his comment on παραλαμβάνω at pp. 41–42. The phrase "living tradition" is his own, from p. 41.
 
-[^barth-technical]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 70.
+[^barth-technical]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 70.
 
 [^bultmann-five]: Bultmann, *John*, p. 146. The words of 3:11 and 3:32 are the Gospel's; the count of five, and of two simple verbs among them, is ours — Bultmann gives none.
 

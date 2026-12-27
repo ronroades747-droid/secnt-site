@@ -156,7 +156,7 @@ How firmly each is held:
 
 [^permanent]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), p. 167, after "both verbs speak of the testimony of John as having present significance". B. F. Westcott, *The Gospel according to St. John* (London: John Murray, 1882), p. 13 — "The witness of John is treated as present and complete". Max Zerwick and Mary Grosvenor, *A Grammatical Analysis of the Greek New Testament* (Rome: Biblical Institute Press, 1974), p. 286 — the present "connotes the validity of the testimony for all time".
 
-[^barthreader]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 104, after "Note the present tense martyrei".
+[^barthreader]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 104, after "Note the present tense martyrei".
 
 [^aorist]: Leon Morris, *The Gospel according to John*, rev. ed. (New International Commentary on the New Testament; Grand Rapids: Eerdmans, 1995), p. 81 — "The meaning is not that John continually witnessed (though that, too, was true), but that he accomplished a finished work."
 

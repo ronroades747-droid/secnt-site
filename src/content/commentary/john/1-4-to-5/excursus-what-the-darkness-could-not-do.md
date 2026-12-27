@@ -94,7 +94,7 @@ And there are days when the thing we are up against is stronger than we are. Joh
 
 [^cyril]: Quoted from Joel C. Elowsky, ed., *John 1–10*, Ancient Christian Commentary on Scripture (Downers Grove: InterVarsity Press, 2006), 27. Other teachers of the early church took the other sense, Origen and Gregory of Nazianzus among them.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eugene, OR: Wipf and Stock, 2003), 47.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), 47.
 
 [^dodd]: C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge: Cambridge University Press, 1953), 284.
 

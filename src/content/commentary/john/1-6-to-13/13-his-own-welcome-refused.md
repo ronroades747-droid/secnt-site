@@ -123,7 +123,7 @@ It is the seed of the Gospel's first half — the public ministry the Prologue h
 
 [^bultmann-possession]: Rudolf Bultmann, *The Gospel of John: A Commentary*, trans. G. R. Beasley-Murray (Westminster, 1971), p. 56 n. 1 — τὰ ἴδια "cannot here mean 'home, homeland' … but only 'property, possession.'"
 
-[^barth-belongs]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), pp. 67–68.
+[^barth-belongs]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), pp. 67–68.
 
 [^carson-people]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 125.
 

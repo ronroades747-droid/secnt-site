@@ -69,7 +69,7 @@ The declaration, then, confesses this. No one has ever seen God in his being, an
 
 The arc the whole Prologue has traced, from the Word who was in the beginning to the Son who has made God known, is taken up next.
 
-[^denial]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 127, on the perfect: it "has here present or supratemporal significance, so that it is not part of a narrative but is presenting a universal fact"; and pp. 127–128, where the eschatological question is raised from Matthew 5:8 and the vision the medieval theologians ascribed to the blessed in heaven, and set aside (p. 128): "The lack, which can be made good only eschatologically, and which means that we cannot see God or perceive him objectively, is a matter apart which is not the true issue here."
+[^denial]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 127, on the perfect: it "has here present or supratemporal significance, so that it is not part of a narrative but is presenting a universal fact"; and pp. 127–128, where the eschatological question is raised from Matthew 5:8 and the vision the medieval theologians ascribed to the blessed in heaven, and set aside (p. 128): "The lack, which can be made good only eschatologically, and which means that we cannot see God or perceive him objectively, is a matter apart which is not the true issue here."
 
 [^theophanies]: John 12:41 is quoted from the Berean Standard Bible. The theophanies are set out with the exegesis, with Westcott, Morris and Harris.
 
