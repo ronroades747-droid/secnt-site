@@ -80,7 +80,7 @@ The light goes on shining, and it shines in the darkness. The darkness did not o
 
 **It shines, and the darkness did not.** The shining goes on. The darkness has had its answer already, and it has failed.
 
-<p class="study-link">Study 28: <a href="/commentary/john/1-4-to-5/09-soteriology-not-overcome/">Soteriology, the Darkness's Failure</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-4-to-5/excursus-what-the-darkness-could-not-do/">What the Darkness Could Not Do</a></p>
 
 ### What it means for us
 
