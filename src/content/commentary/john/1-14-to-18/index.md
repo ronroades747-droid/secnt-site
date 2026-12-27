@@ -52,7 +52,7 @@ The Word is named again, for the first time since verse 1, and we are told what 
 
 **Became.** The Word was not changed into flesh, and he did not wear it as a disguise. He remained who he was, and he came to be what he had not been. John marks the difference with his verbs. In verse 1 the Word *was* God. In verse 14 he *became* flesh.
 
-<p class="study-link">Study 66: <a href="/commentary/john/1-14-to-18/10-word-became-flesh/">The Word, Remaining the Word, Became Flesh</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-what-does-became-flesh-mean/">What Does “Became Flesh” Mean?</a></p>
 
 **Dwelt among us.** The verb carries an echo of the tabernacle, where God dwelt among Israel, and of Wisdom, who in the book of Sirach pitches her tent in Jacob. John lets the echo sound and does not spell it out. The point is plain enough: God now dwells with his people in the Word made flesh.
 
@@ -126,7 +126,7 @@ The evangelist speaks again, and he gives the ground for the confession of verse
 
 **Another way to read it.** Many careful readers, ancient and modern, take the first grace to be the law and the second to be the gospel that replaced it. It is a strong reading. We do not follow it, because the verse says that all of this grace was received from the Son's own fullness, and the law did not come from there.
 
-<p class="study-link">Study 69: <a href="/commentary/john/1-14-to-18/13-grace-in-place-of-grace/">Grace in Place of Grace, from His Fullness</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-grace-in-place-of-grace/">Grace in Place of Grace</a></p>
 
 ### What it means for us
 
@@ -154,7 +154,7 @@ Now we learn where that grace comes from. The law was given through Moses. The g
 
 **No "but".** Some translations put a "but" between the two halves. The Greek has none. There is a real contrast, between something good and something better, but Moses and Christ are not set against each other as enemies. This is not the contrast between law and grace that Paul draws. Readers divide over this verse more sharply than over any other in the section, and the study sets out both sides.
 
-<p class="study-link">Study 70: <a href="/commentary/john/1-14-to-18/14-law-grace-and-truth/">The Law Given, the Grace and the Truth Come</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-is-it-law-against-grace/">Is It Law Against Grace?</a></p>
 
 ### What it means for us
 
@@ -178,13 +178,13 @@ The Prologue ends on two statements, set side by side with nothing to join them.
 
 **The only Son, himself God.** Here the manuscripts divide. Some read "Son", and others read "God". We read "God", with high confidence. The word for "only" is the one used in verse 14, and it carries the thought of the Son by itself. So the Prologue's last verse gives the Son the name its first verse gave the Word.
 
-<p class="study-link">Study 65: <a href="/commentary/john/1-14-to-18/01-the-text/">Settling the Working Text</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-the-only-son-or-god/">“The Only Son”, or “God”?</a></p>
 
 **In the bosom of the Father.** The phrase speaks of closeness, of love and knowledge shared. And John says *is*, not *was*. The Son's place with the Father has no limit of time, and it did not lapse while he lived on earth.
 
 **He has made him known.** *He*, and no one else. The Son is not an exception to the first half of the verse, as if one human being had at last been granted a sight of God. He is himself God, and he is at the Father's side. That is why he can make God known, and he did it in the whole of his life among us.
 
-<p class="study-link">Study 71: <a href="/commentary/john/1-14-to-18/15-only-son-made-him-known/">The Only Son, Himself God, Has Made Him Known</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-has-no-one-ever-seen-god/">Has No One Ever Seen God?</a></p>
 
 ### What it means for us
 

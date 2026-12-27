@@ -12,7 +12,7 @@ const STRANDS: [string, string[]][] = [
   ['Background', ['introduction', 'engagement', 'pastoral']],
 ];
 
-type Page = { id: string; data: { study?: number; studyScope?: string; sectionType?: string; verseStart?: number } };
+type Page = { id: string; data: { study?: number; studyScope?: string; sectionType?: string; verseStart?: number; sectionNumber?: number } };
 
 /** Studies in the order of their numbers. */
 export const byNumber = (a: Page, b: Page) => (a.data.study ?? Infinity) - (b.data.study ?? Infinity);
@@ -23,8 +23,9 @@ export const isExcursus = (e: Page) => e.data.sectionType === 'excursus';
 /** A study of the whole passage, not of one section. */
 export const isWholeStudy = (e: Page) => e.data.studyScope === 'whole' && !isExcursus(e);
 
-/** Excursuses in the order of the verses they follow. */
-export const byVerse = (a: Page, b: Page) => (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) || a.id.localeCompare(b.id);
+/** Excursuses in the order of the verses they follow; two after one verse, by
+ *  `sectionNumber`. */
+export const byVerse = (a: Page, b: Page) => (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) || (a.data.sectionNumber ?? 0) - (b.data.sectionNumber ?? 0) || a.id.localeCompare(b.id);
 
 // "Exegesis: GREEK — English" → the English, with the Greek beside it.
 const GREEK = /[\u0370-\u03FF\u1F00-\u1FFF]/;
