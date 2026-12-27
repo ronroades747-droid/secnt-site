@@ -56,11 +56,11 @@ John makes three short statements about the Word, and each uses the same plain v
 
 <p class="study-link">Study 8: <a href="/commentary/john/1-1-to-3/07-pros-ton-theon/">The Word with God</a></p>
 
-<p class="study-link">Study 1: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-1-to-3/excursus-a-foyer-with-two-ends/">A Foyer with Two Ends</a></p>
 
 **Was God.** The verse has been climbing to this. John does not say that the Word was *a god*, one divine being among others. He does not say only that the Word was *godlike*. Nor does he say that the Word and the Father are the same person, for the Word is *with* him. He says that the Word is, in his very nature, what God is. We hold nothing in this section more firmly.
 
-<p class="study-link">Study 9: <a href="/commentary/john/1-1-to-3/08-theos-en-ho-logos/">The Word's Full Deity</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-1-to-3/excursus-was-the-word-god/">Was the Word God, or “a God”?</a></p>
 
 **Each half guards the other.** "With God" keeps us from thinking that the Word is only the Father under another name. "Was God" keeps us from thinking that he is something less than God. Drop either one, and the other will be misread.
 
@@ -122,7 +122,7 @@ Everything that exists came to be through the Word. Then John says it again from
 
 **Where the verse ends.** Many Bibles close verse 3 with the words "that has been made". The question is whether those words finish verse 3 or begin verse 4. We take them with verse 4: "What has come to be, in him was life." The evidence leans that way, but it is not beyond dispute, and one good modern edition of the Greek prints it the other way. What verse 3 says about creation is the same on either reading.
 
-<p class="study-link">Study 6: <a href="/commentary/john/1-1-to-3/01-the-text/">Settling the Form and the Punctuation</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-1-to-3/excursus-where-does-verse-3-end/">Where Does Verse 3 End?</a></p>
 
 ### What it means for us
 

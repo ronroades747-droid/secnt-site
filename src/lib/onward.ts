@@ -9,7 +9,7 @@
 // never read here at all, so neither can enter any onward link.
 import { getCollection } from 'astro:content';
 import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank, ARTICLES_URL } from './site';
-import { byNumber, isWholeStudy } from './studies';
+import { byNumber, byVerse, isExcursus, isWholeStudy } from './studies';
 
 type Entry = any; // a commentary entry
 
@@ -43,6 +43,7 @@ export type Unit = {
   id: string; // e.g. john/1-4-to-5
   landing: Entry;
   pages: Entry[]; // the landing, then published sections by sectionNumber
+  excursuses: Entry[]; // the commentary's own, in no run of studies
   complete: boolean; // the landing's passageComplete
 };
 
@@ -73,10 +74,11 @@ async function volumes() {
         pages: [
           landing,
           ...commentary
-            .filter((e) => e.id.startsWith(landing.id + '/'))
+            .filter((e) => e.id.startsWith(landing.id + '/') && !isExcursus(e))
             // A reshaped section's studies follow their numbers.
             .sort(landing.data.front ? byNumber : (a, b) => a.data.sectionNumber - b.data.sectionNumber),
         ],
+        excursuses: commentary.filter((e) => e.id.startsWith(landing.id + '/') && isExcursus(e)).sort(byVerse),
         complete: landing.data.passageComplete === true,
       }));
     cache.set(book, { book, bookDisplay: v.data.bookDisplay, title: v.data.listTitle ?? v.data.title, units });
@@ -92,7 +94,7 @@ export async function getVolume(book: string) {
 export async function readingOrder() {
   const out: { entry: Entry; volume: Volume }[] = [];
   for (const v of (await volumes()).values()) {
-    for (const u of v.units) for (const p of u.pages) out.push({ entry: p, volume: v });
+    for (const u of v.units) for (const p of [...u.pages, ...u.excursuses]) out.push({ entry: p, volume: v });
   }
   return out;
 }
@@ -117,6 +119,21 @@ export type Onward =
 
 const unitLabel = (v: Volume, u: Unit) =>
   `${v.bookDisplay} ${u.landing.data.passageRef} · ${u.landing.data.title}`;
+
+/**
+ * The place in the commentary an excursus is read from: the Introduction, or
+ * the verse it follows ("## Verse 3", "## Verses 6–8") on its section's page.
+ */
+export async function backFrom(entry: Entry): Promise<Link> {
+  const v = await getVolume(entry.data.book);
+  if (entry.data.studyScope === 'whole') return { url: volumeUrl(entry.data.book), label: 'Introduction' };
+  const u = v!.units.find((x) => entry.id.startsWith(x.id + '/'))!;
+  const n = entry.data.verseStart;
+  const head = [...(u.landing.body ?? '').matchAll(/^## (Verses? (\d+)(?:–(\d+))?)$/gm)].find((m) => n >= +m[2] && n <= +(m[3] ?? m[2]));
+  if (!head) throw new Error(`Excursus ${entry.id}: its section has no heading for verse ${n}.`);
+  const slug = head[1].toLowerCase().replace('–', '').replace(' ', '-');
+  return { url: `${commentaryUrl(u.id)}#${slug}`, label: `${v!.bookDisplay} ${u.landing.data.passageRef}, ${head[1].toLowerCase()}` };
+}
 
 /**
  * The run of pages a page is read in: the section's commentary page and its

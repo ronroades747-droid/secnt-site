@@ -70,7 +70,7 @@ We have found the picture truer still. The front of this foyer and the back of i
 
 So the reader is held, from the first verse to the last, inside the fellowship of the Father and the Son. Everything the Gospel goes on to tell takes place there. When we read of Jesus tired at a well, or weeping at a grave, or lifted up on a cross, we already know who he is.
 
-<p class="study-link">Study 1: <a href="/commentary/john/1-1-to-3/02-foyer-bracket/">The Foyer-Bracket Pattern</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-1-to-3/excursus-a-foyer-with-two-ends/">A Foyer with Two Ends</a></p>
 
 <p class="study-link">Study 2: <a href="/commentary/john/1-14-to-18/07-foyers-inner-pair/">The Foyer's Inner Pair</a></p>
 

@@ -51,6 +51,10 @@ const sectionType = z.enum([
   // A unit landing's former text, moved behind a reshaped section as a study
   // (corpus FWI-195; the Editor's rulings of 26 Dec 2026).
   'introduction',
+  // A question the commentary stops to answer at length, in its own voice, with
+  // the full study behind it (corpus FWI-195; the Editor's rulings 44 and 45 of
+  // 27 Dec 2026). Not a study: it has no number and stands in no run of studies.
+  'excursus',
   'text-critical',
   'framing',
   'exegesis',
@@ -296,6 +300,9 @@ const commentary = defineCollection({
       // study of the whole passage, listed apart from the sections.
       study: z.number().int().positive().optional(),
       studyScope: z.enum(['whole']).optional(),
+      // Excursus only: the full study it is made from. `studyScope: whole` puts it
+      // under the Introduction; otherwise `verseStart` is the verse it follows.
+      excursusOf: reference('commentary').optional(),
       front: z
         .object({ passage: z.array(z.object({ v: z.number().int().positive(), text: z.string() })).min(1) })
         .optional(),

@@ -12,13 +12,19 @@ const STRANDS: [string, string[]][] = [
   ['Background', ['introduction', 'engagement', 'pastoral']],
 ];
 
-type Page = { id: string; data: { study?: number; studyScope?: string } };
+type Page = { id: string; data: { study?: number; studyScope?: string; sectionType?: string; verseStart?: number } };
 
 /** Studies in the order of their numbers. */
 export const byNumber = (a: Page, b: Page) => (a.data.study ?? Infinity) - (b.data.study ?? Infinity);
 
+/** An excursus of the commentary, with a page of its own. */
+export const isExcursus = (e: Page) => e.data.sectionType === 'excursus';
+
 /** A study of the whole passage, not of one section. */
-export const isWholeStudy = (e: Page) => e.data.studyScope === 'whole';
+export const isWholeStudy = (e: Page) => e.data.studyScope === 'whole' && !isExcursus(e);
+
+/** Excursuses in the order of the verses they follow. */
+export const byVerse = (a: Page, b: Page) => (a.data.verseStart ?? 0) - (b.data.verseStart ?? 0) || a.id.localeCompare(b.id);
 
 // "Exegesis: GREEK — English" → the English, with the Greek beside it.
 const GREEK = /[\u0370-\u03FF\u1F00-\u1FFF]/;
@@ -42,6 +48,15 @@ export async function strandsOf(unitId: string): Promise<{ label: string; items:
     label,
     items: pages.filter((p) => types.includes(p.data.sectionType)).map(studyOf),
   })).filter((s) => s.items.length > 0);
+}
+
+/** A section's excursuses; or, with no section, those of the whole passage. */
+export async function excursusesOf(book: string, unitId?: string): Promise<{ id: string; url: string; title: string }[]> {
+  return (await getCollection('commentary'))
+    .filter((e) => e.data.book === book && isVisible(e) && isExcursus(e))
+    .filter((e) => (unitId ? e.data.studyScope !== 'whole' && e.id.startsWith(unitId + '/') : e.data.studyScope === 'whole'))
+    .sort(byVerse)
+    .map((e) => ({ id: e.id, url: commentaryUrl(e.id), title: e.data.title }));
 }
 
 /** The studies of the whole passage. */

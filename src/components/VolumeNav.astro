@@ -10,7 +10,7 @@
 // the title.
 import { getCollection } from 'astro:content';
 import { getVolume } from '../lib/onward';
-import { strandsOf, wholeStudies, isWholeStudy } from '../lib/studies';
+import { strandsOf, wholeStudies, excursusesOf, isWholeStudy } from '../lib/studies';
 import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
 
 interface Props {
@@ -22,6 +22,7 @@ const { book, currentId, headings = [] } = Astro.props;
 const volume = await getVolume(book);
 const units = (volume?.units ?? []).filter((u) => !isWholeStudy(u.landing));
 const whole = await wholeStudies(book);
+const wholeExcursuses = await excursusesOf(book);
 const onWhole = whole.some((x) => x.id === currentId);
 const wholeLabel = (await getCollection('volumes')).find((v) => v.data.book === book)?.data.wholeLabel ?? 'The whole passage';
 const bibliography = (await getCollection('commentary')).find(
@@ -29,7 +30,7 @@ const bibliography = (await getCollection('commentary')).find(
 );
 const items = await Promise.all(
   units.map(async (u) => {
-    const open = !onWhole && (currentId === u.id || !!currentId?.startsWith(u.id + '/'));
+    const open = !onWhole && (currentId === u.id || !!currentId?.startsWith(u.id + '/')) && !wholeExcursuses.some((x) => x.id === currentId);
     const onFront = currentId === u.id && !!u.landing.data.front;
     return {
       id: u.id,
@@ -39,6 +40,7 @@ const items = await Promise.all(
       parts: onFront ? headings.filter((h) => h.depth === 2) : [],
       open,
       strands: await strandsOf(u.id),
+      excursuses: await excursusesOf(book, u.id),
     };
   }),
 );
@@ -56,6 +58,11 @@ const items = await Promise.all(
               {headings.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
             </ol>
           )}
+          {wholeExcursuses.length > 0 && (
+            <ol class="volume-nav__parts">
+              {wholeExcursuses.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current" aria-current="page">Excursus: {x.title}</span> : <a href={x.url}>Excursus: {x.title}</a>}</li>)}
+            </ol>
+          )}
         </li>
         {items.map((it) => (
           <li>
@@ -67,6 +74,11 @@ const items = await Promise.all(
             {it.parts.length > 0 && (
               <ol class="volume-nav__parts">
                 {it.parts.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+              </ol>
+            )}
+            {it.excursuses.length > 0 && (
+              <ol class="volume-nav__parts">
+                {it.excursuses.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current" aria-current="page">Excursus: {x.title}</span> : <a href={x.url}>Excursus: {x.title}</a>}</li>)}
               </ol>
             )}
           </li>
