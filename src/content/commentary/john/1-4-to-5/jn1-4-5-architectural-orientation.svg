@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 640" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="aoTitle aoDesc" preserveAspectRatio="xMidYMid meet">
   <title id="aoTitle">The Johannine Prologue in three movements, with John 1:4–5 at the close of the first movement.</title>
-  <desc id="aoDesc">The Prologue laid out as a single horizontal frame of three movements — the Word in the beginning (1:1–5), the Word coming as light (1:6–13), and the Word's glory in the flesh (1:14–18). John 1:4–5 is highlighted at the close of the first movement, the foyer of verses 1–5. An arc carries the correspondence from verse 4 across to verse 14, where the light of verse 4 is disclosed as the glory of verse 14 — one divine self-disclosure; the pairing as a composed frame is drawn provisionally, completing at 1:14. Beneath the frame the Prologue's tense-spine — was, came-to-be, has-come-to-be — runs diachronically toward the incarnation. The diagram locates the unit within the whole Prologue.</desc>
+  <desc id="aoDesc">The Prologue laid out as a single horizontal frame of three movements — the Word in the beginning (1:1–5), the Word coming as light (1:6–13), and the Word's glory in the flesh (1:14–18). John 1:4–5 is highlighted at the close of the first movement, the foyer of verses 1–5. An arc carries the correspondence from verse 4 across to verse 14, where the light of verse 4 is disclosed as the glory of verse 14 — one divine self-disclosure; the pairing as a composed frame is still open. Beneath the frame the Prologue's tense-spine — was, came-to-be, has-come-to-be — runs diachronically toward the incarnation. The diagram locates the unit within the whole Prologue.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -45,7 +45,7 @@
   <!-- dashed far-pole half: the deliberate-composed-frame claim is provisional, completing at 1:14 -->
   <path class="arcP" d="M707 180 C764 180 862 180 975 283"/>
   <text class="lbl" x="707" y="156" text-anchor="middle" font-size="21">the light of verse 4, disclosed as the glory of verse 14 — one self-disclosure</text>
-  <text class="note" x="690" y="244" text-anchor="middle" font-size="21">the pairing as a composed frame completes at 1:14</text>
+  <text class="note" x="690" y="244" text-anchor="middle" font-size="21">the pairing as a composed frame: still open</text>
   <!-- pole markers: near = solid (established), far = hollow (provisional) -->
   <circle class="node"  cx="440" cy="283" r="6"/>
   <circle class="pring" cx="975" cy="283" r="7"/>

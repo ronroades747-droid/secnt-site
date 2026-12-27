@@ -17,7 +17,7 @@ draft: false
 diagram:
   src: ./jn1-1-3-architectural-orientation.svg
   alt: "Architectural orientation diagram of the Prologue of John (1:1–18). Three movements shown left to right: 1:1–5 The Word in the Beginning, 1:6–13 The Word Coming as Light, 1:14–18 The Word's Glory in the Flesh. A gold arc labeled Foyer-Bracket spans from verse 1 (πρὸς τὸν θεόν, with God) to verse 18 (εἰς τὸν κόλπον τοῦ πατρός, in the bosom of the Father), showing that the Prologue's two ends answer one another. Below the movements, a horizontal arrow labeled Macro-Tense Spine runs through three stations: ἦν, was, timeless eternal being; ἐγένετο, came to be, creation and history; ὃ γέγονεν, what has come to be, the resulting state. Within the first movement, the unit John 1:1–3 is highlighted, with the v. 3 → v. 4 pivot marked at its right edge."
-  caption: "Architectural orientation: the Prologue's three movements, the foyer-bracket across vv. 1 and 18, the macro-tense spine, and the 1:1–3 unit positioned within. The architecture is established in the foyer-bracket pattern and the macro-tense spine (and taught in Lectures 3–6)."
+  caption: "Architectural orientation: the Prologue's three movements, the foyer-bracket across vv. 1 and 18, the macro-tense spine, and the 1:1–3 unit positioned within. The architecture is established in the foyer-bracket pattern and the macro-tense spine."
   position: top
 ---
 
@@ -186,7 +186,6 @@ The multi-tradition Tier 1 convergence standard operates at the structural-archi
 
 **Unit:** John 1:1–3 — *The Word in the Beginning* · the opening of the Prologue's first movement
 **Published:** 6 June 2026
-**Revision history:** none — first publication. Revisions under the project's refinement governance will be recorded here with "what changed at this revision" notes.
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 **Canonical URL:** `secnt.org/commentary/john/1-1-to-3/`
 
