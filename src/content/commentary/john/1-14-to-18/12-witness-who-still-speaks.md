@@ -121,7 +121,7 @@ The reading that the Baptist speaks on past verse 15 is engaged in full and decl
 - **Michaels** extends the Baptist's testimony into verse 16 only on a reading of the formula, ὁ εἰπών, which [the commentary's text](/commentary/john/1-14-to-18/01-the-text/) does not follow.[^michaelsspeech]
 - **Heracleon's** division, which gives verse 18 to the disciple, is declined. It is reported only by its opponent, Origen.[^heracleon]
 
-The confidence is high and not very high. The text marks no close of the quotation, and weighty voices stand on the other side with a real early tradition: Origen and Barth, who carry the speech through verse 18, and Calvin, who gives the Baptist verse 16. The extent of the Prologue as a whole is a question for the Volume Summary and Conclusion, and it is not answered here.
+The confidence is high and not very high. The text marks no close of the quotation, and weighty voices stand on the other side with a real early tradition: Origen and Barth, who carry the speech through verse 18, and Calvin, who gives the Baptist verse 16. The extent of the Prologue as a whole [is still open](/commentary/john/summary-and-conclusion/#the-name-prologue-and-the-two-part-division-surveyed).
 
 ## The witness's place — set at verse 14 to attest the glory
 

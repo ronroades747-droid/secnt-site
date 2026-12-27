@@ -56,7 +56,7 @@ The glory beheld at verse 14 is the same reality as the life and light of verse 
 
 The confession that follows from it is this. The glory the witnesses beheld is not something other than what verse 4 names. It is the life that was in the Word, [the life that was the light of men](/commentary/john/1-4-to-5/07-anthropology-light-of-men/), seen now in a human life.
 
-Whether the evangelist composed the two verses as a pair, so that the Prologue's second movement stands between them, is a question about the Prologue's design. This commentary holds that he did, with high confidence and provisionally, as its own reading of that design, set out [at the Foyer's inner pair](/commentary/john/1-14-to-18/07-foyers-inner-pair/). The claim made here does not rest on it.
+Whether the evangelist composed the two verses as a pair, so that the Prologue's second movement stands between them, is a question about the Prologue's design. This commentary holds that he did, with high confidence, as its own reading of that design, and the question is still open, set out [at the Foyer's inner pair](/commentary/john/1-14-to-18/07-foyers-inner-pair/). The claim made here does not rest on it.
 
 ## The only Son, in a relation that precedes the sending
 
@@ -79,7 +79,7 @@ The confession's second claim, then, is this. The Word who became flesh dwelt am
 - **The dwelling:** God's dwelling with his people, in the tabernacle's and Wisdom's idiom, a connotation and not a direct reference: high. **The Shekinah:** a possible echo, not asserted. **The temple theme:** recorded, not built on.
 - **The glory**, God's own presence and character manifest in the flesh: high. **The flesh** as the glory's place, not its veil: high. **The hiddenness** as a hiddenness to unbelief: high, as this commentary's reading.
 - **Grace and truth** as God's covenant love and faithfulness: high.
-- **The glory and the light of verse 4:** the same reality, as a claim about what the verses say: high. **That the two verses were composed as a pair:** high and provisional, as this commentary's reading.
+- **The glory and the light of verse 4:** the same reality, as a claim about what the verses say: high. **That the two verses were composed as a pair:** high, as this commentary's reading, and still open.
 - **Μονογενής:** uniqueness, not begetting: very high. **The Father's only and beloved Son**, in a relation that precedes the sending: high. **Eternal generation:** the church's articulation, engaged at full weight, not fixed as the clause's own assertion. **The Son's sonship his own, the children's given:** high.
 
 What was received from that fullness, grace in place of grace, is taken up next.

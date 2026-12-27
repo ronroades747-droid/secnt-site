@@ -65,7 +65,7 @@ The Prologue has a spine of tenses, set in [John 1:1–3](/commentary/john/1-1-t
 - **The participle of verse 18.** ὁ ὤν answers the ἦν of verse 1 in what it says. The Son who is in the bosom of the Father is the Word who was with God. But it is not an instance of the spine's contrast, because no ἐγένετο stands against it in its clause.
 - **The perfect of verse 15.** The γέγονεν of verse 15, *has come to rank*, is a perfect of the spine's own verb, but it names a resulting state within the Baptist's saying, and it is not on the spine.
 
-The commentary's earlier description of the spine called the perfect of verses 3 and 4 its unique bridge. That description is scoped to the bridge's work at those verses. It moves nothing, and the γέγονεν of verse 15 does not compete with it.
+The spine's one bridge is the perfect of verses 3 and 4, and the γέγονεν of verse 15 does not compete with it.
 
 As the spine ran through the movements of [verses 4 and 5](/commentary/john/1-4-to-5/03-macro-tense-run/) and verses 6 to 13, it runs through this one.
 

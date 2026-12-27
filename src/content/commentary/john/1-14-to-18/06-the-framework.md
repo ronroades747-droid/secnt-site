@@ -21,7 +21,7 @@ diagram:
   position: anchor
 ---
 
-The previous section closed the Prologue's frame and ended on a question: whether the Prologue's parts are folded around a centre. This section answers it. The shape of the whole was left open when the frame was first settled, [where the Prologue begins](/commentary/john/1-1-to-3/02-foyer-bracket/), and it is decided here. The Prologue is three movements in progression, the third returning to the first. It is not a concentric structure built around a centre. What it carries are real concentric figures, and they are carried by a line. The brackets settled at the Prologue's opening stand under this framework as they would have stood under either answer.
+The previous section closed the Prologue's frame and ended on a question: whether the Prologue's parts are folded around a centre. This section answers it. The Prologue is three movements in progression, the third returning to the first. It is not a concentric structure built around a centre. What it carries are real concentric figures, and they are carried by a line. The brackets settled [where the Prologue begins](/commentary/john/1-1-to-3/02-foyer-bracket/) stand under this framework as they would have stood under either answer.
 
 ## Two readings of the shape
 

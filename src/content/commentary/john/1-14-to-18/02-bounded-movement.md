@@ -53,7 +53,7 @@ The first joins verse 14 to what precedes, so that the Word's becoming flesh clo
 
 The second makes verse 14 the climax of the whole Prologue. That is a claim about the movement's shape within, not about where it begins, and a climax is not a boundary. It is taken up where the unit's articulation is set out, in the next section.
 
-The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. It is received here as the treatment of John 1:6–13 received it, and it is not decided at this unit. The extent of the Prologue and its division as a whole belong to the Volume Summary and Conclusion.
+The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. The extent of the Prologue, and its division in two, [are still open](/commentary/john/summary-and-conclusion/#the-name-prologue-and-the-two-part-division-surveyed).
 
 ## Why the edges hold
 

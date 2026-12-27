@@ -154,9 +154,9 @@ Readings of a stage behind the text at verse 17 are received as questions about 
 - **Gordley** sets verse 17 inside the hymn he reconstructs, with a hedge of his own, and **Tobin**, following Brown, takes verses 17–18 for "explanatory additions to the hymn".[^gordleytobin]
 - **Edwards** offers a conditional: the Jewish way of speaking of the Law would be particularly fitting if verse 16 continued the Baptist's words, "v. 17 then being his own comment".[^edwardsn39]
 
-Whether the Prologue grew from a hymn is a question for the Volume Summary and Conclusion, and it is not answered here.
+Whether the Prologue grew from a hymn [is still open](/commentary/john/summary-and-conclusion/#hymn-or-rhythmical-prose-held).
 
-Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel has been read in full, and nothing here moved. Jeremias's article on Moses, reported by Schnackenburg, Harris, Carson and Edwards, has not been read for this commentary.[^jeremias]
+Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel is read in full. Jeremias's article on Moses is heard through Schnackenburg, Harris, Carson and Edwards.[^jeremias]
 
 How firmly each is held:
 - **Ὅτι:** causal, the verse explaining verse 16, the weight on the second member: high.

@@ -1,6 +1,6 @@
 <svg viewBox="0 0 1440 960" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pwTitle pwDesc" preserveAspectRatio="xMidYMid meet">
 <title id="pwTitle">The Prologue whole: three movements in progression, framed, opening onto the reader's day, and centred at 1:14.</title>
-<desc id="pwDesc">The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18, left to right, with no concentric design. Above, the frame: solid arcs from verse 1 and verse 3 to verse 18; an arc from verse 1 to verse 14, the hinge; and a dashed arc from verse 4 to verse 14, held provisionally. At verse 14 the centre is marked, the climax and the decisive turning point; verse 18 is the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14, the last decisive. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day.</desc>
+<desc id="pwDesc">The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18, left to right, with no concentric design. Above, the frame: solid arcs from verse 1 and verse 3 to verse 18; an arc from verse 1 to verse 14, the hinge; and a dashed arc from verse 4 to verse 14, still open as a composed pair. At verse 14 the centre is marked, the climax and the decisive turning point; verse 18 is the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14, the last decisive. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day.</desc>
 <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
            dark slide renders when the host sets color / --color-gold / --color-meta / --color-goldtext --- */
@@ -46,7 +46,7 @@
 <path d="M110,470 C110,235 950,235 950,470" class="arcS"/>
 <text x="520" y="330" class="lbl" text-anchor="middle" font-size="21">v. 1 / v. 14 — the hinge</text>
 <path d="M330,470 C330,340 950,340 950,470" class="arcP"/>
-<text x="640" y="418" class="note" text-anchor="middle" font-size="21">v. 4 / v. 14 — provisional</text>
+<text x="640" y="418" class="note" text-anchor="middle" font-size="21">v. 4 / v. 14 — still open</text>
 <circle cx="110" cy="470" r="6" class="node"/>
 <circle cx="235" cy="470" r="6" class="node"/>
 <circle cx="330" cy="470" r="6" class="node"/>

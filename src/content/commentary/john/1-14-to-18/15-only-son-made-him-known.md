@@ -43,7 +43,7 @@ Two readings of the theophanies are recorded and not adopted:
 
 ## Μονογενὴς θεός — the only Son, himself God
 
-μονογενής is substantival, "the only Son", in the sense it has [at verse 14](/commentary/john/1-14-to-18/11-glory-beheld/). θεός stands in apposition to it, so that the Son is God in his being, as the Word is [at 1:1c](/commentary/john/1-1-to-3/08-theos-en-ho-logos/). ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός is a further apposition to the same subject. The subject is definite, and ἐκεῖνος resumes it. This is held with high confidence, provisionally.
+μονογενής is substantival, "the only Son", in the sense it has [at verse 14](/commentary/john/1-14-to-18/11-glory-beheld/). θεός stands in apposition to it, so that the Son is God in his being, as the Word is [at 1:1c](/commentary/john/1-1-to-3/08-theos-en-ho-logos/). ὁ ὢν εἰς τὸν κόλπον τοῦ πατρός is a further apposition to the same subject. The subject is definite, and ἐκεῖνος resumes it. This is held with high confidence, and is still open.
 - **Harris** draws the apposition from the substantival reading. If μονογενής is equivalent to the only Son here, "the corollary is that θεός stands in epexegetic apposition to μονογενής". And: "The anarthrous θεός is not indefinite. Since ἐκεῖνος in John 1:18 is specific, its antecedent μονογενής, further defined as θεὸς ὁ ὢν κτλ., must be definite."
 - **Carson:** "probably the right reading is monogenēs theos, ‘the unique and beloved one, [himself] God’—taking ‘God’ appositionally."
 - **Barth:** "The phrases that follow, theos and ho ōn eis ton kolpon tou patros, define the main term monogenēs more closely."
@@ -61,7 +61,7 @@ Two readings of the theophanies are recorded and not adopted:
 
 **The punctuation.** The critical edition prints no comma within the second clause, and its text stands unpunctuated. The construal is carried by the rendering and by this page. Barth objects: "Nestle's omission of the comma is misleading here." His own text of the verse sets a comma after monogenēs.[^comma]
 
-**Why provisional.** The first ground leans on the reading without the article, which is itself held provisionally. Two things would weaken it and reopen the adjectival reading: a better case for ὁ μονογενὴς θεός, with the article, or evidence of an attributive μονογενής with an anarthrous noun in John's idiom.
+**Why it is still open.** The first ground leans on the reading without the article, which is itself still open. Two things would weaken it and reopen the adjectival reading: a better case for ὁ μονογενὴς θεός, with the article, or evidence of an attributive μονογενής with an anarthrous noun in John's idiom.
 
 **Not the manner of birth.** On this construal the phrase names the Son as God and as the Father's only one, not his mode of origin. Harris: "As far as the evidence of the NT is concerned, it may be safely said that μονογενής is concerned with familial relations, not manner of birth." He goes on: "Neither the virgin birth of Jesus nor the “eternal generation” of the Son is in John's mind when he uses the adjective μονογενής." Robertson presses origin into the phrase. For him it is "God only begotten", "the Eternal Generation of the Son" of Origen's phrase. That is declined with the adjectival reading. The church's doctrine of eternal generation is engaged as the historically specific articulation of the Son's eternal relation to the Father, as [the commentary on verse 14](/commentary/john/1-14-to-18/11-glory-beheld/) placed it, and it is not denied.[^origin]
 
@@ -157,7 +157,7 @@ The first clause denies that anyone has ever seen God. The second does not admit
 
 How firmly each is held:
 - **The denial:** no one has ever seen God in his being: very high for its sense and scope; high for its occasion, Moses, and for the theophanies.
-- **The construal:** the only Son, himself God: high, provisionally, because the first ground leans on the reading without the article.
+- **The construal:** the only Son, himself God: high, and still open, because the first ground leans on the reading without the article.
 - **Ὁ ὢν εἰς τὸν κόλπον:** turned toward the bosom, without temporal restriction, the incarnate life included: high.
 - **The bosom of the Father:** intimacy, the ground of the making known: high.
 - **Ἐκεῖνος ἐξηγήσατο:** he, and he alone, has made God known: high.

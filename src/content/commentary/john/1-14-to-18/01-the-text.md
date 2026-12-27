@@ -92,7 +92,7 @@ The scribes favour the anarthrous reading. The article is easily added, and noth
 
 What Gregory adds is that the articular text stood in a fourth-century Greek New Testament and was widespread in use. He does not show that it is earlier than 𝔓⁶⁶'s text, or explain a loss of the article. His witness strengthens the articular reading's external case without reversing the direction of scribal change. The article's case from context, that it would blur verse 1's distinction between ὁ θεός and θεός, depends on how verse 1 is read and on a claim about John's usage.
 
-The anarthrous reading is held with high confidence, provisionally, below the noun. The two earliest papyri divide, and the weight of the Fathers, Gregory's included, runs to the article. The option of leaving the article undecided was considered here too, and declined. Its premise holds, since the editions agree on the anarthrous text, but the evidence still decides: the article's addition is explained, and its loss is not.
+The anarthrous reading is held with high confidence, a step below the noun, and is still open. The two earliest papyri divide, and the weight of the Fathers, Gregory's included, runs to the article. The option of leaving the article undecided was considered here too, and declined. Its premise holds, since the editions agree on the anarthrous text, but the evidence still decides: the article's addition is explained, and its loss is not.
 
 ## The rest of the text
 

@@ -44,7 +44,7 @@ Barth finds the ground in the word θεός itself: "We are not told that he is 
 
 ## The Son who is God, in the bosom of the Father
 
-**The reading.** The confession stands on the text this commentary follows, μονογενὴς θεός. That reading is held with high confidence, not the highest, because the editions divide: the Tyndale House edition prints *the only Son*. Its construal, *the only Son, himself God*, is held with high confidence, provisionally, as this commentary's reading. [The commentary on the text](/commentary/john/1-14-to-18/01-the-text/) sets out the reading, and [the exegesis](/commentary/john/1-14-to-18/15-only-son-made-him-known/) the construal. Neither is argued again here.
+**The reading.** The confession stands on the text this commentary follows, μονογενὴς θεός. That reading is held with high confidence, not the highest, because the editions divide: the Tyndale House edition prints *the only Son*. Its construal, *the only Son, himself God*, is held with high confidence, as this commentary's reading, and is still open. [The commentary on the text](/commentary/john/1-14-to-18/01-the-text/) sets out the reading, and [the exegesis](/commentary/john/1-14-to-18/15-only-son-made-him-known/) the construal. Neither is argued again here.
 
 **Named God at the beginning and at the end.** On that reading the Prologue closes as it opened. The Word who [was God](/commentary/john/1-1-to-3/08-theos-en-ho-logos/) in the beginning is named God again at the end. This is held with high confidence, as a figure of the text this commentary follows, and not as evidence for that text.
 
@@ -63,7 +63,7 @@ The declaration completes what the Baptist said at verse 15. [His "he was before
 The declaration, then, confesses this. No one has ever seen God in his being, and the theophanies did not show him so. The only Son, himself God, makes him known, not as one who saw what others could not, but as the one he is, in the bosom of the Father. He makes the Father known in making himself known, and the telling is complete. The Prologue that opened on the Word who was God closes on the Son named God. How firmly each is held:
 - **God unseen**, without exception and not by the eye alone: very high for its sense and scope. **The theophanies**, a form, a manifestation, the glory: high. **The Word as the one seen in them:** recorded, not decided.
 - **Not an exception, but one who is not among the "anyone"**, his competence grounded in who he is: high. **The making known, complete:** high.
-- **The reading μονογενὴς θεός:** high, not the highest. **The only Son, himself God:** high, provisionally. **The Word named God at the beginning and at the end:** high, as a figure of the text.
+- **The reading μονογενὴς θεός:** high, not the highest. **The only Son, himself God:** high, and still open. **The Word named God at the beginning and at the end:** high, as a figure of the text.
 - **In the bosom, without temporal restriction, the incarnate life included:** high. **The intimacy, the ground of the making known:** high. **Gregory against Eunomius:** the church's reception, engaged and not fixed as the clause's own.
 - **The Baptist's "he was before me"**, pre-existence grounding the rank: very high.
 

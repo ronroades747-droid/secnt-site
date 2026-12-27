@@ -18,7 +18,7 @@ passageComplete: true
 draft: false
 diagram:
   src: ./jn1-1-18-prologue-whole.svg
-  alt: "The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18. Arcs above join verse 1 and verse 3 to verse 18, and verse 1 to verse 14, the hinge; a dashed arc joins verse 4 to verse 14, held provisionally. Verse 14 is marked as the centre, the climax and the decisive turn, and verse 18 as the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day."
+  alt: "The Prologue of John (1:1–18) as three movements in progression, 1:1–5, 1:6–13 and 1:14–18. Arcs above join verse 1 and verse 3 to verse 18, and verse 1 to verse 14, the hinge; a dashed arc joins verse 4 to verse 14, still open as a composed pair. Verse 14 is marked as the centre, the climax and the decisive turn, and verse 18 as the summit. Beneath, the tense-spine turns into time at each ἐγένετο, at verses 3, 6 and 14. Below it, the four places where the Prologue opens onto the reader's day: verses 5 and 9, a present reaching back to creation, and verses 12 and 15, the reader's own day."
   caption: "The Prologue whole: three movements in progression, framed so that the end answers the beginning, opening onto the reader's day in every part, and centred on the Word become flesh at 1:14."
   position: anchor
 ---
@@ -51,7 +51,7 @@ This section gathers what the four units settled about the Prologue's shape, eac
 
 ### The frame, the spine and the framework
 
-**The frame.** The Prologue's last verse answers its first twice. The Word πρὸς τὸν θεόν at verse 1 is answered by the only Son εἰς τὸν κόλπον τοῦ πατρός at verse 18: the same communion, stated before creation and stated of the incarnate Son. The one through whom all things came to be at verse 3 is answered by the one who has made the Father known at verse 18. Both pairs are held with very high confidence as the evangelist's deliberate composition. The frame closes in the third movement, whose last verse is the far pole of both, and the θεός of verse 1c and the μονογενὴς θεός of verse 18 form an inclusio; each is held with high confidence. Inside the frame, the life and light of verse 4 and the glory beheld at verse 14 are held as the frame's inner correspondence, with high but provisional confidence. That the evangelist composed them as a bracket is the commentary's own reading, and it says so.
+**The frame.** The Prologue's last verse answers its first twice. The Word πρὸς τὸν θεόν at verse 1 is answered by the only Son εἰς τὸν κόλπον τοῦ πατρός at verse 18: the same communion, stated before creation and stated of the incarnate Son. The one through whom all things came to be at verse 3 is answered by the one who has made the Father known at verse 18. Both pairs are held with very high confidence as the evangelist's deliberate composition. The frame closes in the third movement, whose last verse is the far pole of both, and the θεός of verse 1c and the μονογενὴς θεός of verse 18 form an inclusio; each is held with high confidence. Inside the frame, the life and light of verse 4 and the glory beheld at verse 14 are one reality, and are held as the frame's inner correspondence. As a composed pair they are held with high confidence, and are still open. That the evangelist composed them as a bracket is the commentary's own reading, and it says so.
 
 **The spine.** The Prologue's verbs carry its architecture in time, and this is held with very high confidence. The imperfect ἦν holds the Word's eternal being: he *was*, in the beginning, with God, and God. The aorist ἐγένετο marks entry into time: all things *came to be* (verse 3), a man *came* (verse 6), the Word *became* flesh (verse 14). Between them stands the perfect ὃ γέγονεν, *what has come to be*, the resulting state of the creation, which articulates once, at the bridge from verse 3 to verse 4.
 
@@ -75,9 +75,9 @@ The third movement opens where the Word is named again and closes where the Prol
 
 Its time is the incarnate life told in retrospect from its completion, broken twice. The Baptist's witness at verse 15, in the present and the perfect, is the movement's one opening onto the reader's day. And verse 18 closes on what holds outside narrative time: no one has ever seen God, and the only Son, who is in the bosom of the Father, has made him known. With verse 18 the frame closes on its beginning.
 
-### What the units left to this one
+### What belongs to the whole
 
-Each unit settled its own movement and recorded, without settling, readings that reach across movements. Three of them are decided below: whether each movement opens onto the reader's present, and how the first two movements' tenses relate; whether verse 10 and verse 14 are composed to answer verse 1, and whether the Prologue restates at its joints; and where the Prologue's centre lies. Five more are reported after them.
+Some readings reach across the movements, and no single unit can settle them. Three are decided below: whether each movement opens onto the reader's present, and how the first two movements' tenses relate; whether verse 10 and verse 14 are composed to answer verse 1, and whether the Prologue restates at its joints; and where the Prologue's centre lies. Five more are reported after them.
 
 ## Sources and Method
 
@@ -102,11 +102,11 @@ Each unit found the place where its tenses reach the reader's own day. The quest
 
 Three forms are not openings of this kind: ἐρχόμενον at verse 9, which is relative time; ὃ γέγονεν, the creation's resulting state; and verse 18, whose break is of another kind, what holds outside narrative time.
 
-**The distribution, not a design.** Every movement of the Prologue opens onto the reader's now at least once: the first at verse 5, the second at verse 9 and verse 12, the third at verse 15. That is held as a datum with very high confidence. The pattern once proposed for it, one station in each movement, is declined, since the second movement has two. A design over the distribution is declined too. No source states one, and the one source that names three of them together, verses 5, 9 and 15, reads them as the author's flexibility: "We have already seen from v. 3b how flexible the tenses are for the author."[^barth] The commentary records Barth's reading and does not adopt it.
+**The distribution, not a design.** Every movement of the Prologue opens onto the reader's now at least once: the first at verse 5, the second at verse 9 and verse 12, the third at verse 15. That is held as a datum with very high confidence. It is not a pattern of one station in each movement, since the second movement has two. A design over the distribution is declined too. No source states one, and the one source that names three of them together, verses 5, 9 and 15, reads them as the author's flexibility: "We have already seen from v. 3b how flexible the tenses are for the author."[^barth] The commentary records Barth's reading and does not adopt it.
 
 **The first two movements, inverted and parallel.** By the tense that sets each unit's time, the second movement inverts the first: in 1:4–5 the present sets it, and in 1:6–13 the aorists set it. That is read directly from the two units, with very high confidence. By their openings, the two movements run parallel, verse 5 beside verse 9, each a present of the first kind, with high confidence. No design is claimed for either relation.
 
-**The two breaks.** That verse 15 and verse 18 together hold the retrospect open at both ends of the reader's time is the commentary's own observation, held with moderate confidence and not raised.
+**The two breaks.** That verse 15 and verse 18 together hold the retrospect open at both ends of the reader's time is the commentary's own observation, held with moderate confidence.
 
 ### Figure: what answers verse 1, and where the Prologue restates
 
@@ -116,7 +116,7 @@ The commentary surveyed the figures of 1:1–18 so that each correspondence coul
 
 **Verse 1 and verse 14: a composed correspondence.** Verse 14 is composed in correspondence with verse 1, and is the hinge of the frame between its two ends. This is held with high confidence. The correspondence is one of wording. ὁ λόγος returns at verse 14, "for the first time since v. 1",[^barth85] and three of verse 1's terms are answered by their antitheses: *was* by *became*, *God* by *flesh*, and *with God* by *among us*. Harris puts it in a line: "Verse 14 stands in antithetical parallelism to v. 1."[^harris] Six commentaries name the correspondence; most name a link rather than a design, and that is why the confidence is high and not very high. The rival pairing of verse 14 with verse 9 belongs to the concentric design of the whole, which is declined.
 
-**Restatement: a datum, not a habit.** A habit of restatement at the Prologue's joints is retired. What stands in its place is where restatement falls, held with high confidence. It occurs at three joints, verse 1 to 2, verse 10 to 11 and verse 12 to 13, all in the first and second movements, and at no joint of the third. The third movement binds by resumption at a distance instead: what verse 14 says the Son is full of returns at verses 16–17. Barth, who reads verses 16–18 as the Baptist's own words, still concedes that their connection with verse 14 "may lie in the content".[^barth112] At verse 1 to 2 the restatement is contested, and the contest is recorded.
+**Restatement: a datum, not a habit.** No habit of restatement at the Prologue's joints is claimed. What is claimed is where restatement falls, and it is held with high confidence. It occurs at three joints, verse 1 to 2, verse 10 to 11 and verse 12 to 13, all in the first and second movements, and at no joint of the third. The third movement binds by resumption at a distance instead: what verse 14 says the Son is full of returns at verses 16–17. Barth, who reads verses 16–18 as the Baptist's own words, still concedes that their connection with verse 14 "may lie in the content".[^barth112] At verse 1 to 2 the restatement is contested, and the contest is recorded.
 
 ### The centre
 
@@ -164,7 +164,7 @@ Two claims reach past 1:18 into the Gospel. This volume's scope is the Prologue,
 
 **The Prologue as the Gospel's key.** Three commentaries state it in three strengths. Westcott: "The Prologue does in fact define the scope of the Gospel and interpret it."[^westcott] McHugh, of 1:17b with 20:31, if the "Jesus Christ" of 17:3 is discounted as a late addition: the two "may well represent an inclusio embracing the entire Gospel".[^mchugh69] The hedge and the condition are both his. Carson: "The rest of the book is nothing other than an expansion of this theme."[^carson] On the Prologue's side, two readings are settled: the turn at 1:11 | 1:12 is composed as a summary of the Gospel's two halves, with very high confidence, and the believing of 1:12 answers the purpose of 20:31, with high confidence. The claim about the whole Gospel is held for the volumes that reach it.
 
-**The answering term at 13:1.** The Gospel's second half opens at 13:1 on οἱ ἴδιοι, *his own*, the household he loves, where 1:11's *his own* refused him. That half of the two-halves claim, carried by Köstenberger, Lincoln, Brown and Harris, is held with high but provisional confidence. It is a claim about the Gospel's architecture, outside this volume's scope, and it is left for the volume that reaches 13:1.
+**The answering term at 13:1.** The Gospel's second half opens at 13:1 on οἱ ἴδιοι, *his own*, the household he loves, where 1:11's *his own* refused him. That half of the two-halves claim, carried by Köstenberger, Lincoln, Brown and Harris, is held with high confidence, and is still open. It is a claim about the Gospel's architecture, outside this volume's scope, and it is left for the volume that reaches 13:1.
 
 ## Theological Conclusion
 
