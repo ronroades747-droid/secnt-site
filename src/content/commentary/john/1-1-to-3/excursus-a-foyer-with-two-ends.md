@@ -62,7 +62,7 @@ What we cannot show is that anyone before us has read them as a pair that John b
 
 ## Did John mean it?
 
-For the first pair, verse 1 and verse 18, we have good company. Rudolf Schnackenburg and John McHugh each saw it without leaning on the other. Schnackenburg says that the picture in verse 18 "renders the 'with God' of v. 1 in another way".[^pair] When careful readers come to the same place by different roads, it is likely that something is there.
+For the first pair, verse 1 and verse 18, we have good company. Rudolf Schnackenburg says that the picture in verse 18 "renders the 'with God' of v. 1 in another way". John McHugh thinks it "probably intended to answer" the words of verse 1. And D. A. Carson finds the two verses so alike that he calls them "a kind of literary envelope that subtly clasps all of 1:1–18 in its embrace".[^pair] When careful readers come to the same place, it is likely that something is there.
 
 For the second pair we rest on the verses themselves. The commentators whom we cite for the first do not name it.
 
@@ -94,4 +94,4 @@ There is something to try, for anyone who teaches this Gospel or is reading it t
 
 [^hooker]: Morna D. Hooker, "John the Baptist and the Johannine Prologue," *New Testament Studies* 16 (1970): 354–58, at 357. She reads the Prologue as two parallel sections, and does not call the two verses a pair.
 
-[^pair]: Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), 280; John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (London: T&T Clark, 2009), 71–72. The picture of the foyer is D. A. Carson's, *The Gospel according to John* (Grand Rapids: Eerdmans, 1991), 110–11.
+[^pair]: Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), 280; John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (London: T&T Clark, 2009), 70–72; D. A. Carson, *The Gospel according to John* (Grand Rapids: Eerdmans, 1991), 135. The picture of the foyer is Carson's too (110–11).

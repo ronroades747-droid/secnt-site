@@ -84,7 +84,7 @@ So it is no sign that grace has failed when we find that yesterday's is gone. It
 
 [^upon]: Raymond E. Brown, *The Gospel according to John (I–XII)*, Anchor Bible 29 (Garden City: Doubleday, 1966), 16; D. A. Carson, *The Gospel according to John* (Grand Rapids: Eerdmans, 1991), 131.
 
-[^law]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (London: T&T Clark, 2009), 65, sets out the case; Carson, *John*, 132; Brown, *John*, 16; Andrew T. Lincoln, *The Gospel according to Saint John* (London: Continuum, 2005), 107. The Greek teachers are known to us here through those who report them.
+[^law]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (London: T&T Clark, 2009), 65, sets out the case; Carson, *John*, 132; Brown, *John*, 16; Andrew T. Lincoln, *The Gospel according to Saint John* (London: Continuum, 2005), 107; Andreas J. Köstenberger, *John 1–21*, Evangelical Exegetical Commentary (2026), 1:71–72. The Greek teachers are known to us here through those who report them.
 
 [^same]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), 168; Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), 276 n. 210.
 

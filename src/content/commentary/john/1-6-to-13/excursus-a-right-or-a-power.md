@@ -25,7 +25,7 @@ Ours has *right*, where that has *power*. Which is it? And does it matter?
 
 ## What the word means
 
-The Greek word is the ordinary one for a right, or for authority. A judge has it, and so does a king. It is what makes it lawful for someone to do a thing.
+The Greek word is the ordinary one for a right, or for authority. A judge has it, and so does a king. It is what makes it lawful for someone to do a thing. The King James translators knew it. In their margin they wrote, "Or, the right, or, privilege."
 
 There is a different word for strength, and John has not used it. Whenever he does use this one, it has its usual meaning. Jesus has authority to lay down his life. Pilate says that he has authority to release him. Rudolf Bultmann went through all of the places, and that was what he found.[^bultmann] C. H. Dodd was sharper. He called the old "power" one of the most misleading mistranslations in the King James Version.[^dodd]
 

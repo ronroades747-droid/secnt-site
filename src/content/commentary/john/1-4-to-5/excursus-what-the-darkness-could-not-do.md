@@ -73,7 +73,7 @@ He does not mean that there was one night when the darkness made its attempt and
 
 ## How sure are we?
 
-- **That the word carries both senses:** very high confidence. Many careful readers have come to it separately. D. A. Carson calls the verse "a masterpiece of planned ambiguity".[^carson] C. K. Barrett says that the darkness "neither understood nor quenched" the light.[^barrett]
+- **That the word carries both senses:** very high confidence. Many careful readers have come to it. D. A. Carson calls the verse "a masterpiece of planned ambiguity".[^carson] C. K. Barrett says that the darkness "neither understood nor quenched" the light.[^barrett]
 - **That "did not understand" is the nearer of the two:** this is our judgment, and we have good company in it.
 
 A reader may ask why, if that is so, we have printed *did not overcome*. An English sentence must have one or the other. Whichever is printed, the reader has to supply the one that is missing. We would ask you to do that here.

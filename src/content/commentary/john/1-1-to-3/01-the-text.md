@@ -65,4 +65,4 @@ With the closing word of v. 3 fixed as οὐδὲ ἕν, the second question is 
 
 [^9]: H. A. G. Houghton, *A Textual Commentary on the Greek New Testament: A Companion to the Sixth Edition of the United Bible Societies' Greek New Testament* (Stuttgart: Deutsche Bibelgesellschaft, 2025).
 
-[^fathers]: The Fathers are reported here, not read in their own texts, Origen apart (*Comm. Jo.* 2.89, 2.114, 2.167; Heine, FOTC 80, pp. 117, 124, 139). Kurt Aland, "Über die Bedeutung eines Punktes," *Zeitschrift für die neutestamentliche Wissenschaft* 59 (1968): 174–209, Results 5–6 (pp. 194, 196), whom McHugh, *John 1–4*, p. 106, follows.
+[^fathers]: The Fathers are reported here, not read in their own texts, Origen apart (*Comm. Jo.* 2.89, 2.114, 2.167; Heine, FOTC 80, pp. 117, 124, 139). Kurt Aland, "Eine Untersuchung zu Joh 1 3. 4: Über die Bedeutung eines Punktes," *Zeitschrift für die neutestamentliche Wissenschaft* 59 (1968): 174–209, Results 5–6 (pp. 194, 196), whom McHugh, *John 1–4*, p. 106, follows.

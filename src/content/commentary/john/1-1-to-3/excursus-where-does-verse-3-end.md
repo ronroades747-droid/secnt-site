@@ -77,7 +77,7 @@ And if we have the period in the right place, then John has said something about
 
 **The full study** is [Study 6, Settling the Form and the Punctuation](/commentary/john/1-1-to-3/01-the-text/). [Study 14](/commentary/john/1-1-to-3/13-creational-pivot/) follows the thought from verse 3 into verse 4, and [Study 25](/commentary/john/1-4-to-5/06-ontology-life-in-him/) asks what *life* means there.
 
-[^fathers]: The Fathers are given as others report them, except Origen, whose commentary on John we have read. The report is Kurt Aland's, "Über die Bedeutung eines Punktes," *Zeitschrift für die neutestamentliche Wissenschaft* 59 (1968): 174–209, whom McHugh follows. The early copy is Papyrus 75.
+[^fathers]: The Fathers are given as others report them, except Origen, whose commentary on John we have read. The report is Kurt Aland's, "Eine Untersuchung zu Joh 1 3. 4: Über die Bedeutung eines Punktes," *Zeitschrift für die neutestamentliche Wissenschaft* 59 (1968): 174–209, whom McHugh follows. The early copy is Papyrus 75.
 
 [^colon]: Dan Nässelqvist, "The Question of Punctuation in John 1:3–4: Arguments from Ancient Colometry," *Journal of Biblical Literature* 137 (2018): 175–91. The one book given wholly to this question also ends the sentence early: Ed. L. Miller, *Salvation-History in the Prologue of John* (Leiden: Brill, 1989).
 

@@ -152,7 +152,7 @@ Now we learn where that grace comes from. The law was given through Moses. The g
 
 **Came to be.** They came as an event in history, through a person. Moses passed on a gift he had received. The Son gives what is his own.
 
-**No "but".** Some translations put a "but" between the two halves. The Greek has none. There is a real contrast, between something good and something better, but Moses and Christ are not set against each other as enemies. This is not the contrast between law and grace that Paul draws. Readers divide over this verse more sharply than over any other in the section, and the study sets out both sides.
+**No "but".** Some translations put a "but" between the two halves. The Greek we follow has none. There is a real contrast, between something good and something better, but Moses and Christ are not set against each other as enemies. This is not the contrast between law and grace that Paul draws. Readers divide over this verse more sharply than over any other in the section, and the study sets out both sides.
 
 <p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-is-it-law-against-grace/">Is It Law Against Grace?</a></p>
 
