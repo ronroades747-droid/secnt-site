@@ -156,7 +156,7 @@ Readings of a stage behind the text at verse 17 are received as questions about 
 
 Whether the Prologue grew from a hymn [is still open](/commentary/john/summary-and-conclusion/#hymn-or-rhythmical-prose-held).
 
-Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel is read in full. Jeremias's article on Moses is heard through Schnackenburg, Harris, Carson and Edwards.[^jeremias]
+Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel is read in full. Jeremias judged the parallelism "most probably … not antithetical but synthetic", because God stands behind the passive *was given*. In a later booklet he called the verse one of two antitheses, with the law God's "great gift" and yet only "the preparatory revelation". The two judgments are his own, twenty-five years apart, and what they say of the law is close.[^jeremias]
 
 How firmly each is held:
 - **Ὅτι:** causal, the verse explaining verse 16, the weight on the second member: high.
@@ -260,4 +260,4 @@ How firmly each is held:
 
 [^gregory]: Ronald E. Roades, *The Text of the Gospel of John in the Writings of Gregory of Nyssa* (MA thesis, Wheaton College, 1974), p. 20, recording at John 1:17 a single adaptation, in Gregory's writing against Eunomius, in which only the first member's "through Moses", with "the law" in another form, is Gregory's own. Gregory's text at that place is engaged here through the thesis's apparatus; the edition's page has not been read for this commentary.
 
-[^jeremias]: Pancaro, *Law*, pp. 534–546. Jeremias, "Μωυσῆς," as above, reported by Schnackenburg (p. 277 n. 217), Harris (*Jesus as God*, p. 93 n. 107), Carson (p. 132) and Edwards (p. 14 n. 28).
+[^jeremias]: Pancaro, *Law*, pp. 534–546. Joachim Jeremias, "Μωυσῆς," *Theological Dictionary of the New Testament*, vol. 4 (Grand Rapids: Eerdmans, 1967), p. 873: "Most probably the parallelism here is not antithetical but synthetic. This is evident when one notes that the divine name stands behind the pass. ἐδόθη." The German original is of 1942. It is this article that Schnackenburg (p. 277 n. 217), Harris (*Jesus as God*, p. 93 n. 107), Carson (p. 132) and Edwards (p. 14 n. 28) cite. Jeremias, *Der Prolog des Johannesevangeliums (Johannes 1,1–18)* (Stuttgart: Calwer Verlag, 1967), pp. 24–25: "zwei Antithesen"; "Schon vorher hatte Gott eine große Gabe gegeben, sein Gesetz, seinen heiligen Willen. Aber das war nur die vorbereitende Offenbarung … Über dem Gesetz steht die Gnade." The translation is this commentary's.
