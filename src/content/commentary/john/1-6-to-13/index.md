@@ -88,7 +88,7 @@ The Word was the true light. That light shines on every human being, and it was 
 
 **Coming into the world.** Some older versions read this of "every man that cometh into the world". We take it of the light. In this Gospel "coming into the world" is what is said of Jesus, again and again. The light had been drawing near since creation, and through the law and the prophets. Now it was coming in person.
 
-<p class="study-link">Study 43: <a href="/commentary/john/1-6-to-13/11-true-light-coming/">The True Light, Coming into the World</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-6-to-13/excursus-who-is-coming-into-the-world/">Who Is Coming into the World?</a></p>
 
 ### What it means for us
 
@@ -140,6 +140,8 @@ He came to what belonged to him, and the people who were his own did not take hi
 
 <p class="study-link">Study 45: <a href="/commentary/john/1-6-to-13/13-his-own-welcome-refused/">His Own, and the Welcome Refused</a></p>
 
+<p class="study-link">Excursus: <a href="/commentary/john/1-6-to-13/excursus-his-own-people/">“His Own People”</a></p>
+
 ### What it means for us
 
 He came first to Israel, but he was never only Israel's. The same sentence that grieves over his own people calls the whole world his. So this verse gives no one a reason to look down on the Jewish people. The first to receive him came from among them, and what is said of them here has just been said of all the world.
@@ -166,7 +168,7 @@ Some did receive him. To all of them he gave the right to become God's children.
 
 **Believe in his name.** This tells us what receiving him is. His name stands for who he is. To believe in it is to take him for what verse 1 said he is, and to trust him.
 
-<p class="study-link">Study 46: <a href="/commentary/john/1-6-to-13/14-the-turn-children-of-god/">The Turn: A Right to Become Children of God</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-6-to-13/excursus-a-right-or-a-power/">A Right, or a Power?</a></p>
 
 ### What it means for us
 
@@ -194,7 +196,7 @@ These children were not born in the way children are born. They were begotten by
 
 **Not the birth of Jesus.** A few early witnesses, none of them a Greek manuscript of the Gospel, read "who *was* begotten", and so make the verse speak of Jesus' own birth. Every Greek manuscript has the plural. The verse is about believers.
 
-<p class="study-link">Study 47: <a href="/commentary/john/1-6-to-13/15-begotten-of-god/">Begotten, Not of the World but of God</a></p>
+<p class="study-link">Excursus: <a href="/commentary/john/1-6-to-13/excursus-begotten-of-god/">Begotten of God</a></p>
 
 ### What it means for us
 
