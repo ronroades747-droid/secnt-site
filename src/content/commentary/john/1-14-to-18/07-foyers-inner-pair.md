@@ -65,7 +65,7 @@ One thing in the record might look like a case against the pair and is not. Brow
 - **The composition, that the evangelist built the two verses as a bracket**: this commentary's own reading, held with high confidence, and still open.
 - **The case against**: against the composition only. No chiastic proposal whose pairings the record reports pairs verse 4 with verse 14, Coloe's scheme is judged forced by the one who reports it, and the imagery changes at verse 14. Hooker's parallel of verse 5 with verse 14 supports the correspondence and is not a bracket.
 
-The second movement, verses 6–13, is what this pair encloses, and its place there is held as the pair is held. If a major commentator, read in his own words, were found setting verse 4 and verse 14 against each other as different realities, the reading would be withdrawn.
+The second movement, verses 6–13, is what this pair encloses, and its place there is held as the pair is held.
 
 The figure draws the pair from its far end, marked as still open, as the commentary on verses 4–5 drew it from its near end. The witness that follows verse 14 is the next section's subject.
 

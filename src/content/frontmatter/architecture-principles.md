@@ -52,7 +52,7 @@ If the argument is the same throughout, the layers must differ in something else
 
 **The commentary carries the plain sense and its use.** It gives the Greek of each verse once and discusses it in English. It names other scholars only where a sentence could not be honest without them.
 
-**The studies carry the evidence.** They set out the opposing views and who holds them, weigh them, give our position, and say how firmly we hold it and what could change it. Their footnotes name each source, the page, and whether we read it for ourselves or through someone else.
+**The studies carry the evidence.** They set out the opposing views and who holds them, weigh them, give our position, and say how firmly we hold it. Their footnotes name each source, the page, and whether we read it for ourselves or through someone else.
 
 **The Lectures carry the explanation that listeners need.** A listener cannot stop and look up a note, or go back a page. So a Lecture restates, defines and gives examples, and it moves at the speed of speech.
 

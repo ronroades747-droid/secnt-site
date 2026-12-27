@@ -61,7 +61,7 @@ Two readings of the theophanies are recorded and not adopted:
 
 **The punctuation.** The critical edition prints no comma within the second clause, and its text stands unpunctuated. The construal is carried by the rendering and by this page. Barth objects: "Nestle's omission of the comma is misleading here." His own text of the verse sets a comma after monogenēs.[^comma]
 
-**Why it is still open.** The first ground leans on the reading without the article, which is itself still open. Two things would weaken it and reopen the adjectival reading: a better case for ὁ μονογενὴς θεός, with the article, or evidence of an attributive μονογενής with an anarthrous noun in John's idiom.
+**Why it is still open.** The first ground leans on the reading without the article, which is itself still open.
 
 **Not the manner of birth.** On this construal the phrase names the Son as God and as the Father's only one, not his mode of origin. Harris: "As far as the evidence of the NT is concerned, it may be safely said that μονογενής is concerned with familial relations, not manner of birth." He goes on: "Neither the virgin birth of Jesus nor the “eternal generation” of the Son is in John's mind when he uses the adjective μονογενής." Robertson presses origin into the phrase. For him it is "God only begotten", "the Eternal Generation of the Son" of Origen's phrase. That is declined with the adjectival reading. The church's doctrine of eternal generation is engaged as the historically specific articulation of the Son's eternal relation to the Father, as [the commentary on verse 14](/commentary/john/1-14-to-18/11-glory-beheld/) placed it, and it is not denied.[^origin]
 
@@ -122,7 +122,7 @@ The phrase names the exclusive intimacy of love and knowledge between the Son an
 
 **Ἐξηγήσατο.** As a word, it is to tell or recount. Michaels: it "can be a rather straightforward, even colorless, term for reporting something or telling a story", and "Here it is almost certainly the former." Carson: "we might almost say that Jesus is the exegesis of God." Morris: "It indicates that Jesus has now given a full account of the Father", and he adds at once: "This does not mean that there is nothing more to be learned of him." Others find the revelatory sense of the Greek religious world in the word itself. Barrett: "It is this usage that appears in John". Harris, more cautiously, takes the verb as "He has revealed [him]".[^exegesato]
 
-What the verb says here, the making known of God himself, whom no one has seen, is carried by the sentence. The object is implied from the denial. The subject is the one who is God and in the Father's bosom. And the telling answers the question of Sirach 43:31. Carson: "Ben Sirach could ask who could describe (ekdiēgēsetai) God (Ecclus. 43:31); John declares that the incarnate Word made him known." The word does not carry what the sentence carries. Evidence of a technical revelatory sense of ἐξηγέομαι in the Jewish or Christian usage of the time would move the sense into the word, without moving the force the sentence carries.[^sentence]
+What the verb says here, the making known of God himself, whom no one has seen, is carried by the sentence. The object is implied from the denial. The subject is the one who is God and in the Father's bosom. And the telling answers the question of Sirach 43:31. Carson: "Ben Sirach could ask who could describe (ekdiēgēsetai) God (Ecclus. 43:31); John declares that the incarnate Word made him known." The word does not carry what the sentence carries.[^sentence]
 
 **Revealing God by revealing himself.** Barth: "He who reveals stands over against him whom he reveals in such a way that to reveal him he has only to reveal himself."[^reveal]
 
@@ -146,7 +146,7 @@ The first clause denies that anyone has ever seen God. The second does not admit
 
 **The sentence takes up verses 14 and 17.** μονογενής takes up verse 14's μονογενοῦς παρὰ πατρός. The one through whom the grace and the truth came to be is the one who has made God known. Moses, who did not see God's face, could not make him known. Harris: "if verse 17 as well as verse 18a be considered", Christ "had not merely seen God (a privilege denied even Moses); as himself θεός, he had always resided near the Father." Augustine reads the denial as answering an objection: "In case anyone might say, “And did not grace and truth come through Moses who saw God?” immediately he adds, “No one has seen God at any time.”" Ibuki's suggestion that verse 18 stands to verse 17 as a parallel, which Carson reports conditionally, is recorded for the passage's architecture.[^v1417]
 
-**The bound.** The reading of the sentence stays within the verse. How verse 18 completes [the frame of the Prologue](/commentary/john/1-14-to-18/05-frame-completed/), and the θεός that stands at its beginning and its end, belong to the architecture. What would move this reading is a reading in which the subject of the declaration has seen God *as one of us*, a vision granted rather than a being possessed. The working text does not write it.
+**The bound.** The reading of the sentence stays within the verse. How verse 18 completes [the frame of the Prologue](/commentary/john/1-14-to-18/05-frame-completed/), and the θεός that stands at its beginning and its end, belong to the architecture.
 
 ## What the verse hands on
 
