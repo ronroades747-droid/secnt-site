@@ -23,7 +23,7 @@ diagram:
 
 A passage can be jointed and still leave you unsure when it thinks it is. The seams of these eight verses are one question; the time they are told in is another, and it is settled by something less conspicuous than a connective — by which tenses the evangelist reached for, and in what order. Tenses are easy to read past. They are also, in writing this compressed, where a good deal of the argument sits: whether the light's coming is being announced or remembered, whether the world's failure to know him is a scene or a summary, whether the begetting of verse 13 stands before the receiving of verse 12 or with it. Get the tenses wrong and the passage still makes sense. It makes a different one.
 
-The movement before this one was built the other way round. In verses 4 and 5 a present tense set the time — φαίνει, *shines* — and an aorist summarized against it, which is [the run of tenses in John 1:4–5](/commentary/john/1-4-to-5/03-macro-tense-run/). Here an aorist sets the time and the imperfects reach back beneath it. That the two movements invert each other is this commentary's own observation, drawn between these two and no further; whether the Prologue works that way as a whole is a question for the Volume Summary and Conclusion.
+The movement before this one was built the other way round. In verses 4 and 5 a present tense set the time — φαίνει, *shines* — and an aorist summarized against it, which is [the run of tenses in John 1:4–5](/commentary/john/1-4-to-5/03-macro-tense-run/). Here an aorist sets the time and the imperfects reach back beneath it. By the tense that sets each movement's time, the second inverts the first. That can be read directly from the two, and [no design is claimed for it](/commentary/john/summary-and-conclusion/#time-where-the-prologue-opens-onto-the-readers-present).
 
 This section reads the movement's tenses as one plan, and asks where the plan leaves the reader standing.
 
@@ -77,7 +77,7 @@ Two present participles stand inside all this past, and they do two different jo
 
 The first is ἐρχόμενον, *coming*, at verse 9. It sits inside the time-embracing ἦν and gives the advent's ongoing mode; it does not reach forward to the reader. It says how the light was coming, not that it is still coming to you.
 
-The second is τοῖς πιστεύουσιν, *to those who believe*, at verse 12. That one does reach forward, and Harris says why: it is "open to those who live after John's time."[^aperture] It is the one verb in the movement whose time reaches the reader's present: the single place where the whole retrospect opens onto the reader's own day.
+The second is τοῖς πιστεύουσιν, *to those who believe*, at verse 12. That one does reach forward, and Harris says why: it is "open to those who live after John's time."[^aperture] It is the one verb in the movement whose own time is the reader's present: the place where the retrospect opens onto the reader's own day.
 
 So the contemporary frame of this movement enters at the reception's open door, and not at the light's shining — the reverse of the arrangement in the movement before it, which is the inversion this section began by noting.
 
