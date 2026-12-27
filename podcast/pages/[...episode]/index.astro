@@ -18,20 +18,20 @@ const runtime = l.duration && l.duration !== '00:00' ? l.duration : null;
 const crumbs = [
   { label: 'Lectures', href: '/' },
   { label: e.unit.passageLabel, href: `/#unit-${e.unit.number}` },
-  { label: `Lecture ${e.numberInUnit}` },
+  { label: e.label },
 ];
 ---
 <PodcastLayout title={l.title} description={l.description}>
   <article class="reading reading--wide">
     <Breadcrumb crumbs={crumbs} />
     <h1>{l.title}</h1>
-    <p class="episode-meta">{e.passageLabel} · Lecture {e.numberInUnit}{runtime && ` · ${runtime}`}</p>
+    <p class="episode-meta">{e.passageLabel} · {e.label}{runtime && ` · ${runtime}`}</p>
 
     <BunnyEmbed videoId={l.bunnyVideoId} title={l.title} />
 
     {l.description && <p class="episode-description">{l.description}</p>}
 
-    <a class="back-link" href={commentaryHref(e.sectionId)}>Read the commentary: {e.section.data.title} →</a>
+    <a class="back-link" href={commentaryHref(e.sectionId)}>{e.isStudy ? 'Read the study' : 'Read the commentary'}: {e.section.data.title} →</a>
 
     <nav class="prev-next" aria-label="Lecture navigation">
       {e.prev ? (

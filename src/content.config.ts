@@ -318,6 +318,9 @@ const lectures = defineCollection({
     revised: z.coerce.date().optional(),
 
     sectionRef: reference('commentary'),
+    // A Lecture made from a numbered study (corpus FWI-196). It replaces the
+    // old lecture on the same study: see podcast/lib/episodes.ts.
+    studyLecture: z.boolean().default(false),
 
     bunnyVideoId: z.string(),
     slidesPdf: z.string().optional(),
