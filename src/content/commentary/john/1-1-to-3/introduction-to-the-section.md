@@ -62,17 +62,17 @@ The exegesis works at clause-level and verse-level resolution, with every locked
 
 ## Framework Inheritances
 
-The commentary inherits six standing commitments from the project's framework for John 1:1–3. These commitments shape how the unit has been researched and how the commentary is framed. Naming them here is not a methodological aside; it is part of the commentary's scholarly disclosure. The reader is given the framework under which the unit has been read.
+The commentary inherits five standing commitments from the project's framework for John 1:1–3. These commitments shape how the unit has been researched and how the commentary is framed. Naming them here is not a methodological aside; it is part of the commentary's scholarly disclosure. The reader is given the framework under which the unit has been read.
 
 ### Linear architecture
 
 The Prologue is read under the Ridderbos/Morris three-movement linear architecture: 1:1–5 (the Word in the beginning), 1:6–13 (the Word coming as light), 1:14–18 (the Word's glory in the flesh). The 1:1–3 unit functions as the opening of the first movement: the establishment of the Word's eternal ontology, the Word's relation to God, the Word's deity, and the Word's creational agency, with the v. 3 → v. 4 boundary pivoting from the eternal *ēn*-state to the resulting-state of created reality in Him.
 
-The chiastic alternative — most prominently Culpepper, Boismard, and Staley, with centers at 1:12b (Culpepper) or 1:12–13 (Boismard, Staley) — is acknowledged as a serious alternative held by serious readers. Under a chiastic reading, 1:1–3 functions as one limb of a structural pair (typically 1:1–5 / 1:14–18) rather than as the opening of a linear movement. The linear reading is held by serious Tier 1 commentators (Ridderbos, Morris, Carson) and is widely defensible. It is reinforced at the structural-architectural register by the foyer-bracket pattern and by the macro-tense diachronic spine, both of which are coherent with the linear architecture and would require substantial revision under a chiastic reading. The architectural commitment will be tested deliberately at 1:14 (the natural pivot point in most chiastic schemes); until then, the linear framework stands as the working architecture for this unit. Culpepper's and Staley's schemes are reached through Carson, *John*, pp. 113 and 103; Boismard's plan has since been read at *Le Prologue de saint Jean* (1953), pp. 106–107.
+The chiastic alternative — most prominently Culpepper, Boismard, and Staley, with centers at 1:12b (Culpepper) or 1:12–13 (Boismard, Staley) — is acknowledged as a serious alternative held by serious readers. Under a chiastic reading, 1:1–3 functions as one limb of a structural pair (typically 1:1–5 / 1:14–18) rather than as the opening of a linear movement. The linear reading is held by serious Tier 1 commentators (Ridderbos, Morris, Carson) and is widely defensible. It is reinforced at the structural-architectural register by the foyer-bracket pattern and by the macro-tense diachronic spine, both of which are coherent with the linear architecture and would require substantial revision under a chiastic reading. A chiasm of the whole Prologue is [weighed and declined](/commentary/john/1-14-to-18/06-the-framework/) with very high confidence. The linear framework, carrying concentric figures within it, is held with high confidence. Culpepper's and Staley's schemes are reached through Carson, *John*, pp. 113 and 103; Boismard's plan is at *Le Prologue de saint Jean* (1953), pp. 106–107.
 
-### Foyer reading, with the strong (genesis) form held provisionally
+### Foyer reading, with the strong (genesis) form still open
 
-The Prologue is read under Carson's foyer image: the entrance hall through which the reader walks before stepping into the Gospel proper, where what is announced shapes how everything that follows is seen. The strong form of the claim — that the Prologue is not only microcosm but thematic genesis, originating rather than merely summarizing the Gospel's themes — is held provisionally. The 1:1–3 unit contributes substantial cumulative evidence for the strong form: the v. 1 / v. 18 *kolpos*-bracket (the eternal pre-existence of v. 1 and the Father's bosom of v. 18 frame the entire Gospel); the v. 3 / v. 18 creator-and-exegete bracket (the Word's creational agency and the Word's revelatory function frame the Gospel's redemptive narrative); the macro-tense pattern's downstream lands across the Prologue and into the Gospel. The provisional rating after this unit's research, integrated with the 1:4–5 unit's contribution, is Moderate-to-high, with the architectural-thesis register of the foyer-bracket pattern still requiring v. 4 / v. 14 pair-engagement at the future 1:14 treatment for full elevation.
+The Prologue is read under Carson's foyer image: the entrance hall through which the reader walks before stepping into the Gospel proper, where what is announced shapes how everything that follows is seen. The strong form of the claim — that the Prologue is not only microcosm but thematic genesis, originating rather than merely summarizing the Gospel's themes — is still open. The 1:1–3 unit contributes substantial cumulative evidence for the strong form: the v. 1 / v. 18 *kolpos*-bracket (the eternal pre-existence of v. 1 and the Father's bosom of v. 18 frame the entire Gospel); the v. 3 / v. 18 creator-and-exegete bracket (the Word's creational agency and the Word's revelatory function frame the Gospel's redemptive narrative); the macro-tense pattern's downstream lands across the Prologue and into the Gospel. It is held with moderate-to-high confidence. It is a claim about the whole Gospel, and [it belongs to the volumes that reach the passages it concerns](/commentary/john/summary-and-conclusion/#beyond-the-prologue-the-prologue-and-the-gospel-surveyed-forwarded).
 
 ### Intra-Johannine restraint with permitted forward gestures
 
@@ -105,10 +105,6 @@ The 1:1–3 unit is a locus where the patristic tradition's engagement is load-b
 - **The Origen register** — Heine 1989 (*Origen's Commentary on the Gospel According to John*, FoC 80 and 89) supplies the Origen material on 1:3's foreclosure language and the broader Greek-patristic reception. Engaged on the v. 3 creational statement at primary-text register.
 
 The Latin-patristic register (Augustine) and the broader Greek-patristic survey (Chrysostom, Cyril of Alexandria, Athanasius) are engaged at the citation-chain register via the standard patristic-commentary literature where they substantively illuminate the unit's positions.
-
-### Refinement-mechanism awareness
-
-This commentary is itself a permanent scholarly artifact subject to retroactive refinement under the project's refinement tiers (notes appended at the close of the affected resolution; revised editions when warranted; retrospective update passes at major project milestones). The discipline does not require ongoing discussion in the commentary; it simply takes its place as the architecture under which the commentary operates and is refined.
 
 ## Sources and Methodological Discipline
 
@@ -189,11 +185,10 @@ The multi-tradition Tier 1 convergence standard operates at the structural-archi
 ## About This Page
 
 **Unit:** John 1:1–3 — *The Word in the Beginning* · the opening of the Prologue's first movement
-**Published:** [populated at the coordinated publication event]
+**Published:** 6 June 2026
 **Revision history:** none — first publication. Revisions under the project's refinement governance will be recorded here with "what changed at this revision" notes.
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 **Canonical URL:** `secnt.org/commentary/john/1-1-to-3/`
-**Lectures:** this unit is taught in twenty-one lectures; Lecture 1 (*Introduction: Framing and Orientation*) is embedded on this page, and each sub-section below links to the lecture that teaches it.
 
 ### How to Cite
 
