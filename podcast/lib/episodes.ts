@@ -35,8 +35,8 @@ export const PODCAST = {
   title: 'SECNT Lectures',
   description:
     'Video lectures from the Systematic Evangelical Commentaries on the New Testament. ' +
-    'Each lecture teaches one section of the written Commentary at expositional depth, ' +
-    'for pastors, teachers and seminary students, and links to the Commentary it teaches ' +
+    'Each lecture teaches one of the studies behind the written Commentary, ' +
+    'for pastors, teachers and seminary students, and links to the study it teaches ' +
     'at secnt.org. Free to watch and share under CC BY 4.0, with no advertising.',
   author: SITE.author,
   language: 'en',

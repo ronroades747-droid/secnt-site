@@ -90,7 +90,7 @@ That is the final sense in which the series is built to last. Not that its concl
 
 [^8]: The engagement-layer disclosure of §2 survives the shift in substance though not in form: the working record's coded tags become, in the published note, a plain indication of how each source was engaged. The notation is dropped; the disclosure is not.
 
-[^9]: This is the means-of-production account of the apparatus-substantial, pedagogically-scaffolded discipline set out at `/architecture-principles/`: the published apparatus carries weight because it renders a prior adjudication rather than serving as the first site of the reasoning — which is precisely what lets it be substantial without dragging the working apparatus into view.
+[^9]: This is the means-of-production account of the third principle set out at [Architecture Principles](/architecture-principles/): the published apparatus carries weight because it renders a prior adjudication rather than serving as the first site of the reasoning — which is precisely what lets it be substantial without dragging the working apparatus into view.
 
 [^10]: The far claim's provisional standing is not a placeholder for indecision; it is the accurate confidence for a thesis whose grounding is still accumulating across the corpus. It is raised only when the wider engagement that would warrant it has been done — at which point the position is refined, not replaced, under the governance described in §5.
 
