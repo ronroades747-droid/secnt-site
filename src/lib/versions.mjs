@@ -130,7 +130,8 @@ function versionsOf(page) {
       continue;
     }
     const fm = frontmatter(text);
-    if (!fm || fm.draft === true) continue;
+    // Nor is an article listed without its text (`textPending`) a version.
+    if (!fm || fm.draft === true || fm.textPending === true) continue;
     const rev = revisedOf(fm);
     if (found.length === 0) {
       // Version 1: the commit that first published the page. A revision date

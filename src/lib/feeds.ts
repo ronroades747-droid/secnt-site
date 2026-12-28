@@ -64,7 +64,8 @@ export async function commentaryItems(): Promise<FeedItem[]> {
 
 export async function articleItems(): Promise<FeedItem[]> {
   return (await getCollection('articles'))
-    .filter((a) => !a.id.includes('/') && isVisible(a))
+    // A listing whose text is not posted is announced when the text is.
+    .filter((a) => !a.id.includes('/') && isVisible(a) && !a.data.textPending)
     .map((a) => ({
       title: a.data.title,
       url: articleUrl(a.id),
