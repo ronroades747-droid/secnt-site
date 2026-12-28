@@ -18,7 +18,7 @@ diagram:
 study: 3
 studyScope: whole
 license: CC-BY-4.0
-hasLecture: false
+hasLecture: true
 draft: false
 ---
 

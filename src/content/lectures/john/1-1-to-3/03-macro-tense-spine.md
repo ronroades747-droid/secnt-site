@@ -1,11 +1,11 @@
 ---
-title: "Architecture: The Macro-Tense Spine"
-description: "Architectural lecture on the Prologue's macro-tense spine."
-date: 2026-06-10
+title: "Was, and Came to Be"
+description: "Two small verbs run through the Prologue. The Word was; everything else came to be. John keeps to that rule until verse 14, and then he says that the Word became flesh."
+date: 2026-12-28
 sectionRef: john/1-1-to-3/03-macro-tense-spine
-bunnyVideoId: "023fc2a4-3a43-4c5c-8896-097bb16a0596"
-duration: "16:53"
-audioUrl: "https://audio.secnt.org/Jn1_1-3/Jn1_13_Lecture_04.mp3"
+studyLecture: true
+bunnyVideoId: "b6341ffd-95ef-4fc5-b265-55e7791226f0"
+duration: "10:28"
 license: CC-BY-4.0
 draft: false
 ---
