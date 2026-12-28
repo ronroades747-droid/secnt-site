@@ -152,7 +152,7 @@ Now we learn where that grace comes from. The law was given through Moses. The g
 
 **Came to be.** They came as an event in history, through a person. Moses passed on a gift he had received. The Son gives what is his own.
 
-**No "but".** Some translations put a "but" between the two halves. The Greek we follow has none. There is a real contrast, between something good and something better, but Moses and Christ are not set against each other as enemies. This is not the contrast between law and grace that Paul draws. Readers divide over this verse more sharply than over any other in the section, and the study sets out both sides.
+**No "but".** Some translations put a "but" between the two halves. The Greek we follow has none. There is a real contrast, between something good and something better, but Moses and Christ are not set against each other as enemies. This is not the contrast between law and grace that Paul draws. Readers divide over this verse more sharply than over any other in the section, and the excursus sets out both sides.
 
 <p class="study-link">Excursus: <a href="/commentary/john/1-14-to-18/excursus-is-it-law-against-grace/">Is It Law Against Grace?</a></p>
 
@@ -211,7 +211,7 @@ A teacher could do worse than to read Exodus 33 and 34 aloud before John 1:14–
 
 **One subject, who is God and became flesh.** The one who became flesh is the Word who was God, and he did not cease to be so. The church later confessed two natures in one person. That confession says, in the terms of a later debate, what this passage says of one subject. The passage leaves no room for a Christ who only seemed human.
 
-**Glory, seen in the flesh.** God's glory was not hidden behind the humanity of Jesus. It was shown there, and those given to see it saw it. This is the same light that verse 4 called the life of men.
+**Glory, seen in the flesh.** God's glory was not hidden behind the humanity of Jesus. It was shown there, and those given to see it saw it. This is the light that verse 4 called "the light of men".
 
 **Grace that came in a person.** The law was a gift of God's grace. The grace and the truth themselves came in Christ, and the church has been receiving from him ever since. He is what he gives.
 

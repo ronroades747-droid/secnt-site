@@ -104,7 +104,7 @@ And there is something here for the person who is not arguing with anybody. If t
 
 [^harner]: Philip B. Harner, "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1," *Journal of Biblical Literature* 92 (1973): 75–87. E. C. Colwell's rule of 1933 is sometimes quoted in this discussion. It warns us not to assume that a noun in this position means "a". It does not prove that the noun means "the".
 
-[^barrett]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), 155. The old copy is Codex L; see J. H. Bernard, *A Critical and Exegetical Commentary on the Gospel according to St. John* (New York: Scribner, 1929), 1:2.
+[^barrett]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), 155. The old copy is Codex L; see J. H. Bernard, *A Critical and Exegetical Commentary on the Gospel according to St. John* (Edinburgh: T&T Clark, 1928), 1:2.
 
 [^neb]: The second is Harner's (87). He thinks that the New English Bible, like the other versions, could still be misunderstood, as if the Word and the Father were one person. We use it because it cannot be turned round: it does not say that God was the Word and nothing more.
 
