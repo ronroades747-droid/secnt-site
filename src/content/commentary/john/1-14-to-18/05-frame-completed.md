@@ -2,7 +2,7 @@
 title: "Architecture: The Frame Completed"
 description: "The Prologue’s frame closing in v. 18: the brackets that open at vv. 1 and 3 reaching their far pole, where the Prologue ends with God."
 date: 2026-11-06
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

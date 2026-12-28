@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — The One Door Left Open"
 description: "The one verb in the movement whose own time is the reader’s present — “to those who believe” — and the door the completed advent leaves open toward the reader."
 date: 2026-09-17
-revised: 2026-12-02
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

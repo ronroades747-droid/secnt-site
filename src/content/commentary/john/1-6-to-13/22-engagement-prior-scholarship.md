@@ -2,7 +2,7 @@
 title: "Engagement with Prior Scholarship: The Scholarly Record"
 description: "The scholarly record on John 1:6–13: the commentators and grammarians engaged, and where this commentary stands with them and against them."
 date: 2026-10-09
-revised: 2026-12-13
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

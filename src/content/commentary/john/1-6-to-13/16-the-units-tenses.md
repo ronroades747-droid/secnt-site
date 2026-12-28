@@ -2,7 +2,7 @@
 title: "Exegesis: The Unit’s Tenses — The Synthesis Close"
 description: "The synthesis close: the unit’s verbs gathered — the aorist frame, the imperfect interior, the reception aorists, the climactic begetting, and the one present inside them."
 date: 2026-10-01
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

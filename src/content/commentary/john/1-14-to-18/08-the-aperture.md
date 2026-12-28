@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — A Witness Sounding into the Reader’s Day"
 description: "The movement’s one opening onto the reader’s present: the Baptist’s witness at v. 15, still sounding in the reader’s day."
 date: 2026-11-10
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

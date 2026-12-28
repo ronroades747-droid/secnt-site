@@ -2,6 +2,7 @@
 title: "Theology: The Eternal Existence of the Word"
 description: "Locus One: the Word's eternal existence, doctrinally articulated on the grounds of v. 1a (ἐν ἀρχῇ ἦν ὁ λόγος)."
 date: 2026-06-26
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

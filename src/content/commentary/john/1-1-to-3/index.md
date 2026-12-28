@@ -2,7 +2,7 @@
 title: "The Word in the Beginning"
 description: "A short commentary on John 1:1–3, verse by verse: what each verse says, what it means, and what it means for us, with the full studies behind it."
 date: 2026-06-06
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

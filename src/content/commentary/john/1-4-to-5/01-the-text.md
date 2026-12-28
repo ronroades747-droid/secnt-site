@@ -2,7 +2,7 @@
 title: "The Text: Settling the Working Text of the Unit"
 description: "Text-critical decisions for John 1:4–5: the boundary at 1:3/4, the imperfect ζωὴ ἦν at v. 4a, and the uncontested text of v. 5 with the patristic reception note."
 date: 2026-07-22
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"

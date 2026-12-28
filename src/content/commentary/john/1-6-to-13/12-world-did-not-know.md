@@ -2,7 +2,7 @@
 title: "Exegesis: ὁ κόσμος αὐτὸν οὐκ ἔγνω — The World That Did Not Know Its Maker"
 description: "John 1:10: in the world, the world made through him — and the world did not know its Maker."
 date: 2026-09-27
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

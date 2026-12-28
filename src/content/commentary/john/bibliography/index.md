@@ -2,7 +2,7 @@
 title: "Bibliography"
 description: "The works the commentary consulted in reading John 1:1–18, across its four units and its Summary and Conclusion, gathered into one list. Grouped by class and set in SBL form, each line written from the title page and copyright page of the copy the commentary read."
 date: 2026-12-08
-revised: 2026-12-13
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–18"

@@ -2,6 +2,7 @@
 title: "Theology: The One Life, from Creation to Consummation"
 description: "The four treads gathered into one: one life — in the Word, for the world, shining in the dark, unovercome — traced from creation to consummation."
 date: 2026-08-25
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"

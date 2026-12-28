@@ -2,7 +2,7 @@
 title: "Exegesis: Ἦν τὸ φῶς τὸ ἀληθινόν — The True Light, Coming into the World"
 description: "John 1:9: the true light, coming into the world — the light that illumines every human being."
 date: 2026-09-23
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

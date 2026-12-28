@@ -2,6 +2,7 @@
 title: "Architecture: The Temporal Payload — The Incarnate Life Told in Retrospect"
 description: "The unit’s tenses as one plan: the incarnate life told in retrospect from its completion, broken twice — by a witness that still sounds and by a truth outside narrative time."
 date: 2026-11-05
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

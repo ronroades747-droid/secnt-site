@@ -2,7 +2,7 @@
 title: "Architecture: The Temporal Payload — An Advent Told in Retrospect"
 description: "The unit’s tenses as one plan: an advent told in retrospect, from the aorist frame through the imperfect interior to the climactic begetting, with one present left open."
 date: 2026-09-08
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

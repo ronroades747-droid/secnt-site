@@ -2,7 +2,7 @@
 title: "Architecture: The Gospel-Facing Register"
 description: "The turn at vv. 11–12 as the Gospel’s own turn in miniature: the refusal of his own and the reception of as many as received him, laid over the Book of Signs and the Book of Glory."
 date: 2026-09-15
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

@@ -2,7 +2,7 @@
 title: "Exegesis: Καὶ ὁ λόγος σὰρξ ἐγένετο — The Word, Remaining the Word, Became Flesh"
 description: "John 1:14a: the Word became flesh — the Word who was with God, remaining the Word, came to be what he was not."
 date: 2026-11-11
-revised: 2026-11-17
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

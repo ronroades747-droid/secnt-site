@@ -2,6 +2,7 @@
 title: "Theology: Begotten of God — The Word Gives and God Begets"
 description: "The theology of v. 13: begotten of God — the Word gives, and God begets."
 date: 2026-10-08
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

@@ -2,6 +2,7 @@
 title: "Theology: No One Has Ever Seen God — The Only Son Has Made Him Known"
 description: "The theology of v. 18: God unseen, and the only Son, himself God, in the bosom of the Father, who has made him known."
 date: 2026-11-26
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

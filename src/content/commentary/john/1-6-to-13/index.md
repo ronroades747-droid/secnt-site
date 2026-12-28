@@ -2,7 +2,7 @@
 title: "The Light Comes to Its Own"
 description: "A short commentary on John 1:6–13, verse by verse: what each verse says, what it means, and what it means for us, with the full studies behind it."
 date: 2026-09-03
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

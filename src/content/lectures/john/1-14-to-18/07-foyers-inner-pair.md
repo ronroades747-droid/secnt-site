@@ -1,12 +1,11 @@
 ---
-title: "Architecture: The Foyer’s Inner Pair — The Light of v. 4 and the Glory of v. 14"
-description: "Architectural lecture on the Foyer’s inner pair: the light of v. 4 and the glory of v. 14."
-date: 2026-11-09
-revised: 2026-12-05
+title: "The Light and the Glory"
+description: "John says “light” again and again up to verse 9, and then the Prologue never uses the word again. At verse 14 he says “glory”. One light, first shining and then seen."
+date: 2026-12-27
 sectionRef: john/1-14-to-18/07-foyers-inner-pair
-bunnyVideoId: "ab853bec-b6cf-4f65-8d55-26044943f3ee"
-duration: "13:54"
-audioUrl: "https://audio.secnt.org/Jn1_14-18/Jn1_1418_Lecture_08.mp3"
+studyLecture: true
+bunnyVideoId: "15aa34fb-45e8-4741-8d71-e9114d99ebc8"
+duration: "8:56"
 license: CC-BY-4.0
 draft: false
 ---

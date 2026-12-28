@@ -2,7 +2,7 @@
 title: "Architecture: What the Architecture Theologically Carries"
 description: "What the movement’s architecture theologically carries, before the verse-by-verse exegesis begins."
 date: 2026-09-21
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

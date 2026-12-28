@@ -2,6 +2,7 @@
 title: "Citing SECNT"
 description: "How to cite the Commentary, the Articles and the Lectures, and what the CC BY 4.0 license permits."
 date: 2026-05-30
+updated: 2026-12-27
 order: 4
 license: CC-BY-4.0
 ---

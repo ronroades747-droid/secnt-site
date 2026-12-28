@@ -2,6 +2,7 @@
 title: "Theology: The World That Did Not Know Its Maker"
 description: "The theology of the refusal at v. 10: a world made through him that did not know its Maker."
 date: 2026-10-02
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

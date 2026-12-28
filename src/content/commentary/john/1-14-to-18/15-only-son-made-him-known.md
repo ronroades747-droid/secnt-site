@@ -2,7 +2,7 @@
 title: "Exegesis: μονογενὴς θεός … ἐκεῖνος ἐξηγήσατο — The Only Son, Himself God, Has Made Him Known"
 description: "John 1:18: no one has ever seen God. The only Son, himself God, who is in the bosom of the Father — he has made him known."
 date: 2026-11-19
-revised: 2026-11-30
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

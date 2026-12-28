@@ -2,6 +2,7 @@
 title: "Theology: His Own — Israel-First, Not Israel-Only"
 description: "The theology of v. 11: his own as the covenant household within the world he owns — Israel-first, not Israel-only."
 date: 2026-10-05
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

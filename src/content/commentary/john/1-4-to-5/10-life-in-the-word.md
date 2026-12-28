@@ -2,7 +2,7 @@
 title: "Theology: The Life in the Word"
 description: "The first tread's doctrine: the life held and never owned in the Word, seed of John 5:26."
 date: 2026-08-17
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"

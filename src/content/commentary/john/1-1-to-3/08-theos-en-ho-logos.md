@@ -2,6 +2,7 @@
 title: "Exegesis: Θεὸς ἦν ὁ λόγος — The Word's Full Deity"
 description: "The third clause of v. 1: the Word's full deity, articulated under the qualitative-anarthrous construction."
 date: 2026-06-15
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

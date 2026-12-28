@@ -2,7 +2,7 @@
 title: "Exegesis: Ἐγένετο ἄνθρωπος — The Witness Sent to a Light He Was Not"
 description: "John 1:6–8: a man came to be, sent from God to bear witness to a light he was not."
 date: 2026-09-22
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

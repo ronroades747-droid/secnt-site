@@ -2,6 +2,7 @@
 title: "Architecture Principles"
 description: "The four architectural principles that constitute SECNT's distinctive shape within the evangelical commentary tradition."
 date: 2026-05-30
+updated: 2026-12-27
 order: 2
 license: CC-BY-4.0
 ---

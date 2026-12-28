@@ -2,6 +2,7 @@
 title: "Pastoral Hearing and Forward Arc"
 description: "Closing: the unit’s pastoral hearing, and the Prologue’s forward arc as its last movement ends."
 date: 2026-11-30
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

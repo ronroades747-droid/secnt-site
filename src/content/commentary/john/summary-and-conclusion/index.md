@@ -2,7 +2,7 @@
 title: "The Prologue Whole: Summary and Conclusion"
 description: "The volume’s closing unit, written after the commentary. It reads John 1:1–18 whole: three movements in progression, each opening onto the reader’s own day, framed so that the end answers the beginning, and centred on the Word become flesh at 1:14. It sets out the positions the commentary took on questions no single passage could settle, reports the questions it holds open, among them the name “Prologue” and the hymn question, and concludes theologically and pastorally."
 date: 2026-12-08
-revised: 2026-12-08
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–18"

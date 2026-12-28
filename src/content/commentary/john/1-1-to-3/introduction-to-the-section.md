@@ -2,7 +2,7 @@
 title: "Introduction to the Section"
 description: "The section’s text and translation, its edges and shape, why it matters, what the earlier sections hand to it, and the sources and method behind the studies."
 date: 2026-06-06
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

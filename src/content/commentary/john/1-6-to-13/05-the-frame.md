@@ -2,7 +2,7 @@
 title: "Architecture: The Frame — Between the Foyer and the Summit"
 description: "Where the movement sits: between the Foyer of vv. 1–5 and the summit of vv. 14–18, outside the Prologue’s brackets and enclosed by the v. 4 / v. 14 pair."
 date: 2026-09-10
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

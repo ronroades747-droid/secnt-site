@@ -2,7 +2,7 @@
 title: "Architecture: The Co-Articulation of Beats and Tenses"
 description: "The rhetorical articulation and the temporal plan superimposed on one verse line: two dimensions of a single composition, each resting on its own witnesses at its own register."
 date: 2026-09-20
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

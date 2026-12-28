@@ -2,6 +2,7 @@
 title: "Theology: The Word's Full Deity"
 description: "Locus Three: the Word's full deity, doctrinally articulated on the grounds of v. 1c (θεὸς ἦν ὁ λόγος), against modalism and Arianism, with forward gesture to 20:28."
 date: 2026-07-03
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

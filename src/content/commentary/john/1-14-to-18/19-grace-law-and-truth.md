@@ -2,6 +2,7 @@
 title: "Theology: Grace in Place of Grace — The Law Given, the Grace and the Truth Come"
 description: "The theology of vv. 16–17: a fullness never diminished, and the law and the grace as the good and the better, not enemies."
 date: 2026-11-24
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

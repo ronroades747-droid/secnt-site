@@ -2,7 +2,7 @@
 title: "Architecture: The Framework — A Linear Movement Carrying Concentric Figures"
 description: "The Prologue as three movements in progression, the third returning to the first: real concentric figures carried by a line, not a whole folded around a centre."
 date: 2026-11-07
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

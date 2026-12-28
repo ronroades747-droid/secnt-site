@@ -2,6 +2,7 @@
 title: "Methodology"
 description: "How the Commentary's scholarly resolutions are reached, documented, and refined — the dialogical research methodology behind SECNT."
 date: 2026-05-30
+updated: 2026-12-27
 order: 3
 license: CC-BY-4.0
 ---

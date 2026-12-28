@@ -2,7 +2,7 @@
 title: "Pastoral Hearing and Forward Arc"
 description: "The unit’s pastoral hearing and the forward arc across the Gospel."
 date: 2026-08-29
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"

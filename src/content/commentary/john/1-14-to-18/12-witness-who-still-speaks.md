@@ -2,7 +2,7 @@
 title: "Exegesis: Ἰωάννης μαρτυρεῖ περὶ αὐτοῦ — The Witness Who Still Speaks"
 description: "John 1:15: John bears witness still — He who comes after me has come to rank before me, because he was before me."
 date: 2026-11-15
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

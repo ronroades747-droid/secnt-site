@@ -2,6 +2,7 @@
 title: "Exegesis: Πρὸς τὸν θεόν — The Word with God"
 description: "The second clause of v. 1: the Word's personal-distinction relation to God, articulated under the πρός + accusative construction."
 date: 2026-06-13
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"

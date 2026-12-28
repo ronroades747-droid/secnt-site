@@ -2,7 +2,7 @@
 title: "Pastoral Hearing and Forward Arc"
 description: "Closing: the unit’s pastoral hearing and its forward arc toward the Word made flesh."
 date: 2026-10-11
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

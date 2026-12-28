@@ -2,7 +2,7 @@
 title: "Architecture: The Bounded Movement"
 description: "The unit’s outer shape: 1:14–18 as the Prologue’s third and last movement, bounded at “the Word became flesh” and “he has made him known.”"
 date: 2026-11-04
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

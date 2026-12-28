@@ -2,7 +2,7 @@
 title: "Exegesis: ὅσοι δὲ ἔλαβον αὐτόν — The Turn: A Right to Become Children of God"
 description: "John 1:12: “but as many as received him” — the turn, and the right given to become children of God."
 date: 2026-09-29
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

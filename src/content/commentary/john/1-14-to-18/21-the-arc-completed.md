@@ -2,6 +2,7 @@
 title: "Theology: The Arc Completed — The Word Who Was, Beheld, Received, and Making God Known"
 description: "The unit’s theology gathered: the one-life arc completed, the Word who was, beheld, received, and making God known."
 date: 2026-11-28
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

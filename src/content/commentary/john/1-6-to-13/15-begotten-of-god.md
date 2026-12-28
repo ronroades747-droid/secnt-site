@@ -2,7 +2,7 @@
 title: "Exegesis: ἐκ θεοῦ ἐγεννήθησαν — Begotten, Not of the World but of God"
 description: "John 1:13: begotten — not of bloods, nor of the will of the flesh, nor of the will of a husband — but of God."
 date: 2026-09-30
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

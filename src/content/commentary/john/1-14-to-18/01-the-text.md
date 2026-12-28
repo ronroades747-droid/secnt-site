@@ -2,7 +2,7 @@
 title: "The Text: Settling the Working Text, and μονογενὴς θεός at 1:18"
 description: "The working text of John 1:14–18 settled verse by verse, and the 1:18 crux — “only God” against “only Son.”"
 date: 2026-11-03
-revised: 2026-11-17
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"

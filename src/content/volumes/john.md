@@ -7,7 +7,7 @@ listTitle: "The Prologue to the Gospel of John"
 passage: "John 1:1–18"
 wholeLabel: "The whole Prologue (1:1–18)"
 date: 2026-05-30
-revised: 2026-12-08
+revised: 2026-12-27
 license: CC-BY-4.0
 draft: false
 ---

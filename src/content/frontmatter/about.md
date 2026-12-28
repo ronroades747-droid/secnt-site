@@ -2,6 +2,7 @@
 title: "About SECNT — Systematic Evangelical Commentaries on the New Testament"
 description: "What SECNT is and what makes it distinctive within the evangelical commentary tradition."
 date: 2026-05-30
+updated: 2026-12-27
 order: 1
 license: CC-BY-4.0
 ---

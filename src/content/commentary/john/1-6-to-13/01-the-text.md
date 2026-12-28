@@ -2,7 +2,7 @@
 title: "The Text: Settling the Working Text of the Unit"
 description: "The working text of John 1:6–13 settled verse by verse, and the 1:13 crux — the plural “were begotten … of God” against the singular."
 date: 2026-09-05
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"

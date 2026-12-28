@@ -2,7 +2,7 @@
 title: "Exegesis: χάριν ἀντὶ χάριτος — Grace in Place of Grace, from His Fullness"
 description: "John 1:16: from his fullness we have all received — grace in place of grace."
 date: 2026-11-16
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
