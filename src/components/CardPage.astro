@@ -12,7 +12,7 @@ import { getCollection, getEntry, render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import PageDates from './PageDates.astro';
-import { cardImageUrl, commentaryUrl, volumeUrl, splitCommentaryId } from '../lib/site';
+import { cardImageUrl, commentaryUrl, volumeUrl, splitCommentaryId, COMMENTARIES_URL } from '../lib/site';
 
 const { entry } = Astro.props;
 const d = entry.data;
@@ -24,7 +24,7 @@ const vols = await getCollection('volumes');
 const bookDisplay = vols.find((v) => v.data.book === book)?.data.bookDisplay ?? book;
 const passageLabel = section!.data.passageRef ? `${bookDisplay} ${section!.data.passageRef}` : unit;
 const crumbs = [
-  { label: 'Commentaries', href: '/commentary/' },
+  { label: 'Commentaries', href: COMMENTARIES_URL },
   { label: bookDisplay, href: volumeUrl(book) },
   { label: passageLabel, href: commentaryUrl(unitId) },
   { label: d.title },

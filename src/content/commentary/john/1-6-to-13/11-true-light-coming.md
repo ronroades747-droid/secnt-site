@@ -2,7 +2,7 @@
 title: "Exegesis: Ἦν τὸ φῶς τὸ ἀληθινόν — The True Light, Coming into the World"
 description: "John 1:9: the true light, coming into the world — the light that illumines every human being."
 date: 2026-09-23
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 11
 verseStart: 9
 verseEnd: 9
 sectionType: exegesis
+study: 43
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -57,7 +58,7 @@ Read this way, the verb-chain of verses 9–11 runs as one composed movement wit
 
 The two rival readings of the participle are absorbed rather than refuted. The reading of ἐρχόμενον as an imminent future — *was just about to come* — names the advent's incarnational edge truly: McHugh's light entering the world "at a particular moment in time … presumably in a[n] entirely new sense."[^edge] The durative reading names the advent's salvation-historical body truly. Each errs only when it is made the whole.
 
-This is the commentary's own synthesis, built on components each of which is attested: Barth's simultaneity; Westcott's and Abbott's durative content; Schnackenburg's arc from creation to the Incarnation; Ridderbos's coming that brings every person within reach; Köstenberger's arrival-sequence, in which the light that was coming into the world is then in it.[^components] It is the working calibration of the whole unit, and the exegesis of the verses that follow invokes it by name. It is held with high confidence, and not very high, because no single source states the whole. Its reassessment belongs to the treatment of 1:14, where the modality it reaches toward is adjudicated.
+This is the commentary's own synthesis, built on components each of which is attested: Barth's simultaneity; Westcott's and Abbott's durative content; Schnackenburg's arc from creation to the Incarnation; Ridderbos's coming that brings every person within reach; Köstenberger's arrival-sequence, in which the light that was coming into the world is then in it.[^components] It is the working calibration of the whole unit, and the exegesis of the verses that follow invokes it by name. It is held with high confidence, and not very high, because no single source states the whole. [Verse 14](/commentary/john/1-14-to-18/11-glory-beheld/) deepens it and does not move it.
 
 ## "True" — the original light, and not a copy
 
@@ -117,7 +118,7 @@ The hinge is held with very high confidence, on the Prologue as it stands, and i
 
 The verse thus lands as one teachable claim. The Word was the true light — the original light of God, of which every other light is a lamp — and that light's way of being in the world is coming. Shared with humanity again and again from creation onward, and arriving in the flesh, it shines on every human being without exception, giving each the possibility of sight. Where it is not seen, the eyes have failed and not the light. And its coming did not rest until the hardest doubter looked at the risen Lord and said, "My Lord and my God." It is the seed of the Gospel's "I have come as light into the world" (12:46, ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα), and it sets up what the movement now narrates: the light that illumines every human being came into a world that did not know it.
 
-[^av]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 121, for the Authorized Version's rendering; Luther's translation, "That was the true light that lights all men that come into this world," is quoted by Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 59.
+[^av]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 121, for the Authorized Version's rendering; Luther's translation, "That was the true light that lights all men that come into this world," is quoted by Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 59.
 
 [^idiom]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; T&T Clark, 2009), p. 34 — "The decisive argument for linking ἐρχόμενον with τὸ φῶς," with the same seven references, and "'The Light coming into the world' is, in John, little short of a technical term for Jesus, the Son of God." Carson, *John*, p. 121 — "The most convincing support for this rendering is the fact that 'coming into the world' or being sent into the world is in this Gospel repeatedly predicated of him who is the Word." Barth, *Witness to the Word*, p. 60. Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; B&H, 2015), p. 29, the first of five grounds.
 

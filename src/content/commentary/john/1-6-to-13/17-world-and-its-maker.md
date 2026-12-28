@@ -2,6 +2,7 @@
 title: "Theology: The World That Did Not Know Its Maker"
 description: "The theology of the refusal at v. 10: a world made through him that did not know its Maker."
 date: 2026-10-02
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -9,8 +10,9 @@ sectionNumber: 17
 verseStart: 6
 verseEnd: 13
 sectionType: theology
+study: 57
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -56,6 +58,6 @@ And no one is beyond the world God loved. The world that did not know its Maker 
 
 [^mchugh]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; T&T Clark, 2009), p. 41. He reaches the sentence from the three clauses of verse 10, which he calls "certainly a description, almost a definition, of the sense in which John is going to use the term" (p. 40).
 
-[^barth-tragic]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 65. The tragic reading he answers there is W. Bauer's. Already at p. 47, where H. J. Holtzmann had heard a "tragic note" and Bauer "pessimism" in the first movement, Barth had written: "We shall see that such terms are out of place in vv. 10f. too."
+[^barth-tragic]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 65. The tragic reading he answers there is W. Bauer's. Already at p. 47, where H. J. Holtzmann had heard a "tragic note" and Bauer "pessimism" in the first movement, Barth had written: "We shall see that such terms are out of place in vv. 10f. too."
 
 [^barth-triumph]: Barth, *Witness to the Word*, p. 66, where he grants the complaint and accusation as "certainly present but only as a secondary note."

@@ -2,7 +2,7 @@
 title: "Architecture: The Foyer’s Inner Pair — The Light of v. 4 and the Glory of v. 14"
 description: "The life that was the light of men (v. 4) and the glory beheld in the flesh (v. 14) as one reality, the Foyer’s inner pair seen from its far end."
 date: 2026-11-09
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,12 +10,14 @@ sectionNumber: 7
 verseStart: 14
 verseEnd: 18
 sectionType: framing
+study: 2
+studyScope: whole
 license: CC-BY-4.0
 hasLecture: true
 draft: false
 diagram:
   src: ./jn1-14-18-foyer-pole.svg
-  alt: "The Foyer's inner pair seen from its far end. Verse 4, the life that was the light of men, and v. 14, the glory beheld in the flesh, are joined as one reality: the glory beheld is the life-and-light now manifest. A matching mark stands at the witness after each pole — vv. 6–8 after v. 4, v. 15 after v. 14. The second movement, vv. 6–13, is drawn as what the pair encloses. The pair's bracket line is drawn dashed and dimmed throughout, as a pairing held provisionally."
+  alt: "The Foyer's inner pair seen from its far end. Verse 4, the life that was the light of men, and v. 14, the glory beheld in the flesh, are joined as one reality: the glory beheld is the life-and-light now manifest. A matching mark stands at the witness after each pole — vv. 6–8 after v. 4, v. 15 after v. 14. The second movement, vv. 6–13, is drawn as what the pair encloses. The pair's bracket line is drawn dashed and dimmed throughout, because as a composed pair it is still open."
   caption: "The Foyer's inner pair from its far end: the light of v. 4 and the glory of v. 14 as one reality, each pole followed by a witness, enclosing the second movement — the companion of the figure that drew the pair from v. 4."
   position: anchor
 ---
@@ -42,7 +44,7 @@ The argument is Morna Hooker's. She reads the Prologue as two parallel sections,
 
 That the evangelist composed verse 4 and verse 14 as a bracket is this commentary's own reading of that evidence, and it is disclosed as such. The content is grounded: the two poles are one reality. The placement is in the text: a witness follows each pole. That the two verses were *built* to answer each other, as a frame within the frame, is the commentary's inference from both.
 
-It is held with high confidence, and provisionally: the confidence is real, and it is limited, for three reasons. No one read directly here states the bracket in their own voice. The reading of the placement that bears on the pair is one argument, Hooker's, though three readers find the placement deliberate. And the standard this commentary set for the brackets it holds firmly, [where the Prologue begins](/commentary/john/1-1-to-3/02-foyer-bracket/), is not met.
+It is held with high confidence, and it is still open: the confidence is real, and it is limited, for three reasons. No one read directly here states the bracket in their own voice. The reading of the placement that bears on the pair is one argument, Hooker's, though three readers find the placement deliberate. And the standard this commentary set for the brackets it holds firmly, [where the Prologue begins](/commentary/john/1-1-to-3/02-foyer-bracket/), is not met.
 
 ## The case against
 
@@ -60,16 +62,16 @@ One thing in the record might look like a case against the pair and is not. Brow
 
 - **The content, that the two poles are one reality**: grounded with Dodd, received at verse 14, and said in their own ways by Barth, Bultmann, Nolland, Pagels and Keener.
 - **The placement, a witness after each pole**: in the text, found deliberate by three readers; the reading that bears on the pair is Hooker's, counted once.
-- **The composition, that the evangelist built the two verses as a bracket**: this commentary's own reading, held with high but provisional confidence.
+- **The composition, that the evangelist built the two verses as a bracket**: this commentary's own reading, held with high confidence, and still open.
 - **The case against**: against the composition only. No chiastic proposal whose pairings the record reports pairs verse 4 with verse 14, Coloe's scheme is judged forced by the one who reports it, and the imagery changes at verse 14. Hooker's parallel of verse 5 with verse 14 supports the correspondence and is not a bracket.
 
-The commentary on verses 6–13 held, provisionally, that the second movement is enclosed by this pair. That reading now stands on the ground named in this section: the second movement is what the content pair encloses, at the same provisional confidence. The pairing has been assessed here, and it has not been raised. If a major commentator, read in his own words, were found setting verse 4 and verse 14 against each other as different realities, the reading would be withdrawn.
+The second movement, verses 6–13, is what this pair encloses, and its place there is held as the pair is held.
 
-The figure draws the pair from its far end, with its provisional force marked, as the commentary on verses 4–5 drew it from its near end. The witness that follows verse 14 is the next section's subject.
+The figure draws the pair from its far end, marked as still open, as the commentary on verses 4–5 drew it from its near end. The witness that follows verse 14 is the next section's subject.
 
 [^dodd]: C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge: Cambridge University Press, 1953), p. 206: "The climax of the series of statements about the eternal light in the Prologue is the statement that the Logos, the τόπος of both life and light, σὰρξ ἐγένετο, and the effect of this, the evangelist adds, was that ἐθεασάμεθα τὴν δόξαν αὐτοῦ (i. 14)." At p. 207 he draws the identity nearer: "in consequence of the incarnation of the Logos, i.e. of the eternal Light, ἐθεασάμεθα τὴν δόξαν αὐτοῦ, δόξαν ὡς μονογενοῦς παρὰ πατρός". Dodd grounds what the two poles share. He does not say that the two verses were composed as a frame.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 42. The sentence continues "and which then becomes the theme of the Gospel proper." It is the third of three sentences beginning "Certainly", which Barth grants to Zahn after parting from him in the same paragraph. Zahn read verse 4 directly of "the historical person of Jesus", and Barth judges that reading one-sided: the statement that begins in verses 1–3 "does not start at the Incarnation but simply hastens toward it".
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 42. The sentence continues "and which then becomes the theme of the Gospel proper." It is the third of three sentences beginning "Certainly", which Barth grants to Zahn after parting from him in the same paragraph. Zahn read verse 4 directly of "the historical person of Jesus", and Barth judges that reading one-sided: the statement that begins in verses 1–3 "does not start at the Incarnation but simply hastens toward it".
 
 [^bultmann]: Rudolf Bultmann, *The Gospel of John: A Commentary*, trans. G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches (Philadelphia: Westminster, 1971), pp. 45–46. At p. 46, on verse 5: "At first sight the sentence is a riddle; for it is not till v. 14 that the miracle is named by virtue of which it is possible to say: τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει." The identity follows on the same page, "that in Jesus there shone a light which was none other than that which had always shone in creation … There is continuity between creation and redemption." At p. 45, of the life of verse 4: "The ζωή bestowed by Jesus is not *another* ζωή different from that bestowed by the pre-existent Logos". Bultmann speaks of the light and the life, and not of the glory.
 

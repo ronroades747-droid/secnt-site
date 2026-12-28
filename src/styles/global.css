@@ -241,7 +241,7 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 @media (min-width: 760px) { .home-doors--two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3rem; } }
 .home-door { display: flex; flex-direction: column; }
 .home-door h2 { margin-top: 0; }
-.home-door h2 a, .home-latest h2 a, .home-lectures h2 a { color: inherit; text-decoration: none; }
+.home-door h2 a, .home-lectures h2 a { color: inherit; text-decoration: none; }
 /* The lecture site on the home page, after the Articles; the box is the
    lecture site's own "Follow as a podcast" box. */
 .home-lectures { margin: 2.5rem 0; }
@@ -253,11 +253,9 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 .home-door__sub { margin: -0.4rem 0 1rem; font-size: 0.95rem; }
 .home-door__sub a { color: var(--color-meta); text-decoration: none; }
 .home-door__sub a:hover { color: var(--color-gold); }
-.home-door__action { margin: auto 0 0; padding-top: 0.25rem; }
 /* In a two-door row each panel is half the column: its cards stack. */
 .home-doors--two .unit-cards { grid-template-columns: 1fr; }
 .article-cards { list-style: none; margin: 0 0 1.75rem; padding: 0; display: grid; gap: 1.25rem; }
-.article-card__desc { font-size: 0.95rem; color: var(--color-text); margin: 0 0 0.2rem; }
 .unit-cards {
   list-style: none;
   margin: 0 0 1.75rem;
@@ -282,12 +280,6 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 .unit-card:hover .unit-card__action { color: var(--color-link-hover); text-decoration: underline; }
 .unit-card:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 4px; }
 
-.latest-list { list-style: none; margin: 0 0 2.5rem; padding: 0; }
-.latest-list li { border-top: 1px solid var(--color-border); padding: 0.65rem 0; }
-.latest-list li:last-child { border-bottom: 1px solid var(--color-border); }
-.latest-list a { text-decoration: none; color: var(--color-text); font-weight: 500; }
-.latest-list a:hover { color: var(--color-gold); }
-.latest-list__meta { display: block; font-size: 0.9rem; color: var(--color-meta); margin-top: 0.1rem; }
 
 /* Breadcrumb trail (suppressed in print — navigation chrome) */
 .breadcrumb { margin: 0 0 1.25rem; font-size: 0.9rem; color: var(--color-meta); }
@@ -418,6 +410,46 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
      and its summary is not shown. */
   .unit-nav__summary { display: none; }
 }
+
+/* A table within a commentary's Introduction. */
+.volume-intro table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1.5rem; font-size: 0.98rem; }
+.volume-intro th, .volume-intro td { text-align: left; vertical-align: top; padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid var(--color-border); }
+.volume-intro thead th { border-bottom-color: var(--color-gold); }
+.volume-intro td:first-child { white-space: nowrap; }
+
+/* The left bar of a commentary (corpus FWI-195), on the unit rail's styles. */
+.volume-nav__ref { display: block; color: var(--color-meta); font-size: 0.82rem; font-weight: 400; }
+.unit-nav .volume-nav__parts { margin: 0.1rem 0 0.6rem; padding-left: 0.85rem; border-left: 1px solid var(--color-border); }
+.unit-nav .volume-nav__parts a, .unit-nav .volume-nav__parts .unit-nav__current { font-size: 0.9rem; padding: 0.22rem 0; }
+.volume-nav__head { margin: 0 0 0.3rem; font-size: 0.95rem; font-weight: 600; }
+.volume-nav ol + .volume-nav__head { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid var(--color-border); }
+.volume-nav__studies > summary { cursor: pointer; font-size: 0.95rem; padding: 0.25rem 0; }
+.volume-nav__studies > summary:hover { color: var(--color-gold); }
+.volume-nav__strand { margin: 0.45rem 0 0; color: var(--color-meta); font-size: 0.82rem; }
+.volume-nav__studies a, .volume-nav__studies .unit-nav__current { font-size: 0.9rem; padding: 0.22rem 0; }
+.unit-nav a.volume-nav__study, .unit-nav span.volume-nav__study { display: flex; gap: 0.55rem; }
+.volume-nav__n { flex: 0 0 1.3rem; text-align: right; color: var(--color-meta); font-variant-numeric: tabular-nums; }
+.study-shelf__n { color: var(--color-meta); margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
+.unit-card--soon .unit-card__title { color: var(--color-meta); }
+
+/* A reshaped section's front page (corpus FWI-195): the passage as the menu,
+   the link from a verse to its study, and the studies behind the section. */
+.passage-menu { list-style: none; margin: 0 0 2.5rem; padding: 0; border-top: var(--rule) solid var(--color-gold); }
+.passage-menu li { margin: 0; }
+.passage-menu a { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0.5rem; padding: 0.65rem 0; border-bottom: 1px solid var(--color-border); color: var(--color-text); text-decoration: none; line-height: 1.5; }
+.passage-menu a:hover { background: var(--color-surface); }
+.passage-menu__v { color: var(--color-gold); font-weight: 600; }
+.study-link { font-size: 0.98rem; }
+.study-shelf { margin: 3.5rem 0 0; padding: 1.5rem clamp(1rem, 3vw, 2rem) 2rem; background: var(--color-surface); }
+.study-shelf h2 { margin-top: 0; }
+.study-shelf__grid { columns: 17rem 2; column-gap: 2.5rem; }
+.study-shelf__grid > div { margin: 0 0 1.75rem; }
+.study-shelf h3 { break-after: avoid; }
+.study-shelf li { break-inside: avoid; }
+.study-shelf h3 { margin: 0 0 0.25rem; padding-top: 0.6rem; border-top: var(--rule) solid var(--color-gold); font-size: 1.1rem; }
+.study-shelf ul { list-style: none; margin: 0; padding: 0; }
+.study-shelf li { margin: 0; padding: 0.55rem 0; border-bottom: 1px solid var(--color-border); font-size: 0.98rem; line-height: 1.4; }
+.study-shelf__greek { display: block; color: var(--color-meta); font-size: 0.9rem; }
 
 /* Onward links (Release D, Ask §7, measures 2–5). The Next link sits between
    the body text and the footnotes; the same-question and related-article

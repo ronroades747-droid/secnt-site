@@ -29,41 +29,23 @@ export const SITE = {
 
 // Content first (Web Dev Ask "The site refocused on the written record",
 // §4.3, Release B). Teaching Aids left the navigation with the /slides/ pages.
+// The list of commentaries stands on the home page, and each opens on its own
+// first page (corpus FWI-195; the Editor's ruling of 26 Dec 2026). There is no
+// contents page between; /commentary/ redirects here.
+export const COMMENTARIES_URL = '/#commentaries';
+// So too the articles; /articles/ redirects here.
+export const ARTICLES_URL = '/#articles';
+// Named on that list, without a link, until the first section is published.
+export const IN_PRODUCTION = ['Jude'];
+
+// The banner's links. The commentaries and the articles are not among them: the
+// home page lists each one (the Editor, 26 Dec 2026).
 export const NAV = [
-  { label: 'Commentaries', href: '/commentary/' },
-  { label: 'Articles', href: '/articles/' },
   { label: 'About', href: '/about/' },
   { label: 'Methodology', href: '/methodology/' },
   { label: 'Architecture Principles', href: '/architecture-principles/' },
   { label: 'Citing', href: '/citing/' },
 ];
-
-// --- Sections-sidebar segment grouping -------------------------------------
-// June 6, 2026 navigation handoff, Change 4. Dev decision recorded: grouping
-// derives from a sectionType → segment mapping (option a) — the schema's
-// type vocabulary maps cleanly onto the segments for this unit and is expected
-// to for future units. If a future unit breaks the mapping, switch to an
-// optional `segment` frontmatter field on the stubs (option b); either way
-// Production authors nothing — grouping derives from Dev-owned frontmatter.
-export const SEGMENT_ORDER = [
-  'Introduction',
-  'The Text',
-  'Architecture',
-  'Exegesis',
-  'Theology',
-  'Engagement & Pastoral Close',
-] as const;
-
-export const SEGMENT_OF: Record<string, (typeof SEGMENT_ORDER)[number]> = {
-  'unit-landing': 'Introduction',
-  'text-critical': 'The Text',
-  framing: 'Architecture',
-  exegesis: 'Exegesis',
-  synthesis: 'Exegesis', // Exegesis segment spans exegesis + synthesis types
-  theology: 'Theology',
-  engagement: 'Engagement & Pastoral Close',
-  pastoral: 'Engagement & Pastoral Close',
-};
 
 // --- URL helpers ---------------------------------------------------------
 // commentary id is e.g. "john/1-1-to-3" or "john/1-1-to-3/06-en-arche".

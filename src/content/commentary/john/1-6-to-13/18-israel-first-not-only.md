@@ -2,6 +2,7 @@
 title: "Theology: His Own — Israel-First, Not Israel-Only"
 description: "The theology of v. 11: his own as the covenant household within the world he owns — Israel-first, not Israel-only."
 date: 2026-10-05
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -9,8 +10,9 @@ sectionNumber: 18
 verseStart: 6
 verseEnd: 13
 sectionType: theology
+study: 58
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -38,7 +40,7 @@ That is the doctrine's hard edge. Election does not lessen the guilt of refusal;
 
 Second, Israel's name remains honoured in this Gospel.[^honoured] It is the Israel to which he is revealed (1:31), the King of Israel confessed (1:49), the teacher of Israel (3:10), and the King of Israel acclaimed (12:13).
 
-And the remnant stands at the very next verse. [Those who received him](/commentary/john/1-6-to-13/14-the-turn-children-of-god/) were given the right to become children of God. The refusal is real, and it is not final. The Gospel's hinge at 13:1 will name his own again, and this time he loves them to the end. That last reading is a claim at the level of the whole Gospel, and it is [held provisional](/commentary/john/1-6-to-13/) outside this volume's scope.
+And the remnant stands at the very next verse. [Those who received him](/commentary/john/1-6-to-13/14-the-turn-children-of-god/) were given the right to become children of God. The refusal is real, and it is not final. The Gospel's hinge at 13:1 will name his own again, and this time he loves them to the end. That last reading is a claim at the level of the whole Gospel, and it is [still open](/commentary/john/1-6-to-13/06-gospel-facing-register/), outside this volume's scope.
 
 ## First, and never only
 
@@ -52,7 +54,7 @@ Cyril drew a severer conclusion: when Christ was not received, the grace passed 
 
 ## The register of the claim
 
-The doctrine rests on what the exegesis held, and is held where the exegesis held it. That "his own people" names Israel is held with high confidence, verging on very high; it is held short of that because the opposing reading is serious and was answered rather than dissolved. That "his own" place is the world he made, his own domain, is held with high confidence, and so is the reading of the one line as a narrowing from the estate to the household within it. The hinge at 13:1 belongs to the Gospel as a whole and is held provisional here.
+The doctrine rests on what the exegesis held, and is held where the exegesis held it. That "his own people" names Israel is held with high confidence, verging on very high; it is held short of that because the opposing reading is serious and was answered rather than dissolved. That "his own" place is the world he made, his own domain, is held with high confidence, and so is the reading of the one line as a narrowing from the estate to the household within it. The hinge at 13:1 belongs to the Gospel as a whole and is still open.
 
 The guilt of a belonging repudiated, and the order of first and never only, are not further findings beside these. The first is what the covenant reading entails. The second is what the wordplay itself says.
 

@@ -10,8 +10,9 @@ sectionNumber: 13
 verseStart: 4
 verseEnd: 5
 sectionType: theology
+study: 36
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

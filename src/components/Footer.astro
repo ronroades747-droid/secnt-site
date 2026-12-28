@@ -6,7 +6,7 @@
 // navigation planned with the Articles IA decision (June 6, 2026): each group
 // grows on its own as works publish; only published entries render.
 import { getCollection } from 'astro:content';
-import { SITE, canonical, volumeUrl, articleUrl, isVisible } from '../lib/site';
+import { SITE, canonical, volumeUrl, articleUrl, isVisible, COMMENTARIES_URL, ARTICLES_URL } from '../lib/site';
 
 interface Props {
   citeYear?: number;
@@ -35,17 +35,17 @@ const articles = (await getCollection('articles'))
       <nav class="footer-sections" aria-label="Site sections">
         {volumes.length > 0 && (
           <div class="footer-sections__group">
-            <p class="footer-sections__label"><a href="/commentary/">Commentaries</a></p>
+            <p class="footer-sections__label"><a href={COMMENTARIES_URL}>Commentaries</a></p>
             <ul>
               {volumes.map((v) => (
-                <li><a href={volumeUrl(v.data.book)}>{v.data.title}</a></li>
+                <li><a href={volumeUrl(v.data.book)}>{v.data.bookDisplay}</a></li>
               ))}
             </ul>
           </div>
         )}
         {articles.length > 0 && (
           <div class="footer-sections__group">
-            <p class="footer-sections__label"><a href="/articles/">Articles</a></p>
+            <p class="footer-sections__label"><a href={ARTICLES_URL}>Articles</a></p>
             <ul>
               {articles.map((a) => (
                 <li><a href={articleUrl(a.id)}>{a.data.title}</a></li>

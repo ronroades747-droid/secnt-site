@@ -2,7 +2,7 @@
 title: "Exegesis: χάριν ἀντὶ χάριτος — Grace in Place of Grace, from His Fullness"
 description: "John 1:16: from his fullness we have all received — grace in place of grace."
 date: 2026-11-16
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -11,8 +11,9 @@ verseStart: 16
 verseEnd: 16
 sectionType: exegesis
 tocGroup: "Part three — the ground and the declaration (1:16–18)"
+study: 69
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -129,7 +130,7 @@ Readings of a stage behind the text at verse 16 are received as questions about 
 - **Hirsch** takes the ὅτι for part of an editor's insertion.[^hirsch]
 - **Black's Aramaic reading**, grace in place of shame, presupposes an Aramaic Prologue that is not shown.[^black]
 
-Whether the Prologue grew from a hymn is a question for the Volume Summary and Conclusion, and it is not answered here.
+Whether the Prologue grew from a hymn [is still open](/commentary/john/summary-and-conclusion/#hymn-or-rhythmical-prose-held).
 
 How firmly each is held:
 - **Ὅτι:** the ground of verse 14's confession, with the witness taken in: high.
@@ -146,7 +147,7 @@ How firmly each is held:
 
 [^tie]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), p. 168 — "ὅτι may continue the words of the Baptist in v. 15; more probably it is to be connected with v. 14." A. T. Robertson, *Word Pictures in the New Testament*, vol. 5 (Nashville: Broadman, 1932), ad loc. (John 1:16) — "Explanatory reason for verse 14"; his deposit carries no page numbers. D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Grand Rapids: Eerdmans, 1991), pp. 131 and 134 — "It is in this sense that v. 16 is an explanation of v. 14 (it begins with hoti, 'for' or 'because')". Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries 4; London: Continuum, 2005), p. 107 — "v. 16 refers back to the last part of v. 14 and takes up the phrase 'full of grace and truth'." Rudolf Bultmann, *The Gospel of John: A Commentary*, trans. G. R. Beasley-Murray, R. W. N. Hoare, and J. K. Riches (Philadelphia: Westminster, 1971), p. 16 — "V. 15 breaks the continuity and separates the connecting words πλήρης and ἐκ τοῦ πληρώματος: it has been inserted."
 
-[^barth115]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 115. The whole runs: we are right to connect verse 16 with verse 14, "not in such a way as to provide here a basis for the plērēs, but in such a way that the perceiving of the glory of him who is full of grace and truth, and hence the witnessing office that is grounded in this perceiving, is now explained by the fact that this fulness is in him alone".
+[^barth115]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 115. The whole runs: we are right to connect verse 16 with verse 14, "not in such a way as to provide here a basis for the plērēs, but in such a way that the perceiving of the glory of him who is full of grace and truth, and hence the witnessing office that is grounded in this perceiving, is now explained by the fact that this fulness is in him alone".
 
 [^speaking]: Origen, *Commentary on the Gospel according to John, Books 1–10*, trans. Ronald E. Heine (Fathers of the Church 80; Washington: Catholic University of America Press, 1989), 2.213 and 6.35. Barth, *Witness to the Word*, pp. 113–114, with his own qualification that it must be taken "with a pinch of salt" (p. 113). John Calvin, *Commentary on the Gospel according to John*, trans. William Pringle, vol. 1 (Calvin Translation Society, 1847), p. 51 — "John the Baptist, that he may the more freely invite his disciples to come to Christ, declares that in him is laid up for all an abundance of the blessings of which they are destitute."
 
@@ -210,7 +211,7 @@ How firmly each is held:
 
 [^mchughtension]: McHugh, *John 1–4*, p. 67 — "Thus the first interpretation of ἀντί in v. 16b may, and should be, upheld, though with the firm proviso that the Old Law is seen not as a burden, but as a grace, which is superseded by a grace that is more attractive still." His Excursus XIII, p. 312 — "The Word made flesh is also presented in Jn 1:16–17 as the source of a new χάρις ἀντὶ χάριτος, of a grace which supersedes the very greatest blessings imparted in the Law." The sentence on verse 17 is on p. 68, where the δέ is a variant reading of slight attestation. The continuity "under the Old and the New Covenant" is his account of the reading of accumulation, on p. 66.
 
-[^philo]: Carson, *John*, pp. 131–132 — "There is one parallel everyone cites (Philo, de Post. Caini 145), but on close inspection it proves unhelpful. Philo speaks of 'graces', not 'grace' … His point, quite unlike John's, is that God is wise in dispensing his 'graces' in small doses, so that people do not receive more than they can cope with". McHugh, *John 1–4*, p. 66, setting out the argument of Ignace de la Potterie: "John does not write of graces (in the plural), as does Philo, but of χάρις (in the singular) both in 1:16 and in 1:17, thus indicating that he is referring to the replacement of one specific and definite grace by another, equally specific and definite." Philo's passage, *On the Posterity of Cain* 145, cited by Barrett, Carson, McHugh, Abbott, Michaels and Morris, has since been read at its deposit: Philo, vol. 2, trans. F. H. Colson and G. H. Whitaker (Loeb Classical Library 227), pp. 412–415. There the ἀντί series is successive, "ἑτέρας ἀντ' ἐκείνων καὶ τρίτας ἀντὶ τῶν δευτέρων καὶ αἰεὶ νέας ἀντὶ παλαιοτέρων", and its reason is the recipients' capacity (§§142–146), so Barrett's quotation and Carson's characterization hold at the text. Philo does not use the phrase χάριν ἀντὶ χάριτος itself. De la Potterie's work has not been read for this commentary.
+[^philo]: Carson, *John*, pp. 131–132 — "There is one parallel everyone cites (Philo, de Post. Caini 145), but on close inspection it proves unhelpful. Philo speaks of 'graces', not 'grace' … His point, quite unlike John's, is that God is wise in dispensing his 'graces' in small doses, so that people do not receive more than they can cope with". McHugh, *John 1–4*, p. 66, setting out the argument of Ignace de la Potterie: "John does not write of graces (in the plural), as does Philo, but of χάρις (in the singular) both in 1:16 and in 1:17, thus indicating that he is referring to the replacement of one specific and definite grace by another, equally specific and definite." Philo's passage, *On the Posterity of Cain* 145, is cited by Barrett, Carson, McHugh, Abbott, Michaels and Morris, and is read here in Philo, vol. 2, trans. F. H. Colson and G. H. Whitaker (Loeb Classical Library 227), pp. 412–415. There the ἀντί series is successive, "ἑτέρας ἀντ' ἐκείνων καὶ τρίτας ἀντὶ τῶν δευτέρων καὶ αἰεὶ νέας ἀντὶ παλαιοτέρων", and its reason is the recipients' capacity (§§142–146), so Barrett's quotation and Carson's characterization hold at the text. Philo does not use the phrase χάριν ἀντὶ χάριτος itself. De la Potterie's work has not been read for this commentary.
 
 [^correspondence]: Edwards, "ΧΑΡΙΝ ΑΝΤΙ ΧΑΡΙΤΟΣ," p. 5. McHugh, *John 1–4*, p. 66, on the reading he sets out as the second. Schnackenburg, *John*, vol. 1, pp. 275–276, going on: "what they possess, they have received from him, and it corresponds to what he bears within himself in supreme fullness."
 

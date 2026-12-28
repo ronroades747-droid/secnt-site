@@ -2,7 +2,7 @@
 title: "The Text: Settling the Working Text of the Unit"
 description: "The working text of John 1:6–13 settled verse by verse, and the 1:13 crux — the plural “were begotten … of God” against the singular."
 date: 2026-09-05
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 1
 verseStart: 6
 verseEnd: 13
 sectionType: text-critical
+study: 41
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 The exegesis of this unit proceeds on a fixed text, and this first section establishes it. The situation is unusual in a way that clarifies rather than complicates: across eight verses there is exactly one point of decision, and it falls at the last of them. Verses 6 through 12 raise no textual question at all in any source this commentary engages. Verse 13 raises one, and it is among the most consequential in the Prologue — whether the verse describes the begetting of believers or the begetting of Christ. Naming which is which is part of the commentary's discipline of disclosure: the reader is shown where the working text rests on a judgment made here, and where it rests on nothing more contested than the agreement of the whole tradition.
@@ -44,7 +45,7 @@ Two readers turn the singular's own credentials against it. Tertullian, the earl
 
 **The state of the question.** The modern adjudicating consensus is complete across traditions and methods, with the printed editions behind it. The singular's twentieth-century advocacy — Zahn, Blass, Loisy, R. Seeberg, Burney, Braun, Boismard, Mollat, Dupont, Galot, and the *Jerusalem Bible* — is an imposing minority, and its case, as McHugh reports it, is chiefly internal. Its substantial external arguments are Braun's — that Irenaeus, and perhaps Justin, should be preferred above all other external authorities for their proximity to Ephesus — and Boismard's own patristic and versional case. Its best mediating proposal is an Aramaic dittography, by which a copulative *waw* repeated at the end of verse 13 would have turned an Aramaic singular into a plural; its own proposer judges it a reasonable explanation of all the data while predicting that it is unlikely to commend itself to many, and lets the plural stand as his text without pressing the emendation.[^consensus]
 
-The plural is held with very high confidence. This commentary's option of locking a working text while acknowledging that the evidence does not adjudicate the original from the secondary was considered and declined, for a reason specific to this verse: that option requires the transmitted evidence to divide, and here it does not divide. What would shift the decision is a Greek manuscript witness for the singular — of which none exists, and none is in prospect.
+The plural is held with very high confidence. This commentary's option of locking a working text while acknowledging that the evidence does not adjudicate the original from the secondary was considered and declined, for a reason specific to this verse: that option requires the transmitted evidence to divide, and here it does not divide. No Greek manuscript has the singular.
 
 ## What survives the decision
 

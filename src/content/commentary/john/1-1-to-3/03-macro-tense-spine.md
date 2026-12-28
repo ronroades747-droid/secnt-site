@@ -2,7 +2,7 @@
 title: "Architecture: The Macro-Tense Spine"
 description: "The Prologue's diachronic spine: ἦν (timeless-eternal), ἐγένετο (historical-creational and historical-incarnational), ὃ γέγονεν (resulting-state)."
 date: 2026-06-09
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -15,8 +15,10 @@ diagram:
   alt: "The Prologue's macro-tense spine. The three governing verb-tenses are laid left to right along a single line: ἦν (being), ἐγένετο (coming-to-be), and ὃ γέγονεν (resulting-state). Four ἦν cluster at the opening across vv. 1–2; the line steps down at the turn, where the tense becomes ἐγένετο twice at v. 3 and then ὃ γέγονεν at the v. 3 → v. 4 boundary; the being-tense ἦν then recurs down the Prologue's length (vv. 9, 10, 15, 18). The line runs beneath the three movements — foyer (vv. 1–5), history (vv. 6–13), closure (vv. 14–18) — with the 1:1–3 unit marked at the opening."
   caption: "The macro-tense spine: the Prologue's governing tenses read along the line. Four ἦν at the opening (vv. 1–2), the turn to ἐγένετο and ὃ γέγονεν at v. 3, and ἦν recurring down the unit's length — eternal being set against created becoming."
   position: anchor
+study: 3
+studyScope: whole
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -38,7 +40,7 @@ This three-term articulation extends the reading the reference grammars already 
 
 The macro-tense pattern as the Prologue's deliberate compositional spine is held at very-high confidence at both registers on which it operates — the substantive-compositional register, the pattern's structural function across the unit, and the architectural-thesis register, the pattern as the evangelist's intended design. That confidence rests on a convergence across independent traditions: Ridderbos, whose commentary (pp. 38–40) and 1966 study (p. 192) read the imperfects of verses 1–4 as composed toward the present of verse 5; Zerwick and Grosvenor at the grammatical register; McHugh on the pattern's structural-classification function; and Brown, Carson, and Schnackenburg at the commentary register.[^convergence] Sosa Siliezar reinforces the reading at a distinct register — the cross-section echo, where the ἐγένετο of 1:3 is heard again at 1:17 — supplementing the convergence rather than standing within it.[^sosa]
 
-The pattern is therefore stated here at full force, as the evangelist's deliberate design, without hedging at the unit level. What would shift it is correspondingly narrow. The two-term core — ἦν against ἐγένετο — is independent of every other open question in the unit; it stands on the bare distribution of the tenses. The three-term form's third term rests on the Reading A punctuation that places ὃ γέγονεν at the head of v. 4 (settled in the discussion of the text); were that decision reopened, the placement of the perfect within the spine would reconfigure. But Reading A is locked, and the convergence on the eternal-being-against-becoming pattern does not depend on it. The residual condition is real but small, and it is named here rather than buried — the body carries the confidence and what could move it, as the architecture itself requires.
+The pattern is therefore stated here at full force, as the evangelist's deliberate design, without hedging at the unit level. The two-term core — ἦν against ἐγένετο — is independent of every other open question in the unit; it stands on the bare distribution of the tenses. The three-term form's third term rests on the Reading A punctuation that places ὃ γέγονεν at the head of v. 4 (settled in the discussion of the text), and the convergence on the eternal-being-against-becoming pattern does not depend on it.
 
 [^grammars]: Zerwick and Grosvenor read the imperfect ἦν as durative ("was, was in existence") and mark "the fourfold ἦν [opposed to] ἐγένετο" of v. 3 — the two-term being-against-becoming contrast the project's reading carries one term further. They gloss the aorist ἐγένετο ("come into being," with οὐδὲ ἕν = οὐδέν) and the perfect γέγονεν, and register the contested punctuation at the v. 3 / v. 4 boundary, on which ὃ γέγονεν attaches to v. 4. Max Zerwick and Mary Grosvenor, *A Grammatical Analysis of the Greek New Testament* (Rome: Biblical Institute Press, 1974), 285.
 

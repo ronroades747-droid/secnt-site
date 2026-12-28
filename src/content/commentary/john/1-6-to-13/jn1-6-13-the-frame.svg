@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 1170" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="frTitle frDesc" preserveAspectRatio="xMidYMid meet">
-  <title id="frTitle">Where John 1:6–13 sits in the Prologue — outside the locked brackets, inside the held pair, on the third rung of the descent.</title>
-  <desc id="frDesc">Where John 1:6–13 sits within the Prologue: the Foyer (vv. 1–5) on one side, the summit (vv. 14–18) on the other, the movement between them. Two solid brackets arch over the movement from outside it — v. 1 to v. 18, the "bosom" inclusio, and v. 3 to v. 18, the creator who exegetes the Father. The Foyer's inner pair, v. 4 to v. 14 — the life-and-light on one side, the glory beheld on the other — is drawn dashed and dimmed as the pair that encloses the movement, held open until 1:14. Barth's descending ladder is drawn as the same frame seen from the other side — four rungs: the Word with God, the Word and the world, the Word among men, the Word itself flesh — with these verses on the third rung, the Word among men; the descent is a framework, not the whole. The v. 1 / v. 10 form — three clauses joined by καί turning on one repeated noun, ἐν ἀρχῇ ἦν ὁ λόγος against ἐν τῷ κόσμῳ ἦν — is drawn in its form and its pairing dimmed as held.</desc>
+  <title id="frTitle">Where John 1:6–13 sits in the Prologue — outside the locked brackets, inside the inner pair, on the third rung of the descent.</title>
+  <desc id="frDesc">Where John 1:6–13 sits within the Prologue: the Foyer (vv. 1–5) on one side, the summit (vv. 14–18) on the other, the movement between them. Two solid brackets arch over the movement from outside it — v. 1 to v. 18, the "bosom" inclusio, and v. 3 to v. 18, the creator who exegetes the Father. The Foyer's inner pair, v. 4 to v. 14 — the life-and-light on one side, the glory beheld on the other — is drawn dashed and dimmed as the pair that encloses the movement, still open as a composed pair. Barth's descending ladder is drawn as the same frame seen from the other side — four rungs: the Word with God, the Word and the world, the Word among men, the Word itself flesh — with these verses on the third rung, the Word among men; the descent is a framework, not the whole. The v. 1 / v. 10 form — three clauses joined by καί turning on one repeated noun, ἐν ἀρχῇ ἦν ὁ λόγος against ἐν τῷ κόσμῳ ἦν — is drawn in its form; no composed pairing is claimed.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -43,7 +43,7 @@
   <path class="arcP" d="M445 430 C445 277 985 277 985 430"/>
   <text class="lbl"  x="715" y="305" text-anchor="middle" font-size="21">v. 4 / v. 14 — the life and the light, the glory beheld</text>
   <text class="note" x="715" y="372" text-anchor="middle" font-size="21">the pair that encloses the movement</text>
-  <text class="note" x="715" y="400" text-anchor="middle" font-size="21">completes at 1:14</text>
+  <text class="note" x="715" y="400" text-anchor="middle" font-size="21">still open as a composed pair</text>
 
   <!-- bracket feet: filled = established, hollow = held -->
   <circle class="node"  cx="100"  cy="430" r="6"/>
@@ -71,7 +71,7 @@
   <text class="lbl" x="1175" y="495" text-anchor="middle" font-size="25">1:14–18</text>
   <text class="lbl" x="1175" y="526" text-anchor="middle" font-size="21">the summit</text>
 
-  <text class="lbl" x="730" y="578" text-anchor="middle" font-size="21">the movement lies outside the two brackets and inside the held pair</text>
+  <text class="lbl" x="730" y="578" text-anchor="middle" font-size="21">the movement lies outside the two brackets and inside the inner pair</text>
 
   <!-- ================= the same frame from the other side: the descending ladder ================= -->
   <text class="ink" x="80" y="655" text-anchor="start" font-size="22">Barth's descending ladder</text>
@@ -136,8 +136,8 @@
   <path class="arcP" d="M900 934 C900 1010 1230 1010 1230 934"/>
   <circle class="pring" cx="900"  cy="934" r="7"/>
   <circle class="pring" cx="1230" cy="934" r="7"/>
-  <text class="lbl"  x="1065" y="1024" text-anchor="middle" font-size="21">whether the one was composed to answer the other</text>
-  <text class="note" x="1065" y="1050" text-anchor="middle" font-size="21">the form is settled · the pairing is held open</text>
+  <text class="lbl"  x="1065" y="1024" text-anchor="middle" font-size="21">the two verses share one form</text>
+  <text class="note" x="1065" y="1050" text-anchor="middle" font-size="21">a likeness · no pairing is claimed</text>
 
   <!-- ================= synthesis ================= -->
   <text class="desc" x="720" y="1130" text-anchor="middle" font-size="22">A frame, not a coupling — and the second movement presupposes a third, treated at 1:14–18.</text>

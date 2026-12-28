@@ -17,7 +17,7 @@ import Breadcrumb from '../../../components/Breadcrumb.astro';
 import Diagram from '../../../components/Diagram.astro';
 import PageDownloads from '../../../components/PageDownloads.astro';
 import PageRecord from '../../../components/PageRecord.astro';
-import { splitCommentaryId, volumeUrl, commentaryUrl, isVisible, asDiagrams } from '../../../lib/site';
+import { splitCommentaryId, volumeUrl, commentaryUrl, isVisible, asDiagrams, COMMENTARIES_URL } from '../../../lib/site';
 import { parseVersionId, pageVersions, cite, formatIsoDate } from '../../../lib/record';
 
 export async function getStaticPaths() {
@@ -58,7 +58,7 @@ const diagrams = asDiagrams(vd.diagram);
 const diagramsTop = diagrams.filter((x) => (x.position ?? 'bottom') === 'top');
 const diagramsBottom = diagrams.filter((x) => (x.position ?? 'bottom') === 'bottom');
 const crumbs = [
-  { label: 'Commentaries', href: '/commentary/' },
+  { label: 'Commentaries', href: COMMENTARIES_URL },
   { label: bookDisplay, href: volumeUrl(book) },
   ...(page.id === unitId
     ? [{ label: `${bookDisplay} ${d.passageRef}`, href: commentaryUrl(unitId) }]

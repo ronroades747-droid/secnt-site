@@ -1,0 +1,130 @@
+---
+// The left bar of a commentary (corpus FWI-195; the Editor's ruling of 26 Dec
+// 2026): the whole volume in one list, the same on every page of it, so no
+// separate contents page is needed. The volume's Introduction, its sections in
+// the order of the text, and the Bibliography; the section being read opened to
+// its verses. Then every study of the volume by its number: those of the whole
+// passage first, then each section's, by strand.
+//
+// Derived from the published pages. On a phone it is one closed control above
+// the title.
+import { getCollection } from 'astro:content';
+import { getVolume } from '../lib/onward';
+import { strandsOf, wholeStudies, excursusesOf, isWholeStudy } from '../lib/studies';
+import { commentaryUrl, volumeUrl, isVisible } from '../lib/site';
+
+interface Props {
+  book: string;
+  currentId?: string; // the commentary entry shown; undefined on the volume's own page
+  headings?: { depth: number; slug: string; text: string }[]; // a commentary page's, or the Introduction's
+}
+const { book, currentId, headings = [] } = Astro.props;
+const volume = await getVolume(book);
+const units = (volume?.units ?? []).filter((u) => !isWholeStudy(u.landing));
+const whole = await wholeStudies(book);
+const wholeExcursuses = await excursusesOf(book);
+const onWhole = whole.some((x) => x.id === currentId);
+const wholeLabel = (await getCollection('volumes')).find((v) => v.data.book === book)?.data.wholeLabel ?? 'The whole passage';
+const bibliography = (await getCollection('commentary')).find(
+  (e) => e.data.sectionType === 'bibliography' && e.data.book === book && isVisible(e),
+);
+const items = await Promise.all(
+  units.map(async (u) => {
+    const open = !onWhole && (currentId === u.id || !!currentId?.startsWith(u.id + '/')) && !wholeExcursuses.some((x) => x.id === currentId);
+    const onFront = currentId === u.id && !!u.landing.data.front;
+    return {
+      id: u.id,
+      url: commentaryUrl(u.id),
+      ref: u.landing.data.passageRef,
+      title: u.landing.data.title,
+      parts: onFront ? headings.filter((h) => h.depth === 2) : [],
+      open,
+      strands: await strandsOf(u.id),
+      excursuses: await excursusesOf(book, u.id),
+    };
+  }),
+);
+---
+<nav class="unit-nav volume-nav" aria-label="Contents of this commentary">
+  <details class="unit-nav__control" data-volume-nav>
+    <summary class="unit-nav__summary">Contents of this commentary</summary>
+    <div class="unit-nav__sections">
+      <p class="volume-nav__head">Commentary</p>
+      <ol>
+        <li>
+          {currentId ? <a href={volumeUrl(book)}>Introduction</a> : <span class="unit-nav__current" aria-current="page">Introduction</span>}
+          {!currentId && headings.length > 0 && (
+            <ol class="volume-nav__parts">
+              {headings.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            </ol>
+          )}
+          {wholeExcursuses.length > 0 && (
+            <ol class="volume-nav__parts">
+              {wholeExcursuses.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current" aria-current="page">Excursus: {x.title}</span> : <a href={x.url}>Excursus: {x.title}</a>}</li>)}
+            </ol>
+          )}
+        </li>
+        {items.map((it) => (
+          <li>
+            {it.id === currentId ? (
+              <span class="unit-nav__current" aria-current="page">{it.ref && <span class="volume-nav__ref">{it.ref}</span>}{it.title}</span>
+            ) : (
+              <a href={it.url}>{it.ref && <span class="volume-nav__ref">{it.ref}</span>}{it.title}</a>
+            )}
+            {it.parts.length > 0 && (
+              <ol class="volume-nav__parts">
+                {it.parts.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+              </ol>
+            )}
+            {it.excursuses.length > 0 && (
+              <ol class="volume-nav__parts">
+                {it.excursuses.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current" aria-current="page">Excursus: {x.title}</span> : <a href={x.url}>Excursus: {x.title}</a>}</li>)}
+              </ol>
+            )}
+          </li>
+        ))}
+        {bibliography && (
+          <li>
+            {currentId === bibliography.id ? <span class="unit-nav__current" aria-current="page">Bibliography</span> : <a href={commentaryUrl(bibliography.id)}>Bibliography</a>}
+          </li>
+        )}
+      </ol>
+      <p class="volume-nav__head">Studies</p>
+      {whole.length > 0 && (
+        <details class="volume-nav__studies" open={onWhole || !currentId}>
+          <summary>{wholeLabel}</summary>
+          <ol>
+            {whole.map((x) => <li>{x.id === currentId ? <span class="unit-nav__current volume-nav__study" aria-current="page"><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></span> : <a class="volume-nav__study" href={x.url}><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></a>}</li>)}
+          </ol>
+        </details>
+      )}
+      {items.filter((it) => it.strands.length > 0).map((it) => (
+        <details class="volume-nav__studies" open={it.open}>
+          <summary>{it.ref}</summary>
+          {it.strands.map((s) => (
+            <>
+              <p class="volume-nav__strand">{s.label}</p>
+              <ol>
+                {s.items.map((x) => (
+                  <li>
+                    {x.id === currentId ? <span class="unit-nav__current volume-nav__study" aria-current="page"><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></span> : <a class="volume-nav__study" href={x.url}><span class="volume-nav__n">{x.number}</span><span>{x.text}</span></a>}
+                  </li>
+                ))}
+              </ol>
+            </>
+          ))}
+        </details>
+      ))}
+    </div>
+  </details>
+  <script is:inline>
+    (function () {
+      var d = document.currentScript && document.currentScript.previousElementSibling;
+      if (!d || !d.hasAttribute('data-volume-nav')) return;
+      var wide = window.matchMedia('(min-width: 64rem)');
+      var sync = function () { d.open = wide.matches; };
+      sync();
+      if (wide.addEventListener) wide.addEventListener('change', sync);
+    })();
+  </script>
+</nav>

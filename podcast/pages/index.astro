@@ -4,7 +4,9 @@
 import PodcastLayout from '../layouts/PodcastLayout.astro';
 import { PODCAST, getEpisodes } from '../lib/episodes';
 
-const { units, episodes } = await getEpisodes();
+const { units: all, episodes } = await getEpisodes();
+// The new Lectures head the page; the feed keeps them as its latest season.
+const units = [...all].sort((a, b) => Number(b.id === 'studies') - Number(a.id === 'studies'));
 ---
 <PodcastLayout title={PODCAST.title} description={PODCAST.description}>
   <article class="reading reading--wide">
@@ -26,7 +28,7 @@ const { units, episodes } = await getEpisodes();
             <li>
               <a href={e.path}>{e.lecture.data.title}</a>
               <span class="podcast-episodes__meta">
-                Lecture {e.numberInUnit} · {e.passageLabel}{e.lecture.data.duration && e.lecture.data.duration !== '00:00' ? ` · ${e.lecture.data.duration}` : ''}
+                {e.label} · {e.passageLabel}{e.lecture.data.duration && e.lecture.data.duration !== '00:00' ? ` · ${e.lecture.data.duration}` : ''}
               </span>
             </li>
           ))}

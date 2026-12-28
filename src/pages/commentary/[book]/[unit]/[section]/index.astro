@@ -4,16 +4,16 @@ import Diagram from '../../../../../components/Diagram.astro';
 import SectionQuotations from '../../../../../components/SectionQuotations.astro';
 import PageDownloads from '../../../../../components/PageDownloads.astro';
 import BaseLayout from '../../../../../layouts/BaseLayout.astro';
-import UnitNav from '../../../../../components/UnitNav.astro';
+import VolumeNav from '../../../../../components/VolumeNav.astro';
 import PrevNext from '../../../../../components/PrevNext.astro';
 import PageDates from '../../../../../components/PageDates.astro';
 import Breadcrumb from '../../../../../components/Breadcrumb.astro';
 import PageRecord from '../../../../../components/PageRecord.astro';
 import NextLink from '../../../../../components/NextLink.astro';
 import OnwardLinks from '../../../../../components/OnwardLinks.astro';
-import { verseLedTitle } from '../../../../../lib/onward';
+import { verseLedTitle, pageVerses, backFrom } from '../../../../../lib/onward';
 import { pageVersions, versionUrl, cite } from '../../../../../lib/record';
-import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams } from '../../../../../lib/site';
+import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams, COMMENTARIES_URL } from '../../../../../lib/site';
 
 export async function getStaticPaths() {
   const sections = (await getCollection('commentary'))
@@ -24,7 +24,10 @@ export async function getStaticPaths() {
   const cards = await getCollection('cards');
   return sections.map((entry) => {
     const { book, unit, section } = splitCommentaryId(entry.id);
-    const lecture = lectures.find((l) => normalizeId(l.data.sectionRef.id) === entry.id);
+    // An excursus shows the Lecture of the study it is made from, once that study
+    // has its new one (corpus FWI-196).
+    const of = entry.data.excursusOf && normalizeId(entry.data.excursusOf.id);
+    const lecture = lectures.find((l) => normalizeId(l.data.sectionRef.id) === (of ?? entry.id) && (!of || l.data.studyLecture));
     // One or two cards per section (the Editor, 28 Oct 2026), in id order.
     const sectionCards = cards
       .filter((c) => normalizeId(c.data.section.id) === entry.id)
@@ -52,7 +55,9 @@ const d = entry.data;
 // "Quotations from this section" line for the cards. The "Listen to the
 // lecture" line went with the lecture pages: the lecture site has no audio
 // player (ruling 9), and `audioUrl` stands as data.
-const pairedLecture = d.hasLecture && lecture && isVisible(lecture) ? lecture : null;
+const isExcursus = d.sectionType === 'excursus';
+const back = isExcursus ? await backFrom(entry) : null;
+const pairedLecture = (d.hasLecture || isExcursus) && lecture && isVisible(lecture) ? lecture : null;
 const visibleCards = sectionCards.filter(() => isCardVisible(entry));
 // A page may carry one diagram or several (see asDiagrams / content.config.ts).
 // top/bottom render outside the body in array order; anchor diagrams are placed
@@ -64,9 +69,10 @@ const diagramsBottom = diagrams.filter((x) => (x.position ?? 'bottom') === 'bott
 const vols = await getCollection('volumes');
 const bookDisplay = vols.find((v) => v.data.book === book)?.data.bookDisplay ?? book;
 const crumbs = [
-  { label: 'Commentaries', href: '/commentary/' },
+  { label: 'Commentaries', href: COMMENTARIES_URL },
   { label: bookDisplay, href: volumeUrl(book) },
-  { label: d.passageRef ? `${bookDisplay} ${d.passageRef}` : unit, href: commentaryUrl(unitId) },
+  // An excursus of the whole passage stands under the Introduction, in no section.
+  ...(isExcursus && d.studyScope === 'whole' ? [] : [{ label: d.passageRef ? `${bookDisplay} ${d.passageRef}` : unit, href: commentaryUrl(unitId) }]),
   { label: d.title },
 ];
 
@@ -91,15 +97,15 @@ const citation = cite({
   pageMeta={{ date: d.date, revised: d.revised, license: d.license, passageRef: d.passageRef }}
   scholar={{ title: d.title, publicationDate: d.date, pdfUrl: commentaryPdfUrl(entry.id) }}>
   <div class="unit-layout">
-  <UnitNav unitId={unitId} currentId={entry.id} />
+  <VolumeNav book={book} currentId={entry.id} />
   <article class="reading">
     <Breadcrumb crumbs={crumbs} />
-    {d.passageRef && <p class="passage-ref">John {d.passageRef}</p>}
+    {d.passageRef && <p class="passage-ref">{d.study && `Study ${d.study} · `}{isExcursus && 'Excursus · '}John {isExcursus ? pageVerses(d) : d.passageRef}</p>}
     <h1>{d.title}</h1>
 
     {pairedLecture && (
       <p class="paired-lecture">
-        <a href={lectureUrl(entry.id)}>Watch the lecture</a>
+        <a href={lectureUrl(normalizeId(pairedLecture.data.sectionRef.id))}>Watch the lecture</a>
       </p>
     )}
 
@@ -112,6 +118,14 @@ const citation = cite({
     {diagramsBottom.map((dg) => <Diagram diagram={dg} entryPath={entry.filePath} />)}
 
     <NextLink pageId={entry.id} />
+    {back && (
+      <nav class="next-link" aria-label="Back to the commentary">
+        <a href={back.url}>
+          <span class="next-link__dir">← Back to the commentary</span>
+          <span class="next-link__title">{back.label}</span>
+        </a>
+      </nav>
+    )}
     {footnotesHtml && <Fragment set:html={footnotesHtml} />}
 
     <SectionQuotations cards={visibleCards} />

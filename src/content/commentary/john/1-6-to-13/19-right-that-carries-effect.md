@@ -2,7 +2,7 @@
 title: "Theology: Children of God — A Right That Carries Its Effect"
 description: "The theology of v. 12: the right to become children of God as a right that carries its effect."
 date: 2026-10-07
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 19
 verseStart: 6
 verseEnd: 13
 sectionType: theology
+study: 59
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -41,7 +42,7 @@ And the name is the divine name. [The exegesis](/commentary/john/1-6-to-13/14-th
 
 Two guards keep the doctrine honest.
 
-The first concerns its reach. The status is *not confined to the enfleshed arrival*. The reception is as wide as the coming it answers — one advent, with a covenant career through Moses and the prophets and its direction toward verse 14. "There were and are those" who receive him.[^barth-were] Dodd reads the verse of Israel's faithful remnant, rendering it: "Those who received the word, to them it gave the right to become children of God".[^dodd-remnant] This is held with high confidence and no higher. It rests on [the working calibration this commentary adopted at verse 9](/commentary/john/1-6-to-13/11-true-light-coming/), which [the treatment of verse 14](/commentary/john/1-14-to-18/) deepened and did not move. Brown presses on it: for him the Spirit who begets God's children was not given until Jesus was glorified.[^brown-timing] His argument was weighed at verse 14 and does not shift the finding.
+The first concerns its reach. The status is *not confined to the enfleshed arrival*. The reception is as wide as the coming it answers — one advent, with a covenant career through Moses and the prophets and its direction toward verse 14. "There were and are those" who receive him.[^barth-were] Dodd reads the verse of Israel's faithful remnant, rendering it: "Those who received the word, to them it gave the right to become children of God".[^dodd-remnant] This is held with high confidence and no higher. It rests on [the working calibration this commentary adopted at verse 9](/commentary/john/1-6-to-13/11-true-light-coming/), which [the treatment of verse 14](/commentary/john/1-14-to-18/) deepens and does not move. Brown presses on it: for him the Spirit who begets God's children was not given until Jesus was glorified.[^brown-timing] His argument is weighed at verse 14 and does not shift the finding.
 
 The second concerns its certainty. Believing in his name does not certify itself. The same phrase names a faith Jesus would not entrust himself to, at 2:23–24. And the present participle is where John puts the limit: the standing is for those who go on receiving.
 
@@ -67,7 +68,7 @@ What it is to *become* a child of God, and how the Word's gift meets God's beget
 
 [^westcott-nature]: Westcott, *John*, p. 9.
 
-[^barth-enclosed]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 74, continuing: "In this light we can understand John's hesitation to say huioi instead of tekna."
+[^barth-enclosed]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 74, continuing: "In this light we can understand John's hesitation to say huioi instead of tekna."
 
 [^schnackenburg-acceptance]: Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (Herder and Herder, 1968), p. 263: the expression "implies the acceptance of Jesus to the full extent of his self-revelation."
 

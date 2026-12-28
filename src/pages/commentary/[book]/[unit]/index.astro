@@ -18,7 +18,8 @@ import SectionQuotations from '../../../../components/SectionQuotations.astro';
 import Diagram from '../../../../components/Diagram.astro';
 import PageDownloads from '../../../../components/PageDownloads.astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
-import UnitNav from '../../../../components/UnitNav.astro';
+import VolumeNav from '../../../../components/VolumeNav.astro';
+import StudyShelf from '../../../../components/StudyShelf.astro';
 import PrevNext from '../../../../components/PrevNext.astro';
 import PageDates from '../../../../components/PageDates.astro';
 import Breadcrumb from '../../../../components/Breadcrumb.astro';
@@ -27,7 +28,7 @@ import NextLink from '../../../../components/NextLink.astro';
 import OnwardLinks from '../../../../components/OnwardLinks.astro';
 import { verseLedTitle } from '../../../../lib/onward';
 import { pageVersions, versionUrl, cite } from '../../../../lib/record';
-import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams } from '../../../../lib/site';
+import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams, COMMENTARIES_URL } from '../../../../lib/site';
 
 export async function getStaticPaths() {
   const landings = (await getCollection('commentary'))
@@ -46,14 +47,24 @@ export async function getStaticPaths() {
 }
 const { entry, lecture, landingCards } = Astro.props;
 const { book } = splitCommentaryId(entry.id);
-const { Content, remarkPluginFrontmatter } = await render(entry);
+const { Content, headings, remarkPluginFrontmatter } = await render(entry);
+// THE RESHAPED FORM (corpus FWI-195): see `front` in content.config.ts.
+const front = entry.data.front;
+// A verse's place on the page. Verses may be taken together ("Verses 6–8").
+const verseSlug = (v: number) =>
+  headings.find((h) => {
+    const m = h.text.match(/^Verses? (\d+)(?:–(\d+))?$/);
+    return m && v >= +m[1] && v <= +(m[2] ?? m[1]);
+  })?.slug ?? `verse-${v}`;
+
 // The footnote apparatus, lifted out of the body by rehype-footnotes-apart so
 // the Next link can stand between the body text and the footnotes (Release D).
 const footnotesHtml: string | undefined = remarkPluginFrontmatter?.footnotesHtml;
 const d = entry.data;
 const pairedLecture = d.hasLecture && lecture && isVisible(lecture) ? lecture : null;
 const pairedLectureUrl = lectureUrl(entry.id);
-const visibleCards = landingCards.filter(() => isCardVisible(entry));
+// The cards were made from the former landing's text, so a front page has none.
+const visibleCards = front ? [] : landingCards.filter(() => isCardVisible(entry));
 // A page may carry one diagram or several (see asDiagrams / content.config.ts).
 const diagrams = asDiagrams(d.diagram);
 const diagramsTop = diagrams.filter((x) => (x.position ?? 'bottom') === 'top');
@@ -62,7 +73,7 @@ const diagramsBottom = diagrams.filter((x) => (x.position ?? 'bottom') === 'bott
 const vols = await getCollection('volumes');
 const bookDisplay = vols.find((v) => v.data.book === book)?.data.bookDisplay ?? book;
 const crumbs = [
-  { label: 'Commentaries', href: '/commentary/' },
+  { label: 'Commentaries', href: COMMENTARIES_URL },
   { label: bookDisplay, href: volumeUrl(book) },
   { label: d.passageRef ? `${bookDisplay} ${d.passageRef}` : entry.id }, // final crumb unlinked
 ];
@@ -88,10 +99,10 @@ const citation = cite({
   pageMeta={{ date: d.date, revised: d.revised, license: d.license, passageRef: d.passageRef }}
   scholar={{ title: d.title, publicationDate: d.date, pdfUrl: commentaryPdfUrl(entry.id) }}>
   <div class="unit-layout">
-    <UnitNav unitId={entry.id} />
+    <VolumeNav book={book} currentId={entry.id} headings={headings} />
     <article class="reading reading--wide">
       <Breadcrumb crumbs={crumbs} />
-      {d.passageRef && <p class="passage-ref">John {d.passageRef}</p>}
+      {d.passageRef && <p class="passage-ref">{d.study && `Study ${d.study} · `}John {d.passageRef}</p>}
       <h1>{d.title}</h1>
 
       {pairedLecture && (
@@ -104,7 +115,17 @@ const citation = cite({
 
       {diagramsTop.map((dg) => <Diagram diagram={dg} entryPath={entry.filePath} />)}
 
+      {front && (
+        <ol class="passage-menu" aria-label={`${bookDisplay} ${d.passageRef}`}>
+          {front.passage.map((x) => (
+            <li><a href={`#${verseSlug(x.v)}`}><span class="passage-menu__v">{x.v}</span><span>{x.text}</span></a></li>
+          ))}
+        </ol>
+      )}
+
       <Content />
+
+      {front && <StudyShelf unitId={entry.id} />}
 
       {diagramsBottom.map((dg) => <Diagram diagram={dg} entryPath={entry.filePath} />)}
 

@@ -48,6 +48,13 @@ import { glob } from 'astro/loaders';
 // ---------------------------------------------------------------------------
 const sectionType = z.enum([
   'unit-landing',
+  // A unit landing's former text, moved behind a reshaped section as a study
+  // (corpus FWI-195; the Editor's rulings of 26 Dec 2026).
+  'introduction',
+  // A question the commentary stops to answer at length, in its own voice, with
+  // the full study behind it (corpus FWI-195; the Editor's rulings 44 and 45 of
+  // 27 Dec 2026). Not a study: it has no number and stands in no run of studies.
+  'excursus',
   'text-critical',
   'framing',
   'exegesis',
@@ -115,6 +122,12 @@ const volumes = defineCollection({
       description: z.string(),
       book: z.string(),
       bookDisplay: z.string(),
+      // The commentary's name on the home page's list, and the small line above
+      // it (the Editor, 26 Dec 2026). Absent → the title and the book.
+      listTitle: z.string().optional(),
+      passage: z.string().optional(),
+      // The heading of its studies of the whole passage, in the left bar.
+      wholeLabel: z.string().optional(),
       author: z.string().default('Ronald E. Roades'),
       date: z.coerce.date(),
       updated: z.coerce.date().optional(),
@@ -275,6 +288,24 @@ const commentary = defineCollection({
       // true in the same commit that publishes the passage's final pair and the
       // line retires itself. Ignored on section entries.
       passageComplete: z.boolean().default(false),
+
+      // Unit-landing only. THE RESHAPED FORM (corpus FWI-195, `Reshape/`; the
+      // Editor's rulings of 26 Dec 2026): the unit's own address carries a short
+      // commentary, verse by verse, and the unit's other pages stand behind it
+      // as studies. Present → the landing renders as that page. `passage` is the
+      // translation, one item per verse; it is the page's menu, and each verse
+      // links to its "Verse N" heading in the body.
+      // A study's number (corpus: Reshape/Studies — Numbered List.md). Given once
+      // and never changed, because the printed book carries it. `whole` marks a
+      // study of the whole passage, listed apart from the sections.
+      study: z.number().int().positive().optional(),
+      studyScope: z.enum(['whole']).optional(),
+      // Excursus only: the full study it is made from. `studyScope: whole` puts it
+      // under the Introduction; otherwise `verseStart` is the verse it follows.
+      excursusOf: reference('commentary').optional(),
+      front: z
+        .object({ passage: z.array(z.object({ v: z.number().int().positive(), text: z.string() })).min(1) })
+        .optional(),
     }),
 });
 
@@ -294,6 +325,9 @@ const lectures = defineCollection({
     revised: z.coerce.date().optional(),
 
     sectionRef: reference('commentary'),
+    // A Lecture made from a numbered study (corpus FWI-196). It replaces the
+    // old lecture on the same study: see podcast/lib/episodes.ts.
+    studyLecture: z.boolean().default(false),
 
     bunnyVideoId: z.string(),
     slidesPdf: z.string().optional(),

@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 830" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="aoTitle aoDesc" preserveAspectRatio="xMidYMid meet">
   <title id="aoTitle">The Johannine Prologue in three movements, with John 1:14–18 as the third, where the frame closes.</title>
-  <desc id="aoDesc">Architectural orientation diagram of the Prologue of John (1:1–18), with 1:14–18 as the third and last of its three movements — 1:1–5, 1:6–13, 1:14–18, left to right — bounded at Καὶ ὁ λόγος σὰρξ ἐγένετο and ἐκεῖνος ἐξηγήσατο. Two solid brackets arch over the whole, v. 1 to v. 18 and v. 3 to v. 18, both closing in this movement's last verse. The v. 4 / v. 14 pair is drawn dashed and dimmed as a pairing held open, its far pole now in this movement. Beneath, the macro-tense spine runs through, with ἐγένετο marked at v. 14 against v. 1's ἦν.</desc>
+  <desc id="aoDesc">Architectural orientation diagram of the Prologue of John (1:1–18), with 1:14–18 as the third and last of its three movements — 1:1–5, 1:6–13, 1:14–18, left to right — bounded at Καὶ ὁ λόγος σὰρξ ἐγένετο and ἐκεῖνος ἐξηγήσατο. Two solid brackets arch over the whole, v. 1 to v. 18 and v. 3 to v. 18, both closing in this movement's last verse. The v. 4 / v. 14 pair is drawn dashed and dimmed because as a composed pair it is still open, its far pole in this movement. Beneath, the macro-tense spine runs through, with ἐγένετο marked at v. 14 against v. 1's ἦν.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -50,7 +50,7 @@
   <!-- ================= the v. 4 / v. 14 pair (provisional): dashed and dimmed, its far pole in this movement ================= -->
   <path class="arcP" d="M405 400 C405 247 865 247 865 400"/>
   <text class="lbl" x="635" y="275" text-anchor="middle" font-size="21">v. 4 / v. 14 — light disclosed as glory</text>
-  <text class="note" x="635" y="332" text-anchor="middle" font-size="21">held open · its far pole here</text>
+  <text class="note" x="635" y="332" text-anchor="middle" font-size="21">still open · its far pole here</text>
 
   <!-- arc feet: filled = established, hollow = provisional -->
   <circle class="node"  cx="100"  cy="400" r="6"/>

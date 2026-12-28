@@ -2,7 +2,7 @@
 title: "Exegesis: Ἐν ἀρχῇ ἦν ὁ λόγος — The Word in the Beginning"
 description: "The opening clause of the Prologue: the Word's eternal ontology framed by the timeless-eternal ἦν and the temporal-anteriority register of ἐν ἀρχῇ."
 date: 2026-06-13
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -10,8 +10,9 @@ sectionNumber: 6
 verseStart: 1
 verseEnd: 1
 sectionType: exegesis
+study: 7
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -41,7 +42,7 @@ Schnackenburg states the categorical force directly: the Logos was not created, 
 
 ## The register of the claim
 
-The project reads the imperfect at this full force — timeless existence, two ontological orders — at high confidence, on the convergence of seven commentary voices from four traditions, extended by the patristic apparatus to a multi-Father early consensus and confirmed internally at 8:58. The margin the rating does not claim holds open the temporal-displacement reading — that ἦν asserts only that the Word existed before creation — not as an error but as a less-than-complete framing serviceable in non-specialist settings; the most temporally cautious of the major commentators presses the imperfect less hard ontologically while not disputing eternal pre-existence, and stands as the evidential floor that locates the reading on a consensus rather than at unanimity.[^register] What would shift it would be a sustained grammatical argument that the imperfect in this specific context — conjoined with ἐν ἀρχῇ, deployed fourfold against the v. 3 ἐγένετο — cannot bear the timeless-existence force, an argument the current literature does not supply.
+The project reads the imperfect at this full force — timeless existence, two ontological orders — at high confidence, on the convergence of seven commentary voices from four traditions, extended by the patristic apparatus to a multi-Father early consensus and confirmed internally at 8:58. The margin the rating does not claim holds open the temporal-displacement reading — that ἦν asserts only that the Word existed before creation — not as an error but as a less-than-complete framing serviceable in non-specialist settings; the most temporally cautious of the major commentators presses the imperfect less hard ontologically while not disputing eternal pre-existence, and stands as the evidential floor that locates the reading on a consensus rather than at unanimity.[^register]
 
 The two orders the verb establishes are the foundation the rest of v. 1 builds on. The Word who simply is, is the Word who is in [personal communion with God](/commentary/john/1-1-to-3/07-pros-ton-theon/) and who is himself [fully God](/commentary/john/1-1-to-3/08-theos-en-ho-logos/); both claims are made within the order of being the imperfect names.
 
@@ -53,7 +54,7 @@ The two orders the verb establishes are the foundation the rest of v. 1 builds o
 
 [^backgrounds]: On the Wisdom tradition (Proverbs 8, Sirach 24, Wisdom 7–9) as the closest structural parallel and its two-edged ceiling — Wisdom created at Proverbs 8:22, and no Wisdom figure becoming flesh — see Craig A. Evans, *Word and Glory: On the Exegetical and Theological Background of John's Prologue*, Journal for the Study of the New Testament Supplement Series 89 (Sheffield: JSOT Press, 1993), who judges the Wisdom material to offer "perhaps the closest parallels to Johannine thought" (83) yet grants that they do not finally account for the Prologue (100). On Philo's mediating Logos as conceptual parallel and the σὰρξ ἐγένετο of 1:14 as the claim Philo's system excludes, and on the title preference among Hellenist converts, see Schnackenburg, *Gospel according to St John*, 1:232–234, and C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge: Cambridge University Press, 1953), pp. 71–72 (the δι' οὗ of *De Cherubim* 127 and the anarthrous θεός of *De Somniis* 1.229–230); Philo himself is not read here. The hypothesis of derivation from a pre-Christian Logos myth is set aside on converging grounds: there is, in Carson's judgment, "little evidence for the existence of full-blown Gnosticism before John wrote" (D. A. Carson, *The Gospel according to John*, Pillar New Testament Commentary [Grand Rapids: Eerdmans, 1991], 113; cf. also Craig S. Keener, *The Gospel of John: A Commentary*, 2 vols. [Grand Rapids: Baker Academic, 2012; first published Hendrickson, 2003]), and Schnackenburg's directional argument holds that the Prologue's insistence on the Word's entry into flesh reads most naturally as the Christian confession's move against such systems. Carson's survey of the proposed backgrounds reaches the same terminus as the present reading — Philo's impersonal logos cannot become incarnate, and the Old Testament word, not the Greek-philosophical or Gnostic material, is the title's primary source (114–15). On the Targumic Memra — its function and the late date of the extant Targums — see Keener, *Gospel of John*, pp. 349–350, and Schnackenburg, *Gospel according to St John*, 1:484–485; the Targums are not read here.
 
-[^locumtenens]: Karl Barth names the title's function with a single image: in the Prologue "the Word is a locum tenens" — a placeholder — for the one who later in the Gospel is called, especially, the Son, so that the title can be read before it is understood and its value solved in the person of Jesus Christ. *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr., Eugene, OR: Wipf and Stock, 2003), 74. The disappearance of ὁ λόγος as a title after 1:14 is the function completing itself.
+[^locumtenens]: Karl Barth names the title's function with a single image: in the Prologue "the Word is a locum tenens" — a placeholder — for the one who later in the Gospel is called, especially, the Son, so that the title can be read before it is understood and its value solved in the person of Jesus Christ. *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), 74. The disappearance of ὁ λόγος as a title after 1:14 is the function completing itself.
 
 [^imperfect]: Murray J. Harris identifies the imperfect here as signifying timeless existence — "was already eternally existing" — and reads the Prologue's occurrences of ἐγένετο as constative aorists, each marking a coming-into-being at a point: *John*, Exegetical Guide to the Greek New Testament (Nashville: B&H Academic, 2015), 18 (cf. John F. McHugh, *A Critical and Exegetical Commentary on John 1–4*, International Critical Commentary [London: T&T Clark, 2009], 9, rendering ἦν "there existed"). Zerwick and Grosvenor parse ἦν as the imperfect of duration and note the fourfold ἦν as opposed to the ἐγένετο of v. 3: *A Grammatical Analysis of the Greek New Testament*, 5th rev. ed. (Rome: Editrice Pontificio Istituto Biblico, 1996), 285. The contrast is the argument, not an accident of style.
 

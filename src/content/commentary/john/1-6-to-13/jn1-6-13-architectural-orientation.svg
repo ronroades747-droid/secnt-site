@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 830" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="aoTitle aoDesc" preserveAspectRatio="xMidYMid meet">
   <title id="aoTitle">The Johannine Prologue in three movements, with John 1:6–13 as the second movement.</title>
-  <desc id="aoDesc">Architectural orientation diagram of the Prologue of John (1:1–18), with 1:6–13 as the second of three movements — 1:1–5, 1:6–13, 1:14–18, left to right — bounded at Ἐγένετο ἄνθρωπος and ἐκ θεοῦ ἐγεννήθησαν. Two solid brackets arch over the whole from outside: v. 1 to v. 18 and v. 3 to v. 18. Inside them the v. 4 / v. 14 pair encloses the movement, drawn dashed and dimmed as a pairing held open until 1:14. Beneath, the macro-tense spine runs through the movement with ἦν and ἐγένετο marked; its third term does not appear in this movement.</desc>
+  <desc id="aoDesc">Architectural orientation diagram of the Prologue of John (1:1–18), with 1:6–13 as the second of three movements — 1:1–5, 1:6–13, 1:14–18, left to right — bounded at Ἐγένετο ἄνθρωπος and ἐκ θεοῦ ἐγεννήθησαν. Two solid brackets arch over the whole from outside: v. 1 to v. 18 and v. 3 to v. 18. Inside them the v. 4 / v. 14 pair encloses the movement, drawn dashed and dimmed, because as a composed pair it is still open. Beneath, the macro-tense spine runs through the movement with ἦν and ἐγένετο marked; its third term does not appear in this movement.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -51,7 +51,7 @@
   <!-- ================= the v. 4 / v. 14 pair (provisional): dashed and dimmed, enclosing the movement ================= -->
   <path class="arcP" d="M445 400 C445 247 985 247 985 400"/>
   <text class="lbl" x="715" y="275" text-anchor="middle" font-size="21">v. 4 / v. 14 — light disclosed as glory</text>
-  <text class="note" x="715" y="332" text-anchor="middle" font-size="21">the pairing as a frame completes at 1:14</text>
+  <text class="note" x="715" y="332" text-anchor="middle" font-size="21">the pairing as a frame: still open</text>
 
   <!-- bracket feet: filled = established, hollow = provisional -->
   <circle class="node"  cx="100"  cy="400" r="6"/>

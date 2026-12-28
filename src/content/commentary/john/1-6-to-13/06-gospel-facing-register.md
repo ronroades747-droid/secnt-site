@@ -2,7 +2,7 @@
 title: "Architecture: The Gospel-Facing Register"
 description: "The turn at vv. 11–12 as the Gospel’s own turn in miniature: the refusal of his own and the reception of as many as received him, laid over the Book of Signs and the Book of Glory."
 date: 2026-09-15
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,12 +10,13 @@ sectionNumber: 6
 verseStart: 6
 verseEnd: 13
 sectionType: framing
+study: 53
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-6-13-gospel-in-miniature.svg
-  alt: "The turn at John 1:11 | 12 as the Gospel's own turn composed in a verse each. εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον is laid over the Book of Signs (1:19–12:50), closing on the refusal at the Gospel's own summary, 12:37–41; ὅσοι δὲ ἔλαβον αὐτόν is laid over the Book of Glory (13:1–20:31), closing on the believing at 20:30–31 — two spans, one turn, the marked δέ at the seam. An inclusio arc joins the reception's last phrase to the book's last sentence: τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ (1:12) ↔ πιστεύοντες ζωὴν ἔχητε ἐν τῷ ὀνόματι αὐτοῦ (20:31). At 13:1, where οἱ ἴδιοι returns and the household that refused him is replaced by the household he loves, the turn's realization is drawn dashed and dimmed, held provisional beyond this volume's scope. The movement is drawn as a line with a turn in it, not folded about a centre."
+  alt: "The turn at John 1:11 | 12 as the Gospel's own turn composed in a verse each. εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον is laid over the Book of Signs (1:19–12:50), closing on the refusal at the Gospel's own summary, 12:37–41; ὅσοι δὲ ἔλαβον αὐτόν is laid over the Book of Glory (13:1–20:31), closing on the believing at 20:30–31 — two spans, one turn, the marked δέ at the seam. An inclusio arc joins the reception's last phrase to the book's last sentence: τοῖς πιστεύουσιν εἰς τὸ ὄνομα αὐτοῦ (1:12) ↔ πιστεύοντες ζωὴν ἔχητε ἐν τῷ ὀνόματι αὐτοῦ (20:31). At 13:1, where οἱ ἴδιοι returns and the household that refused him is replaced by the household he loves, the turn's realization is drawn dashed and dimmed, because it is still open, beyond this volume's scope. The movement is drawn as a line with a turn in it, not folded about a centre."
   caption: "The Gospel in miniature: the refusal of v. 11 over the Book of Signs, the reception of v. 12 over the Book of Glory, one turn on the marked “but” — and the believing of 1:12 answered by the believing of 20:31. A turn in a linear movement, not a chiasm."
   position: anchor
 ---
@@ -44,7 +45,7 @@ A second form of the same claim runs through the same literature, and it is wort
 
 On that reading the dividing term is not the pair *refused / received* but the phrase "his own" itself, which the Gospel takes up again at 13:1, where those who are his own are the disciples he loves to the end. Köstenberger states it plainly: the little word "his own" divides the Gospel structurally into two halves, the first telling of Jesus' rejection by his own and the second of his reception by his own — with verse 12 noted, inside the first half, as an anticipation of the positive response rather than as the second half's heading.[^thirteen] Lincoln, Brown and Harris state the same reversal at 13:1, each at his own comment on that verse.
 
-So the two forms are not one. The correspondence this section holds — verse 11 over the first half, verse 12 over the second — is stated by the five named above. Köstenberger's is a claim about the Gospel's architecture, keyed to a term the Gospel itself repeats, and it reaches past this unit into a book this volume does not treat. It is carried here at that second register and held provisionally: the reversal at 13:1 is the realization of the Prologue's turn in the Gospel's own narrative, and whether the Gospel is *built* that way is not settled from these eight verses.
+So the two forms are not one. The correspondence this section holds — verse 11 over the first half, verse 12 over the second — is stated by the five named above. Köstenberger's is a claim about the Gospel's architecture, keyed to a term the Gospel itself repeats, and it reaches past this unit into a book this volume does not treat. It is carried here at that second register, and it is still open: the reversal at 13:1 is the realization of the Prologue's turn in the Gospel's own narrative, and whether the Gospel is *built* that way is not settled from these eight verses.
 
 ## The believing, answered at the end of the book
 
@@ -68,13 +69,13 @@ About the shape, it is not right. What the evidence yields is a turn in a line, 
 
 ## How firmly this is held
 
-The composition — that the turn at verses 11 and 12 is the Gospel's turn in miniature — is held with high confidence, on five traditions reading independently and on the two summaries the Gospel sets at its own seams.
+The composition — that the turn at verses 11 and 12 is the Gospel's turn in miniature — is held with very high confidence, on five traditions reading independently and on the two summaries the Gospel sets at its own seams.
 
 The answer of the Gospel's last sentence to this unit's last phrase is held firmly, though the field is smaller: three traditions, two of whom name the figure and one of whom describes it without naming it.
 
-The realization at 13:1 is held provisionally, and deliberately so. It is a claim about the architecture of a Gospel whose later chapters this volume has not read, and it is recorded here so that the reader can see where it would be tested.
+The realization at 13:1 is held with high confidence, and is still open. It is a claim about the architecture of the Gospel's later chapters, which lie outside this volume, and it is recorded here so that the reader can see where it would be tested.
 
-What the movement does with the one verb whose time reaches the reader's present — the door it leaves open at the believing, and to whom — is the next section's question.
+What the movement does with the one verb whose own time is the reader's present — the door it leaves open at the believing, and to whom — is the next section's question.
 
 [^halves]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; B&H, 2015), p. 10, giving the Gospel's four sections with "1:19–12:50 (that illustrates 1:11) … 13:1–20:31 (that illustrates 1:12)" and noting that "the two main parts (#2 and #3) each end with a summary (12:37–50; 20:30–31)"; Harris reports the four-part division as generally recognized, and his own outline (p. 11) divides the second half further. Raymond E. Brown, *The Gospel according to John (I–XII)* (Anchor Bible 29; Doubleday, 1966), p. 19: "Verses 11 and 12 seem to be a summary of the two main divisions of John. Verse 11 covers the Book of Signs (chs. 1–12) … Verse 12 covers the Book of Glory (chs. 13–20)"; again at p. 29, "vss. 11 and 12 are really short summaries of the two parts of the Gospel," and at p. cxxxviii, where the outline itself records that "the spirit of these two main divisions of the Gospel is summed up in two verses of the Prologue (1:11–12)." D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 125, quoted above. Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; Continuum, 2005), p. 102: verse 11 "also provides a preview of the first part of the narrative, where in 1:19–12:50 …"; and of verses 12–13, "this summary of the positive response previews the second part of the narrative, where in 13:1–17:26 Jesus is portrayed with those who did receive him" — the farewell material, narrower than the second half as the others draw it. C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge, 1953), p. 402: "The evangelist himself has characterized the Book of Signs as a story of rejection … Thus the statement of the Prologue is made good: εἰς τὰ ἴδια ἦλθεν, καὶ οἱ ἴδιοι αὐτὸν οὐ παρέλαβον. But the Prologue goes on, ὅσοι δὲ ἔλαβον αὐτόν …," completed on p. 403: "Thus the chapters which exhibit the rejection of Christ must be supplemented by chapters which exhibit the blessedness of those who receive Him, and through Him become children of God." Dodd names the second term of the relation as the Farewell Discourses rather than as his second book as a whole, and his hinge is the departure of Judas at 13:30, not 13:1.
 
@@ -90,4 +91,4 @@ What the movement does with the one verb whose time reaches the reader's present
 
 [^culpepper]: R. Alan Culpepper, "The Pivot of John's Prologue," *New Testament Studies* 27 (1980–81): 1–31, which makes 1:12b the centre of a chiastic Prologue. The article has not been consulted directly for this commentary; it is cited through two who report it — Carson, *John*, p. 113, who calls the proposal one of the more believable of its kind while doubting the chiasm, and Köstenberger, *John 1–21*, vol. 1, p. 56, who judges the argument that 1:12 forms the heart of such a chiasm "tenuous" and prefers 1:14 as the high point.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 69, hearing in verses 12 and 13 "a first climax in the prologue" and saying that if he were to divide the Prologue he would make the break after verse 13. Barth's climax is the pair of verses together; the placement of the turn at the boundary between verses 11 and 12 is this commentary's, argued from the connective and the verb-pair.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 69, hearing in verses 12 and 13 "a first climax in the prologue" and saying that if he were to divide the Prologue he would make the break after verse 13. Barth's climax is the pair of verses together; the placement of the turn at the boundary between verses 11 and 12 is this commentary's, argued from the connective and the verb-pair.

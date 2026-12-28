@@ -2,7 +2,7 @@
 title: "Architecture: The Bounded Movement"
 description: "The unit’s outer shape: 1:14–18 as the Prologue’s third and last movement, bounded at “the Word became flesh” and “he has made him known.”"
 date: 2026-11-04
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +10,9 @@ sectionNumber: 2
 verseStart: 14
 verseEnd: 18
 sectionType: framing
+study: 73
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 The unit opens where the Word is named again and closes where the Prologue closes, and the evangelist composed both edges. Where a movement begins and ends is not a matter of layout. It settles what the movement says and what lies outside it: whether the confession of verse 14 opens something new or completes what came before, and whether verse 18 is a sentence within the unit or its last word. This section sets the two edges, shows what carries them, and records the edges that have been proposed in their place.
@@ -52,7 +53,7 @@ The first joins verse 14 to what precedes, so that the Word's becoming flesh clo
 
 The second makes verse 14 the climax of the whole Prologue. That is a claim about the movement's shape within, not about where it begins, and a climax is not a boundary. It is taken up where the unit's articulation is set out, in the next section.
 
-The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. It is received here as the treatment of John 1:6–13 received it, and it is not decided at this unit. The extent of the Prologue and its division as a whole belong to the Volume Summary and Conclusion.
+The third divides the Prologue in two, verses 1 to 5 and verses 6 to 18. The extent of the Prologue, and its division in two, [are still open](/commentary/john/summary-and-conclusion/#the-name-prologue-and-the-two-part-division-surveyed).
 
 ## Why the edges hold
 
@@ -64,7 +65,7 @@ That is the unit's outer shape. How the movement is jointed within, confession, 
 
 [^connective]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; London: T&T Clark, 2009), p. 49: "So far, each new sentence of the Prologue except 12 (ὅσοι δέ) has begun with an asyndeton; the καί here is therefore significant." The working text is the critical editions' common text: Nestle-Aland, *Novum Testamentum Graece*, 28th ed. (Deutsche Bibelgesellschaft, 2012), pp. 292–293.
 
-[^name]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 85. Barth offers the return of the term as the first formal sign that verse 14 is a new beginning, against the reading of its καί as a continuation, and he hedges it: the sign "seems to me to lie in the fact that here for the first time since v. 1 the term *ho logos* reappears." Of μονογενής and ὁ πατήρ he writes, on the same page, that they "occur here, … appear again in v. 18, and … thus seem to combine the last five verses of the prologue into a material unity." He holds the division without the hedge elsewhere, of "the first and second parts of the prologue" (p. 102) and of "this second part of the prologue" that v. 14 dominates (p. 125).
+[^name]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 85. Barth offers the return of the term as the first formal sign that verse 14 is a new beginning, against the reading of its καί as a continuation, and he hedges it: the sign "seems to me to lie in the fact that here for the first time since v. 1 the term *ho logos* reappears." Of μονογενής and ὁ πατήρ he writes, on the same page, that they "occur here, … appear again in v. 18, and … thus seem to combine the last five verses of the prologue into a material unity." He holds the division without the hedge elsewhere, of "the first and second parts of the prologue" (p. 102) and of "this second part of the prologue" that v. 14 dominates (p. 125).
 
 [^voice]: Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries; London: Continuum, 2005), p. 103.
 

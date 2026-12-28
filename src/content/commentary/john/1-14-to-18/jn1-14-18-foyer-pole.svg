@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 780" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="fpfTitle fpfDesc" preserveAspectRatio="xMidYMid meet">
-  <title id="fpfTitle">The Foyer's inner pair from its far end: the light of John 1:4 and the glory of John 1:14 as one reality, the pairing held provisionally.</title>
-  <desc id="fpfDesc">The Foyer's inner pair seen from its far end. Verse 4, the life that was the light of men, and v. 14, the glory beheld in the flesh, are joined as one reality: the glory beheld is the life-and-light now manifest. A matching mark stands at the witness after each pole — vv. 6–8 after v. 4, v. 15 after v. 14. The second movement, vv. 6–13, is drawn as what the pair encloses. The pair's bracket line is drawn dashed and dimmed throughout, as a pairing held provisionally.</desc>
+  <title id="fpfTitle">The Foyer's inner pair from its far end: the light of John 1:4 and the glory of John 1:14 as one reality, the pairing still open.</title>
+  <desc id="fpfDesc">The Foyer's inner pair seen from its far end. Verse 4, the life that was the light of men, and v. 14, the glory beheld in the flesh, are joined as one reality: the glory beheld is the life-and-light now manifest. A matching mark stands at the witness after each pole — vv. 6–8 after v. 4, v. 15 after v. 14. The second movement, vv. 6–13, is drawn as what the pair encloses. The pair's bracket line is drawn dashed and dimmed throughout, because as a composed pair it is still open.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -37,7 +37,7 @@
   <circle class="node" cx="720" cy="236" r="5"/>
   <circle class="pring" cx="260"  cy="500" r="8"/>
   <circle class="pring" cx="1180" cy="500" r="10"/>
-  <text class="note" x="720" y="390" text-anchor="middle" font-size="21">held open · the pairing seen now from its far end</text>
+  <text class="note" x="720" y="390" text-anchor="middle" font-size="21">still open · the pairing seen from its far end</text>
 
   <!-- ================= the enclosed movement ================= -->
   <rect class="panel" x="420" y="450" width="600" height="120" rx="4"/>
@@ -68,5 +68,5 @@
   <text class="note" x="1180" y="728" text-anchor="middle" font-size="21">the Word made flesh, whose glory is beheld</text>
 
   <!-- ================= synthesis ================= -->
-  <text class="desc" x="720" y="764" text-anchor="middle" font-size="22">The light of the beginning, beheld as glory in the flesh: one reality, the pairing held open.</text>
+  <text class="desc" x="720" y="764" text-anchor="middle" font-size="22">The light of the beginning, beheld as glory in the flesh: one reality, the pairing still open.</text>
 </svg>

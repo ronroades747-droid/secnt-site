@@ -2,6 +2,7 @@
 title: "Pastoral Hearing and Forward Arc"
 description: "Closing: the unit’s pastoral hearing, and the Prologue’s forward arc as its last movement ends."
 date: 2026-11-30
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +11,9 @@ verseStart: 14
 verseEnd: 18
 sectionType: pastoral
 tocGroup: "The engagement and the pastoral close"
+study: 87
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -43,29 +45,21 @@ And the ground has its own ground: *For the law was given through Moses; the gra
 
 ## The forward arc
 
-Every earlier unit of this commentary handed its work forward to the unit that followed, at [verses 1–3](/commentary/john/1-1-to-3/20-pastoral-hearing/), [verses 4–5](/commentary/john/1-4-to-5/16-pastoral-hearing/) and [verses 6–13](/commentary/john/1-6-to-13/23-pastoral-hearing/). This one has nothing in the Prologue left to hand it to. The Prologue ends at verse 18, and the forward arc of its last movement points instead to the volume's closing unit.
+Each earlier unit of this commentary hands its work forward to the unit that follows, at [verses 1–3](/commentary/john/1-1-to-3/20-pastoral-hearing/), [verses 4–5](/commentary/john/1-4-to-5/16-pastoral-hearing/) and [verses 6–13](/commentary/john/1-6-to-13/23-pastoral-hearing/). This one has nothing in the Prologue left to hand it to. The Prologue ends at verse 18, and the forward arc of its last movement points instead to the volume's closing unit.
 
 **The Volume Summary and Conclusion.** It comes last, after the commentary's four units, and states the Prologue's understanding as a whole. Where it takes a position on a question that spans the Prologue, the position is argued and settled in its own right before it is stated. Where it only reports a question, it says so, and labels the question as held or surveyed.
 
-**What the commentary on these verses states as settled** is this, and no more:
+**What the commentary on these verses states as settled:**
 - [the third movement bounded](/commentary/john/1-14-to-18/02-bounded-movement/), from *And the Word became flesh* to *he has made him known*, with very high confidence, and [articulated as a confession, a witness, and a ground crowned by a declaration](/commentary/john/1-14-to-18/03-the-articulation/), with very high confidence at its seams and high confidence at its crown;
 - [the frame closing in verse 18](/commentary/john/1-14-to-18/05-frame-completed/), its last verse naming as God the one its first verse named God, with high confidence; and verse 17's *came to be* echoing verse 3 inside the frame, an echo and not a third bracket;
 - [the framework](/commentary/john/1-14-to-18/06-the-framework/), a linear movement carrying concentric figures, with high confidence, and a chiasm of the whole declined with very high confidence;
-- [the pairing of verse 4 and verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/), the life that was the light of men and the glory beheld, held with high confidence as this commentary's reading, provisionally, and no higher;
+- [the pairing of verse 4 and verse 14](/commentary/john/1-14-to-18/07-foyers-inner-pair/), the life that was the light of men and the glory beheld, held with high confidence as this commentary's own reading, and still open as a composed pair;
 - [the witness of verse 15](/commentary/john/1-14-to-18/08-the-aperture/) as the movement's one opening onto the reader's present, with high confidence.
 
-**What it names as open.** These are for the Volume Summary and Conclusion to seat or to survey, and nothing in this commentary settles them.
-- *The readings the commentary on verses 6–13 held for the Prologue read whole.* Among them:
-  - whether the present tenses at verse 5, verse 12 and verse 15 are three stations of one plan across the Prologue's three movements;
-  - whether the second movement's plan of tenses inverts the first's;
-  - whether verse 1 and verse 10, each turning its three clauses on one noun, are a deliberate pair;
-  - the absence from the second movement of the perfect for what has come to be and remains;
-  - whether the second movement's restating at two of its joints, as the opening verses restate, is a habit of the Prologue;
-  - and, at the Gospel's own scale, whether the Gospel itself is built on the turn of verses 11 and 12, taking it up again at 13:1.
-- *The two breaks of time.* This movement's present at verse 15 and its Son who *is* in the bosom of the Father may hold the retrospect open at both ends of the reader's time. The observation is held with moderate confidence, provisionally.
-- *Verse 14 as the frame's hinge.* The Word who was God at verse 1 and the Word become flesh at verse 14 may make verse 14 the hinge between the frame's two ends. That is recorded, and not added to the pairs the commentary on verses 1–3 settled.
-- *The Prologue's extent, and its division into two parts.* Where the Baptist's speech ends was decided at [verse 15](/commentary/john/1-14-to-18/12-witness-who-still-speaks/). The Prologue's extent, and its division into verses 1–5 and 6–18, are not decided here.
-- *The hymn question.* Whether the Prologue is, or rests on, a hymn is held and surveyed, and not adjudicated.
+**What is still open.**
+- *The Gospel's own design.* Whether the Gospel is built on the turn of verses 11 and 12, taking it up again at 13:1, belongs to the volume that reaches it.
+- *The Prologue's extent, and its division into two parts.* [Both are surveyed, and neither is decided](/commentary/john/summary-and-conclusion/#the-name-prologue-and-the-two-part-division-surveyed).
+- *The hymn question.* Whether the Prologue is, or rests on, a hymn [is surveyed, and not decided](/commentary/john/summary-and-conclusion/#hymn-or-rhythmical-prose-held).
 
 **The Gospel ahead.** Beyond the volume, the Gospel takes up what these verses set down. Some of what lies ahead the commentary has already pointed to, where its readings required it:
 - *The narrative opens at 1:19.* It gives the Baptist's saying at 1:27 and 1:30, which verse 15 cites by anticipation.

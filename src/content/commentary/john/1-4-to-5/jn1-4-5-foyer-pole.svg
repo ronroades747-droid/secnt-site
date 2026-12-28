@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 780" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="fpTitle fpDesc" preserveAspectRatio="xMidYMid meet">
   <title id="fpTitle">The foyer pole — a single bracket from John 1:4–5 to John 1:14, light answered by glory.</title>
-  <desc id="fpDesc">A single bracket spanning the foyer of John's Prologue from its near pole, John 1:4–5, to its far pole, John 1:14 — the life-and-light of verse 4 answered by the Word-made-flesh whose glory is beheld at verse 14, the light and the glory one divine self-disclosure. At the crown of the bracket the correspondence is marked: light answers glory. The near half of the bracket is solid and its pole a filled node: the shared pole-content is established. The far half is dashed and its pole a hollow ring: the claim that the two verses form a composed frame is provisional, completing at 1:14.</desc>
+  <desc id="fpDesc">A single bracket spanning the foyer of John's Prologue from its near pole, John 1:4–5, to its far pole, John 1:14 — the life-and-light of verse 4 answered by the Word-made-flesh whose glory is beheld at verse 14, the light and the glory one divine self-disclosure. At the crown of the bracket the correspondence is marked: light answers glory. The near half of the bracket is solid and its pole a filled node: the shared pole-content is established. The far half is dashed and its pole a hollow ring: the claim that the two verses form a composed frame is still open.</desc>
 
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
@@ -49,5 +49,5 @@
   <text class="note" x="1180" y="694" text-anchor="middle" font-size="21">the Word made flesh, whose glory is beheld</text>
 
   <!-- reader-facing provisional note at the far pole (status carried by dashed arc + hollow ring + this note) -->
-  <text class="note" x="1180" y="736" text-anchor="middle" font-size="21">the pairing as a composed frame completes at 1:14</text>
+  <text class="note" x="1180" y="736" text-anchor="middle" font-size="21">the pairing as a composed frame: still open</text>
 </svg>

@@ -10,8 +10,9 @@ verseStart: 14
 verseEnd: 18
 sectionType: theology
 tocGroup: "The theology"
+study: 80
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 

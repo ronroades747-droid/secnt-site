@@ -2,12 +2,13 @@
 title: "Citing SECNT"
 description: "How to cite the Commentary, the Articles and the Lectures, and what the CC BY 4.0 license permits."
 date: 2026-05-30
+updated: 2026-12-27
 order: 4
 license: CC-BY-4.0
 ---
 # Citing SECNT
 
-The series is freely available under a Creative Commons Attribution 4.0 International license (CC BY 4.0). You are free to quote it, share it, and build on it — in teaching, in publication, in translation, for any purpose — provided you give appropriate credit and indicate any changes you make. This page sets out how to cite the Commentary and the Lectures, and what the license asks in return.
+The series is freely available under a Creative Commons Attribution 4.0 International license (CC BY 4.0). You are free to quote it, share it, and build on it — in teaching, in publication, in translation, for any purpose — provided you give appropriate credit and indicate any changes you make. This page sets out how to cite the Commentary, its studies, the Articles and the Lectures, and what the license asks in return.
 
 ## What the license asks
 
@@ -25,6 +26,8 @@ Every page of the Commentary carries a *Cite this page* block, filled in for tha
 
 > Roades, ed., *SECNT: Prologue of John*, on [passage] (version of [date]).
 
+**The studies** are numbered, and a number never changes. The *Cite this page* block works for a study as it does for any page. In a note or a handout, the number is enough to find it: *SECNT: Prologue of John*, Study 9.
+
 ## Citing the Articles
 
 Every article page carries the same block. Where an article was first produced elsewhere, as a thesis was, the block names that origin too.
@@ -35,11 +38,11 @@ Every article page carries the same block. Where an article was first produced e
 
 ## Citing the Lectures
 
-Each Lecture teaches a section of the Commentary and may be cited on its own. The Lectures are published on the series' lecture site.
+Each Lecture teaches one of the studies and may be cited on its own. The Lectures are published on the series' lecture site and as a podcast.
 
 **Full form:**
 
-> Roades, Ronald E., ed. "[Lecture title]." Lecture on [passage]. *Commentary on the Prologue of John*, Systematic Evangelical Commentaries on the New Testament. [lecture URL].
+> Roades, Ronald E., ed. "[Lecture title]." Lecture on Study [number], [passage]. *Commentary on the Prologue of John*, Systematic Evangelical Commentaries on the New Testament. [lecture URL].
 
 ## Stable references
 

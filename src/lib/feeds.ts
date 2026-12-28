@@ -17,7 +17,7 @@
 // never appears. The `versions` collection is never read, so no version page
 // can enter a feed; nor can a redirect, which is not a page at all.
 import { getCollection } from 'astro:content';
-import { SITE, canonical, articleUrl, commentaryUrl, isVisible } from './site';
+import { SITE, canonical, articleUrl, commentaryUrl, isVisible, ARTICLES_URL } from './site';
 import { readingOrder, verseLedTitle } from './onward';
 
 // Feed titles and descriptions. The descriptions are the home page's and
@@ -34,7 +34,7 @@ export const FEEDS = {
     path: '/articles/feed.xml',
     title: `${SITE.wordmark} Articles`,
     description: 'Scholarly articles published in the Systematic Evangelical Commentaries on the New Testament.',
-    home: '/articles/',
+    home: ARTICLES_URL,
   },
 } as const;
 

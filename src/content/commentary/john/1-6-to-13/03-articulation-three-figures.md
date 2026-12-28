@@ -10,8 +10,9 @@ sectionNumber: 3
 verseStart: 6
 verseEnd: 13
 sectionType: framing
+study: 50
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-6-13-three-beat-articulation.svg

@@ -2,7 +2,7 @@
 title: "Architecture: The Internal Gradatio and the Foyer"
 description: "The unit’s synchronic shape: the four-tread gradatio (life → light → darkness → the darkness’s failure) and 1:4–5 at the far pole of the v. 4 / v. 14 foyer bracket."
 date: 2026-07-26
-revised: 2026-08-27
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -10,8 +10,9 @@ sectionNumber: 2
 verseStart: 4
 verseEnd: 5
 sectionType: framing
+study: 29
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   - src: ./jn1-4-5-gradatio-staircase.svg
@@ -19,8 +20,8 @@ diagram:
     caption: "The gradatio staircase: life → light → darkness → the darkness’s failure, each tread taking up the previous clause’s last key word by anadiplosis, across the four registers ontology / anthropology / cosmology / soteriology."
     position: anchor
   - src: ./jn1-4-5-foyer-pole.svg
-    alt: "The v. 4 / v. 14 foyer pole: a single bracket from the near pole, John 1:4–5, to the far pole, John 1:14 — the life-and-light of v. 4 answered by the Word-made-flesh whose glory is beheld at v. 14, light and glory one divine self-disclosure. The near half of the bracket is solid with a filled node (the shared pole-content established); the far half is dashed with a hollow ring (the composed-frame claim held provisional, completing at 1:14)."
-    caption: "The v. 4 / v. 14 foyer pole: the light of v. 4 answered by the glory of v. 14 — one divine self-disclosure. The near pole solid and established, the far pole dashed and provisional, completing at 1:14."
+    alt: "The v. 4 / v. 14 foyer pole: a single bracket from the near pole, John 1:4–5, to the far pole, John 1:14 — the life-and-light of v. 4 answered by the Word-made-flesh whose glory is beheld at v. 14, light and glory one divine self-disclosure. The near half of the bracket is solid with a filled node (the shared pole-content established); the far half is dashed with a hollow ring (the composed-frame claim, still open)."
+    caption: "The v. 4 / v. 14 foyer pole: the light of v. 4 answered by the glory of v. 14 — one divine self-disclosure. The near pole is solid and established; the far pole is dashed, because the composed pair is still open."
     position: anchor
 ---
 The exegesis of these two verses works clause by clause, but it does not work in a vacuum. It operates on a unit whose composition is deliberate and, in large part, already established — by the evangelist, and by the readings of the Prologue this commentary has already settled. That composition has two dimensions working at once. The first is *synchronic*: the shape of the unit as a standing whole — the internal staircase of terms, and the unit's placement within the frame the Prologue's opening throws across the whole. The second is *diachronic*: the temporal spine running through the unit, the patterned movement of its verbs from eternal being through present shining to completed act. This section takes the first; the [run of tenses](/commentary/john/1-4-to-5/03-macro-tense-run/) follows, and how the two are held together — for they are not alternatives, and not duplicates — is the burden of the section [after that](/commentary/john/1-4-to-5/04-coordinate-articulation/). None of this re-argues the clause-level readings; those are settled, and are set out in the exegesis that follows.
@@ -53,9 +54,9 @@ The foyer is framed. At one pole of the frame stands the life-and-light of verse
 
 <!-- diagram -->
 
-The further claim — that verse 4 and verse 14 are a *composed* pair, an inclusio the evangelist deliberately set to frame the Prologue — is a different kind of claim, and it is held here with high but provisional confidence. The distinction matters and is worth stating plainly, because it is the sort of thing commentaries usually leave implicit: what Dodd grounds is *what the two poles share*, not *that they were composed as a bracket*. The compositional pairing is not, as yet, attested by any source this commentary has engaged, and the commentary does not manufacture the difference away. Confirmation is reserved for the commentary's own engagement with verse 14, where that verse receives its full treatment and the frame can be closed from the other end; the movement expected there is upward, as the later work completes the Prologue's shape. Until then the reading stands as it is: strong, load-bearing for the unit's placement, and openly provisional in its compositional register.
+The further claim — that verse 4 and verse 14 are a *composed* pair, an inclusio the evangelist deliberately set to frame the Prologue — is a different kind of claim, and it is held with high confidence, but is still open. The distinction matters and is worth stating plainly, because it is the sort of thing commentaries usually leave implicit: what Dodd grounds is *what the two poles share*, not *that they were composed as a bracket*. No source read directly states the compositional pairing, and the commentary does not manufacture the difference away. It is [this commentary's own reading](/commentary/john/1-14-to-18/07-foyers-inner-pair/), weighed from the far end at verse 14. It is strong, and it bears on where this unit is placed in the Prologue; and it is open.
 
-The unit's synchronic architecture therefore has two strengths held at two confidences — the internal staircase, which is as secure as a compositional observation becomes, and the placement in the foyer's frame, which is strong but awaits its confirmation. Both are load-bearing in what follows, and the distinction between them is not a hedge but a disclosure: the reader is shown which of the unit's architectural claims rests on evidence complete in itself and which rests on work the commentary has not yet done. The [one life traced from creation to the Word made flesh](/commentary/john/1-4-to-5/14-one-life-arc/) is the theological reach of that frame, and it is drawn out where the commentary gathers its theological implications, not here.
+The unit's synchronic architecture therefore has two strengths held at two confidences — the internal staircase, which is as secure as a compositional observation becomes, and the placement in the foyer's frame, which is strong but still open. Both are load-bearing in what follows, and the distinction between them is not a hedge but a disclosure: the reader is shown which of the unit's architectural claims many readers share, and which is the commentary's own. The [one life traced from creation to the Word made flesh](/commentary/john/1-4-to-5/14-one-life-arc/) is the theological reach of that frame, and it is drawn out where the commentary gathers its theological implications, not here.
 
 With the shape of the unit established, the architecture turns from what stands to what moves: beneath the same four treads runs a marked sequence of tenses, and it is [that run](/commentary/john/1-4-to-5/03-macro-tense-run/) — imperfect, present, aorist — that gives the standing shape its time.
 
@@ -65,6 +66,6 @@ With the shape of the unit established, the architecture turns from what stands 
 
 [^composition]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), pp. 112–113 — the "rhythmical prose" reading, and the linked clauses of verses 4–5 read as a single paced block; Leon Morris, *The Gospel according to John*, rev. ed. (New International Commentary on the New Testament; Eerdmans, 1995), pp. 63–64; C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), pp. 149–151 — the "unified rhythmical prose" verdict. The reconstructions that would explain the unit's shape by recovering a pre-Gospel hymn or source are surveyed in the commentary's account of the [coordinate architecture](/commentary/john/1-4-to-5/04-coordinate-articulation/) and are not adopted: their observation — that the material is elevated, rhythmic, and groupable — is received at the level of the received text, while their account of how it came to be is declined.
 
-[^foyer]: Carson, *John* — the Prologue as the foyer of the Gospel, and, at pp. 110–111, the foyer grid mapping each of this unit's treads to its later development (1:4a → 5:26; 1:4b → 8:12; 1:5a → 3:19; 1:5b → 12:35). The strong form of the foyer claim — that the Prologue does not merely summarize the Gospel's themes but originates them — is held provisionally in this commentary, and John 1:4–5 contributes substantially to it.
+[^foyer]: Carson, *John* — the Prologue as the foyer of the Gospel, and, at pp. 110–111, the foyer grid mapping each of this unit's treads to its later development (1:4a → 5:26; 1:4b → 8:12; 1:5a → 3:19; 1:5b → 12:35). The strong form of the foyer claim — that the Prologue does not merely summarize the Gospel's themes but originates them — is still open in this commentary, and John 1:4–5 contributes substantially to it.
 
-[^dodd]: C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge, 1953), p. 207, within the discussion at pp. 206–207 (of the δόξα beheld at verse 14: "there is here no longer any thought of visible light or radiance accompanying Christ in His earthly life; but not less really … the divine presence and power were apprehensible by those who had the faculty of faith"), 307 ("the Logos is the union of life and light"). Engaged directly, and at this point only: Dodd grounds the substantive identity of the light of verse 4 with the glory of verse 14 — one divine self-disclosure — and is not enlisted for the further claim that the two verses were composed as a frame, which he does not make. That claim's confirmation is reserved for the commentary's treatment of verse 14.
+[^dodd]: C. H. Dodd, *The Interpretation of the Fourth Gospel* (Cambridge, 1953), p. 207, within the discussion at pp. 206–207 (of the δόξα beheld at verse 14: "there is here no longer any thought of visible light or radiance accompanying Christ in His earthly life; but not less really … the divine presence and power were apprehensible by those who had the faculty of faith"), 307 ("the Logos is the union of life and light"). Engaged directly, and at this point only: Dodd grounds the substantive identity of the light of verse 4 with the glory of verse 14 — one divine self-disclosure — and is not enlisted for the further claim that the two verses were composed as a frame, which he does not make.

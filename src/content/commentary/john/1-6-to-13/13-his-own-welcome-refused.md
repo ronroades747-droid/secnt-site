@@ -2,7 +2,7 @@
 title: "Exegesis: εἰς τὰ ἴδια ἦλθεν — His Own, and the Welcome Refused"
 description: "John 1:11: he came to what was his own — the world as his estate, Israel as his household — and his own people did not welcome him."
 date: 2026-09-28
-revised: 2026-11-08
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 13
 verseStart: 11
 verseEnd: 11
 sectionType: exegesis
+study: 45
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-6-13-concentric-articulation.svg
@@ -60,7 +61,7 @@ And its direction is the enfleshed arrival, so the verse's pointing toward verse
 
 Ridderbos supplies the two sides of the resolution in one sentence. What the evangelist pictures is "the actual historical situation," but he pictures it "against the all-determining background of the eternal Word."[^ridderbos-historical] McHugh's complementary double meaning — the reception of the Word under the old covenant, repeated at the coming of the Word made flesh — is received as reaching the same place from other grounds.[^mchugh-double] So is Schnackenburg's layered answer, conditional on his account of the underlying hymn: the hymn speaking of the Word's coming to the world of human darkness, the evangelist understanding the verse of the historical coming.[^schnackenburg-layered] This is where the old disjunction was said to bite hardest. It bites, and the calibration holds it.
 
-One alternative is declined. Barth offers as possible, without adopting it, that the verb "is simply governed by the concrete figure of the one who returns to his homeland," and "does not have any significance beyond" the coming of verse 9.[^barth-deflationary] That reading leaves the Prologue's first punctual verb of coming idle. The reading of ἦλθεν as the one advent is held with high confidence, and no higher, because it rests on the working calibration, whose full assessment belongs to the treatment of verse 14.
+One alternative is declined. Barth offers as possible, without adopting it, that the verb "is simply governed by the concrete figure of the one who returns to his homeland," and "does not have any significance beyond" the coming of verse 9.[^barth-deflationary] That reading leaves the Prologue's first punctual verb of coming idle. The reading of ἦλθεν as the one advent is held with high confidence, and no higher, because it rests on the working calibration, which is itself held with high confidence.
 
 ## A welcome refused
 
@@ -112,7 +113,7 @@ The tradition states the same guard in its own forms. Carson, in passing: "there
 
 The verse thus lands as one teachable claim. He came to what was his own — the world he had made — and his own people, the people God had made his own and taught by the law and the prophets, did not welcome him. It is the same refusal the darkness made and the world made, now at its most personal. It is not a stranger unrecognized, but a rightful owner turned away at the door of his own house, by the household that knew his name. And the sentence that grieves Israel's refusal is the same sentence that calls the whole world his: he came first to Israel, but he was never only Israel's.
 
-It is the seed of the Gospel's first half — the public ministry the Prologue here summarizes in a verse, and its verdict at 12:37–41. It is the seed, too, of the hinge at 13:1, where his own are named again and, this time, loved to the end (held provisional at the Gospel's register). Nor is the refusal the last word: the very next verse begins with those who received him.
+It is the seed of the Gospel's first half — the public ministry the Prologue here summarizes in a verse, and its verdict at 12:37–41. It is the seed, too, of the hinge at 13:1, where his own are named again and, this time, loved to the end (a reading still open, since it concerns the whole Gospel). Nor is the refusal the last word: the very next verse begins with those who received him.
 
 [^ridderbos-low]: Herman N. Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), p. 45.
 
@@ -122,7 +123,7 @@ It is the seed of the Gospel's first half — the public ministry the Prologue h
 
 [^bultmann-possession]: Rudolf Bultmann, *The Gospel of John: A Commentary*, trans. G. R. Beasley-Murray (Westminster, 1971), p. 56 n. 1 — τὰ ἴδια "cannot here mean 'home, homeland' … but only 'property, possession.'"
 
-[^barth-belongs]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), pp. 67–68.
+[^barth-belongs]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), pp. 67–68.
 
 [^carson-people]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 125.
 

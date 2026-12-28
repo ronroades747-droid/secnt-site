@@ -15,6 +15,16 @@
 // Visibility: a lecture is an episode when it and the commentary entry it
 // teaches are both visible by secnt.org's own gate (isVisible), so draft
 // staging works here exactly as it does there.
+//
+// THE STUDY LECTURES (corpus FWI-196; the Editor's ruling of 26 Dec 2026, "one
+// in, one out"). The lectures are being redone from the numbered studies. A new
+// one is marked `studyLecture: true` and takes the place of the old lecture on
+// the same study, in the same file, so publishing it removes the old one. The
+// new ones form a season of their own, "The Studies", each numbered as its
+// study is; the old ones keep the season and the number they have always had,
+// however many have gone. The old introduction to a section stands at the
+// section's own address, and leaves when the Lecture on that section's
+// "Introduction to the Section" is published.
 import { getCollection } from 'astro:content';
 import { SITE, isVisible, normalizeId, closingRank } from '../../src/lib/site';
 
@@ -25,8 +35,8 @@ export const PODCAST = {
   title: 'SECNT Lectures',
   description:
     'Video lectures from the Systematic Evangelical Commentaries on the New Testament. ' +
-    'Each lecture teaches one section of the written Commentary at expositional depth, ' +
-    'for pastors, teachers and seminary students, and links to the Commentary it teaches ' +
+    'Each lecture teaches one of the studies behind the written Commentary, ' +
+    'for pastors, teachers and seminary students, and links to the study it teaches ' +
     'at secnt.org. Free to watch and share under CC BY 4.0, with no advertising.',
   author: SITE.author,
   language: 'en',
@@ -71,7 +81,7 @@ export function durationSeconds(d?: string): number | null {
 export type Unit = {
   id: string; // commentary unit id, e.g. john/1-1-to-3
   number: number; // 1-based, in canonical order (the feed's season)
-  passageLabel: string; // "John 1:1–3"
+  passageLabel: string; // "John 1:1–3"; "The Studies"
   title: string; // the unit landing's title
 };
 
@@ -80,18 +90,25 @@ export type Episode = {
   section: any; // the commentary entry it teaches
   sectionId: string;
   unit: Unit;
-  numberInUnit: number; // "Lecture N" within the unit (the feed's episode)
+  numberInUnit: number; // "Lecture N" within the unit, or the study's number (the feed's episode)
+  isStudy: boolean; // a new Lecture, made from a study
+  label: string; // "Lecture 7" or "Study 7"
   passageLabel: string; // the section's own verses where given, else the unit's
   path: string;
   prev: Episode | null;
   next: Episode | null;
 };
 
-let cache: { units: Unit[]; episodes: Episode[] } | null = null;
+/** The seasons 1–5 are the old lectures', by unit; the next is the studies'. */
+const STUDIES: Unit = { id: 'studies', number: 6, passageLabel: 'The Studies', title: 'The Studies' };
+
+let cache: { units: Unit[]; episodes: Episode[]; moved: [string, string][] } | null = null;
 
 export async function getEpisodes() {
   if (cache) return cache;
   const commentary = await getCollection('commentary');
+  // Every lecture ever published holds its number, visible or not.
+  const everTaught = new Set((await getCollection('lectures')).map((l) => normalizeId(l.data.sectionRef.id)));
   const lectures = (await getCollection('lectures')).filter(isVisible);
   const volumes = await getCollection('volumes');
   const byId = new Map(commentary.map((c) => [c.id, c]));
@@ -109,35 +126,48 @@ export async function getEpisodes() {
 
   const units: Unit[] = [];
   const episodes: Episode[] = [];
-  for (const landing of landings) {
+  const studies: Episode[] = [];
+  const moved: [string, string][] = [];
+  for (const [unitIndex, landing] of landings.entries()) {
     const book = landing.data.book;
     const bookDisplay = volumes.find((v) => v.data.book === book)?.data.bookDisplay ?? book;
     const sections = commentary
       .filter((c) => c.id.startsWith(landing.id + '/') && isVisible(c))
       .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber);
-    const taught = [landing, ...sections].filter((c) => lectureFor.has(c.id));
+    // The old introduction leaves when its successor is published.
+    const intro = sections.find((c) => c.data.sectionType === 'introduction' && lectureFor.get(c.id)?.data.studyLecture);
+    if (intro) moved.push([episodePath(landing.id), episodePath(intro.id)]);
+    // `introduction` pages are newer than the old lectures, and took no number.
+    const numbered = [landing, ...sections].filter((c) => everTaught.has(c.id) && c.data.sectionType !== 'introduction');
+    const taught = [landing, ...sections].filter((c) => lectureFor.has(c.id) && !(intro && c.id === landing.id));
     if (taught.length === 0) continue;
 
     const unit: Unit = {
       id: landing.id,
-      number: units.length + 1,
+      number: unitIndex + 1,
       passageLabel: `${bookDisplay} ${landing.data.passageRef}`,
       title: landing.data.title,
     };
-    units.push(unit);
+    if (taught.some((c) => !lectureFor.get(c.id)!.data.studyLecture)) units.push(unit);
 
-    taught.forEach((section, i) => {
+    taught.forEach((section) => {
       const d = section.data;
       const verses =
         d.sectionType !== 'unit-landing' && d.verseStart != null
           ? `${d.chapter}:${d.verseStart}${d.verseEnd != null && d.verseEnd !== d.verseStart ? `–${d.verseEnd}` : ''}`
           : d.passageRef;
-      episodes.push({
-        lecture: lectureFor.get(section.id),
+      const lecture = lectureFor.get(section.id)!;
+      const isStudy = lecture.data.studyLecture;
+      if (isStudy && d.study == null) throw new Error(`${section.id}: a study lecture needs a numbered study.`);
+      const n = isStudy ? d.study! : numbered.findIndex((c) => c.id === section.id) + 1;
+      (isStudy ? studies : episodes).push({
+        lecture,
         section: byId.get(section.id),
         sectionId: section.id,
-        unit,
-        numberInUnit: i + 1,
+        unit: isStudy ? STUDIES : unit,
+        numberInUnit: n,
+        isStudy,
+        label: `${isStudy ? 'Study' : 'Lecture'} ${n}`,
         passageLabel: `${bookDisplay} ${verses}`,
         path: episodePath(section.id),
         prev: null,
@@ -145,11 +175,15 @@ export async function getEpisodes() {
       });
     });
   }
+  if (studies.length > 0) {
+    units.push(STUDIES);
+    episodes.push(...studies.sort((a, b) => a.numberInUnit - b.numberInUnit));
+  }
   episodes.forEach((e, i) => {
     e.prev = episodes[i - 1] ?? null;
     e.next = episodes[i + 1] ?? null;
   });
 
-  cache = { units, episodes };
+  cache = { units, episodes, moved };
   return cache;
 }

@@ -2,7 +2,7 @@
 title: "Bibliography"
 description: "The works the commentary consulted in reading John 1:1–18, across its four units and its Summary and Conclusion, gathered into one list. Grouped by class and set in SBL form, each line written from the title page and copyright page of the copy the commentary read."
 date: 2026-12-08
-revised: 2026-12-13
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–18"
@@ -225,6 +225,8 @@ Wallace, Daniel B. *Greek Grammar beyond the Basics: An Exegetical Syntax of the
 Zerwick, Max, and Mary Grosvenor. *A Grammatical Analysis of the Greek New Testament*. 5th rev. ed. Rome: Editrice Pontificio Istituto Biblico, 1996.
 
 ## Ancient Sources
+
+Athanasius. *St. Athanasius: Select Works and Letters*. Edited by Archibald Robertson. A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series 4. New York: Christian Literature Company, 1892.
 
 Chrysostom, John. *The Homilies of S. John Chrysostom, Archbishop of Constantinople, on the Gospel of St. John*. Part 1, Homilies 1–41. Translated by G. T. Stupart. Library of Fathers of the Holy Catholic Church. Oxford: John Henry Parker; London: F. and J. Rivington, 1848.
 

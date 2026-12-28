@@ -2,7 +2,7 @@
 title: "Exegesis: Τὸ φῶς τῶν ἀνθρώπων — Anthropology, the Light of Men"
 description: "The second clause (1:4b): the life-light identification, the sense of φῶς, and the universal scope and plenary genitive of “the light of men.”"
 date: 2026-08-10
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -10,8 +10,9 @@ sectionNumber: 7
 verseStart: 4
 verseEnd: 4
 sectionType: exegesis
+study: 26
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -33,7 +34,7 @@ The composite is anchored from the divine side, and the anchoring is a firm and 
 
 The genitive τῶν ἀνθρώπων is universal and categorical. It names the whole human race, every human being without distinction, and it names humanity *as a class*. The article is generic — "of men as a class … not of individuals only" (Westcott)[^westcott] — and the phrase "must refer to the whole human race," as McHugh puts it, pointing forward to the Prologue's own confirmation: at 1:9 the same light enlightens πάντα ἄνθρωπον, "every human being," distributively, and at 8:12 it will be named at the cosmic register, the light τοῦ κόσμου.[^scope] The move from verse 3 to verse 4b is a deliberate narrowing within creation: from the πάντα of "all things came to be through him" to the τῶν ἀνθρώπων of "the light *of men*" — the aperture closes from the whole created order to the one creature to whom the life is *light*, the creature capable of response (Brown).[^narrowing]
 
-Two narrowings are refused. The scope is *not* restricted to Israel or the covenant people. Whether the light's reception runs first through Israel is a real question — it is raised by the Prologue's own "He came to what was his own" (1:11), and the sources split on it, Harris reading "his own" as Israel, Schnackenburg leaning to mankind with Israel as representative — but it is a *reception* question, and it is held for this commentary's treatment of verse 11, without narrowing the scope fixed here.[^israel] And the scope is *not* restricted to the elect or to believers. The soteriologically restricted reading fails at every register — the generic article names a class, not a roll of recipients; 1:9's "every human being" distributes the class exhaustively; and the Prologue's own progression requires the universal here, precisely so that the discriminations of 1:11–13 can land with their intended weight. It fails even at its own commonly cited source: Calvin, read directly, is decisively *not* a witness for a restricted light at this verse — his comment runs the other way, to a light "diffused over all mankind," reaching every human being.[^calvin]
+Two narrowings are refused. The scope is *not* restricted to Israel or the covenant people. Whether the light's reception runs first through Israel is a real question — it is raised by the Prologue's own "He came to what was his own" (1:11), and the sources split on it, Harris reading "his own" as Israel, Schnackenburg leaning to mankind with Israel as representative — but it is a *reception* question, and it does not narrow the scope fixed here. This commentary reads "his own people" at verse 11 as Israel, [first, but not only](/commentary/john/1-6-to-13/18-israel-first-not-only/).[^israel] And the scope is *not* restricted to the elect or to believers. The soteriologically restricted reading fails at every register — the generic article names a class, not a roll of recipients; 1:9's "every human being" distributes the class exhaustively; and the Prologue's own progression requires the universal here, precisely so that the discriminations of 1:11–13 can land with their intended weight. It fails even at its own commonly cited source: Calvin, read directly, is decisively *not* a witness for a restricted light at this verse — his comment runs the other way, to a light "diffused over all mankind," reaching every human being.[^calvin]
 
 ## The genitive — the light *for* humanity and humanity's *own* light
 
@@ -59,7 +60,7 @@ The anthropology tread thus lands as one teachable claim: the divine life the Wo
 
 [^narrowing]: Brown, *John (I–XII)*, pp. 8 and 10. Brown registers the narrowing in his notes on the Prologue's own later lines — at v. 7, "the concern has shifted from the 'all things' of vs. 3 to the sphere of men" (p. 8), and at v. 10, the world as "only that part of creation that is capable of response, the world of men" (p. 10) — and the movement he names there is the one this clause enacts first. The narrowing is compositional, not restrictive: nothing is subtracted from the πάντα of v. 3; rather the one creature for whom the life is *light* is brought into focus.
 
-[^israel]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 30, reading οἱ ἴδιοι at 1:11 as "his own people," the nation of Israel as a whole; Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), pp. 258–261, finding "no compelling reason" for the restriction and leaning to mankind, with Israel as representative. The split is real and is left standing here deliberately: it belongs to the reception question of 1:11, where this commentary will adjudicate it in the next unit. What is fixed on this page is only that the *scope* of 1:4b is not where that question is settled.
+[^israel]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 30, reading οἱ ἴδιοι at 1:11 as "his own people," the nation of Israel as a whole; Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), pp. 258–261, finding "no compelling reason" for the restriction and leaning to mankind, with Israel as representative. The split is real, and it belongs to the reception question of 1:11, where this commentary [reads the words of Israel](/commentary/john/1-6-to-13/13-his-own-welcome-refused/). It does not bear on the *scope* of 1:4b.
 
 [^calvin]: John Calvin, *Commentary on the Gospel according to John*, trans. William Pringle, 2 vols. (Edinburgh: Calvin Translation Society, 1847), 1:31–32 and 1:38. At 1:4 (1:31–32) Calvin reads the light of men as the endowment of understanding with which humanity was created — men "were not created like the beasts, but having been endued with reason, they had obtained a higher rank" — an anthropological-categorical reading, not a soteriological restriction; at 1:9 (1:38) he rejects the restrictive reading explicitly: from this light "the rays are diffused over all mankind," and "There is no man, therefore, whom some perception of the eternal light does not reach." The commentary's point in citing him is precise: the restricted reading is sometimes attributed to the Reformed tradition with Calvin as its supposed anchor, and Calvin, read directly, declines the role.
 

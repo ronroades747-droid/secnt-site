@@ -2,7 +2,7 @@
 title: "The Text: Settling the Working Text, and μονογενὴς θεός at 1:18"
 description: "The working text of John 1:14–18 settled verse by verse, and the 1:18 crux — “only God” against “only Son.”"
 date: 2026-11-03
-revised: 2026-11-17
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +10,9 @@ sectionNumber: 1
 verseStart: 14
 verseEnd: 18
 sectionType: text-critical
+study: 65
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 The exegesis of this unit proceeds on a fixed text, and this first section establishes it. The unit is read on the critical editions' common text, adopted without emendation, for verses 14 through 18 alike. Its agreement with the editions has been checked at first hand: the printed text of the standard critical edition agrees with it word for word.[^na28] What remains is to show how that text was secured, and the work falls at three levels, which are kept distinct throughout. Three points are **resolved** against a named rival: the Baptist's formula at verse 15, the connective at the head of verse 16, and the crux at verse 18, which is decided on two questions, the noun and the article. The rest is **secure**, and is asserted verse by verse. And the questions of meaning that the variants raise are **routed** to the verses where they belong, and are not decided here.
@@ -91,7 +92,7 @@ The scribes favour the anarthrous reading. The article is easily added, and noth
 
 What Gregory adds is that the articular text stood in a fourth-century Greek New Testament and was widespread in use. He does not show that it is earlier than 𝔓⁶⁶'s text, or explain a loss of the article. His witness strengthens the articular reading's external case without reversing the direction of scribal change. The article's case from context, that it would blur verse 1's distinction between ὁ θεός and θεός, depends on how verse 1 is read and on a claim about John's usage.
 
-The anarthrous reading is held with high confidence, provisionally, below the noun. The two earliest papyri divide, and the weight of the Fathers, Gregory's included, runs to the article. The option of leaving the article undecided was considered here too, and declined. Its premise holds, since the editions agree on the anarthrous text, but the evidence still decides: the article's addition is explained, and its loss is not.
+The anarthrous reading is held with high confidence, a step below the noun, and is still open. The two earliest papyri divide, and the weight of the Fathers, Gregory's included, runs to the article. The option of leaving the article undecided was considered here too, and declined. Its premise holds, since the editions agree on the anarthrous text, but the evidence still decides: the article's addition is explained, and its loss is not.
 
 ## The rest of the text
 

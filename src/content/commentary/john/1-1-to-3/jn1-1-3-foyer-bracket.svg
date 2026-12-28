@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 680"
      role="img" aria-labelledby="fbTitle fbDesc" preserveAspectRatio="xMidYMid meet">
   <title id="fbTitle">The Prologue&#8217;s foyer-bracket &#8212; bracket-pairs arcing above the line</title>
-  <desc id="fbDesc">The Prologue&#8217;s opening and closing joined by bracket-pairs arcing above the line &#8212; the Word with God (v. 1) answered by the Word in the Father&#8217;s embrace (v. 18), and the Creator (v. 3) answered by the Exegete (v. 18); a third, provisional pair (v. 4 / v. 14) shown dashed, engaged at John 1:14.</desc>
+  <desc id="fbDesc">The Prologue&#8217;s opening and closing joined by bracket-pairs arcing above the line &#8212; the Word with God (v. 1) answered by the Word in the Father&#8217;s embrace (v. 18), and the Creator (v. 3) answered by the Exegete (v. 18); a third pair (v. 4 / v. 14), still open, shown dashed.</desc>
 
   <style>
     .gk      { font-family:'SBL BibLit','Cardo','Source Serif 4',Georgia,serif; fill:currentColor; }
@@ -32,7 +32,7 @@
   <text class="ink"  x="729" y="176" text-anchor="middle" font-size="21">v. 3 / v. 18</text>
   <path class="crown" d="M712 199 L712 190 L721 194 L729 184 L737 194 L746 190 L746 199 Z"/>
 
-  <text class="metadim" x="710" y="283" text-anchor="middle" font-size="20">engaged at John 1:14</text>
+  <text class="metadim" x="710" y="283" text-anchor="middle" font-size="20">still open</text>
   <path class="crowndim" d="M693 307 L693 298 L702 302 L710 292 L718 302 L727 298 L727 307 Z"/>
 
   <!-- arc-foot Greek (primary ink) -->
@@ -65,6 +65,6 @@
 
   <!-- ===== legend (bottom caption, secondary) ===== -->
   <text class="meta" x="630" y="632" text-anchor="middle" font-size="20">Arcs above the line &#8212; the Prologue&#8217;s shape (the bracket-pairs)</text>
-  <text class="meta" x="630" y="658" text-anchor="middle" font-size="20">Solid = established &#183; dashed = the pair engaged at John 1:14</text>
+  <text class="meta" x="630" y="658" text-anchor="middle" font-size="20">Solid = established &#183; dashed = the pair still open</text>
   <!-- min-font floor re-author, 26 Aug 2026 (FWI-061): sizes lifted to clear 12px at the 836px room -->
 </svg>

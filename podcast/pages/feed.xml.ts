@@ -49,23 +49,29 @@ export const GET: APIRoute = async () => {
     const url = podcastUrl(e.path);
     const commentary = commentaryHref(e.sectionId);
     const secs = durationSeconds(l.duration);
+    const place = e.isStudy
+      ? `${e.label} · ${e.passageLabel}.`
+      : `${e.passageLabel} · Lecture ${e.numberInUnit} of the ${e.unit.passageLabel} unit.`;
+    const read = e.isStudy ? 'Read the study' : 'Read the commentary';
     const plain =
-      `${e.passageLabel} · Lecture ${e.numberInUnit} of the ${e.unit.passageLabel} unit.` +
+      place +
       (l.description ? ` ${l.description}` : '') +
-      ` Read the commentary: ${commentary}`;
+      ` ${read}: ${commentary}`;
     const html =
-      `<p>${esc(e.passageLabel)} · Lecture ${e.numberInUnit} of the ${esc(e.unit.passageLabel)} unit.</p>` +
+      `<p>${esc(place)}</p>` +
       (l.description ? `<p>${esc(l.description)}</p>` : '') +
-      `<p><a href="${esc(commentary)}">Read the commentary: ${esc(e.section.data.title)}</a></p>` +
+      `<p><a href="${esc(commentary)}">${read}: ${esc(e.section.data.title)}</a></p>` +
       `<p><a href="${esc(url)}">Watch on the lecture site</a></p>`;
     return [
       '    <item>',
       // The passage leads every episode title (Gate 5, ruling 6): four
       // lectures share "Introduction: Framing and Orientation", and an app's
       // list shows the title alone.
-      `      <title>${esc(`${e.passageLabel} · ${l.title}`)}</title>`,
+      `      <title>${esc(`${e.isStudy ? e.label : e.passageLabel} · ${l.title}`)}</title>`,
       `      <link>${esc(url)}</link>`,
-      `      <guid isPermaLink="false">${esc(url)}</guid>`,
+      // A new Lecture stands at the old one's address, so it needs a guid of
+      // its own, or apps take it for the old episode and do not announce it.
+      `      <guid isPermaLink="false">${esc(e.isStudy ? `${url}#study-${e.numberInUnit}` : url)}</guid>`,
       `      <pubDate>${l.date.toUTCString()}</pubDate>`,
       `      <description>${cdata(plain)}</description>`,
       `      <content:encoded>${cdata(html)}</content:encoded>`,

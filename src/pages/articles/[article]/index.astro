@@ -10,7 +10,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import PageDates from '../../../components/PageDates.astro';
 import PageRecord from '../../../components/PageRecord.astro';
-import { articleUrl, isVisible } from '../../../lib/site';
+import { articleUrl, isVisible, ARTICLES_URL } from '../../../lib/site';
 import { pageVersions, versionUrl, cite, articleOrigin } from '../../../lib/record';
 import { articlePassages } from '../../../lib/onward';
 
@@ -47,7 +47,7 @@ const citation = cite({
 // article" line. The thesis names none yet (the Editor, 14 Nov 2026: "none
 // for now"), so nothing shows.
 const related = await articlePassages(d.passages);
-const crumbs = [{ label: 'Articles', href: '/articles/' }, { label: d.title }];
+const crumbs = [{ label: 'Articles', href: ARTICLES_URL }, { label: d.title }];
 
 const pdfMeta = d.pdf
   ? [d.pdf.pages && `${d.pdf.pages} pages`, d.pdf.sizeMB && `${d.pdf.sizeMB} MB`]

@@ -2,7 +2,7 @@
 title: "Theology: Personal Fellowship and the Doctrine of the Trinity"
 description: "Locus Two: personal fellowship between the Word and God, doctrinally articulated on the grounds of v. 1b (πρὸς τὸν θεόν), with forward gesture to Trinitarian articulation."
 date: 2026-06-27
-revised: 2026-06-28
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -10,8 +10,9 @@ sectionNumber: 15
 verseStart: 1
 verseEnd: 3
 sectionType: theology
+study: 17
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -45,4 +46,4 @@ What the second clause establishes and the doctrine of the immanent Trinity now 
 
 [^adintra]: Bavinck, *Reformed Dogmatics*, 2: ch. 6, §231 (p. 332): "There could be no distinction *ad extra* in the unity of the divine being, if there were no distinction *ad intra*."
 
-[^register]: The relational reading is held at high confidence, on the convergence carried at the treatment of the second clause and the synthesis of verse 1's two guards. The development into the immanent Trinity rests additionally on Bavinck's doctrine of the Trinity, which supplies the disciplined dogmatic form the clause's predication requires — the persons distinguished by relation and not by substance, the distinction eternal and not acquired, the one essence shared wholly and undividedly. The development adds no new exegetical risk so long as it stays tethered to the relational reading the exegesis fixed; what would shift it is only what would shift that tether. The full doctrine of the processions and the relations of origin reaches past the unit's own ground and is carried forward to the locus that engages the Word's full deity, where the sources are in hand.
+[^register]: The relational reading is held at high confidence, on the convergence carried at the treatment of the second clause and the synthesis of verse 1's two guards. The development into the immanent Trinity rests additionally on Bavinck's doctrine of the Trinity, which supplies the disciplined dogmatic form the clause's predication requires — the persons distinguished by relation and not by substance, the distinction eternal and not acquired, the one essence shared wholly and undividedly. The development adds no new exegetical risk so long as it stays tethered to the relational reading the exegesis fixed. The full doctrine of the processions and the relations of origin reaches past the unit's own ground and is carried forward to the locus that engages the Word's full deity, where the sources are in hand.

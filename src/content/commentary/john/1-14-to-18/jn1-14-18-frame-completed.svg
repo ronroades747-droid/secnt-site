@@ -1,7 +1,7 @@
 <svg viewBox="0 0 1440 1000" xmlns="http://www.w3.org/2000/svg"
      role="img" aria-labelledby="fcTitle fcDesc" preserveAspectRatio="xMidYMid meet">
-  <title id="fcTitle">The Prologue's frame closing in v. 18: two brackets closing at their far pole, the θεός inclusio, an echo inside the frame, and the hinge left open.</title>
-  <desc id="fcDesc">The Prologue's frame closing in v. 18. Two solid brackets arch over the whole Prologue to their far pole: v. 1 to v. 18, the bosom of the Father in v. 18 rendering "with God" in v. 1; and v. 3 to v. 18, the creator and the one who makes God known. The θεός inclusio — θεὸς ἦν ὁ λόγος (v. 1) and μονογενὴς θεός (v. 18) — is drawn solid. Inside the frame, v. 3 and v. 17 are drawn as a lighter echo at ἐγένετο, not a third bracket: all things came to be through him; the grace and the truth came to be through Jesus Christ. The frame's hinge, v. 1 to v. 14 — the Word who was God, the Word become flesh — is drawn dashed and dimmed and labelled as a question still to be settled. The figure has no centre and no fold.</desc>
+  <title id="fcTitle">The Prologue's frame closing in v. 18: two brackets closing at their far pole, the θεός inclusio, an echo inside the frame, and the hinge.</title>
+  <desc id="fcDesc">The Prologue's frame closing in v. 18. Two solid brackets arch over the whole Prologue to their far pole: v. 1 to v. 18, the bosom of the Father in v. 18 rendering "with God" in v. 1; and v. 3 to v. 18, the creator and the one who makes God known. The θεός inclusio — θεὸς ἦν ὁ λόγος (v. 1) and μονογενὴς θεός (v. 18) — is drawn solid. Inside the frame, v. 3 and v. 17 are drawn as a lighter echo at ἐγένετο, not a third bracket: all things came to be through him; the grace and the truth came to be through Jesus Christ. The frame's hinge, v. 1 to v. 14 — the Word who was God, the Word become flesh — is drawn dashed and dimmed, as a correspondence and not a third bracket. The figure has no centre and no fold.</desc>
   <style>
     /* --- family theming interface: light page renders from in-file fallbacks;
            dark slide renders when the host sets color / --color-gold / --color-meta / --color-goldtext --- */
@@ -72,7 +72,7 @@
   <circle class="pring" cx="212" cy="656" r="7"/>
   <circle class="pring" cx="870" cy="656" r="7"/>
   <text class="lbl" x="560" y="752" text-anchor="middle" font-size="21">v. 1 / v. 14 — the Word who was God, the Word become flesh</text>
-  <text class="note" x="560" y="778" text-anchor="middle" font-size="21">the frame's hinge · a question still to be settled</text>
+  <text class="note" x="560" y="778" text-anchor="middle" font-size="21">the frame's hinge · a composed correspondence</text>
 
   <!-- the θεός inclusio, solid -->
   <path class="arcI" d="M110 656 C110 920 1330 920 1330 656"/>
@@ -82,5 +82,5 @@
   <text class="note" x="720" y="914" text-anchor="middle" font-size="21">a figure of the received text</text>
 
   <!-- ================= synthesis ================= -->
-  <text class="desc" x="720" y="976" text-anchor="middle" font-size="22">The frame closes in its last verse — the end answers the beginning, with an echo inside it and its hinge still to be settled.</text>
+  <text class="desc" x="720" y="976" text-anchor="middle" font-size="22">The frame closes in its last verse — the end answers the beginning, with an echo inside it and its hinge at verse 14.</text>
 </svg>

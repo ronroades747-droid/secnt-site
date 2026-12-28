@@ -2,6 +2,7 @@
 title: "Theology: Begotten of God — The Word Gives and God Begets"
 description: "The theology of v. 13: begotten of God — the Word gives, and God begets."
 date: 2026-10-08
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -9,8 +10,9 @@ sectionNumber: 20
 verseStart: 6
 verseEnd: 13
 sectionType: theology
+study: 60
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -72,6 +74,6 @@ How that one act stands within the whole advent the passage tells, and the door 
 
 [^cyril-bounds]: Cyril of Alexandria, *Commentary on John* 1.9, in Joel C. Elowsky, ed., *John 1–10* (Ancient Christian Commentary on Scripture; IVP, 2006), p. 38: the evangelist "needs to exercise additional caution … in case anyone should suppose that they are in truth born of the essence of God the Father and arrive at an exact likeness with the Only Begotten."
 
-[^barth-summons]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 82.
+[^barth-summons]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 82.
 
 [^carson-refrain]: D. A. Carson, *The Gospel according to John* (Pillar New Testament Commentary; Eerdmans, 1991), p. 126. The sentence opens "In fact,". Carson sets it after reporting both orders — faith as "the logical and temporal condition of the new birth", and "precisely the reverse" — and adopting neither.

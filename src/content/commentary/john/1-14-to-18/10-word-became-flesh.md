@@ -2,7 +2,7 @@
 title: "Exegesis: Καὶ ὁ λόγος σὰρξ ἐγένετο — The Word, Remaining the Word, Became Flesh"
 description: "John 1:14a: the Word became flesh — the Word who was with God, remaining the Word, came to be what he was not."
 date: 2026-11-11
-revised: 2026-11-17
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -11,6 +11,7 @@ verseStart: 14
 verseEnd: 14
 sectionType: exegesis
 tocGroup: "Part one — the confession (1:14)"
+study: 66
 license: CC-BY-4.0
 hasLecture: true
 draft: false
@@ -99,7 +100,7 @@ The return of the name binds the clause to verse 1, [at the movement's front edg
 
 Barth notes that "here for the first time since v. 1 the term ho logos reappears". Schnackenburg makes the name's return "already a link with v. 1", and Brown observes that "Verses 14 and 1 are the only two verses in the hymn that mention “the Word” specifically."[^return] Ridderbos names what the link does: "now the entire focus is on the self-identification of the Word with the man Jesus of Nazareth." Köstenberger makes it the purpose of the whole movement: "To identify Jesus explicitly with the Word is the major purpose of 1:14–18."[^identify]
 
-McHugh observes that here "ὁ λόγος reappears, just once, and for the last time in the Gospel, as a proper name."[^last] The Greek bears him out: the word comes many more times in John, but never again as the name of the Word. The observation is recorded here, and what McHugh draws from it is not ruled on. The verse that names the Word for the last time also [closes the frame](/commentary/john/1-14-to-18/05-frame-completed/) that verse 1 opened, and how verse 1 and verse 14 stand to each other within that frame is left open.
+McHugh observes that here "ὁ λόγος reappears, just once, and for the last time in the Gospel, as a proper name."[^last] The Greek bears him out: the word comes many more times in John, but never again as the name of the Word. The observation is recorded here, and what McHugh draws from it is not ruled on. The verse that names the Word for the last time also [closes the frame](/commentary/john/1-14-to-18/05-frame-completed/) that verse 1 opened, and verse 14 [answers verse 1](/commentary/john/summary-and-conclusion/#figure-what-answers-verse-1-and-where-the-prologue-restates) within that frame, as its hinge.
 
 ## The church's reception, at its registers
 
@@ -149,7 +150,7 @@ How firmly each is held:
 
 [^same]: Barrett, *St John*, p. 164 — "only if v. 13 is regarded as an interpolation by a different writer is it reasonable to think that the word will bear a different meaning here from that which it has in v. 14". Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 32 — "As in v. 14, σάρξ has no negative overtones".
 
-[^barthsarx]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), pp. 87–88. He places 1:13 in "a third series of passages (1:13; 3:6; 8:15)" in which sarx "is unmistakably human nature in its exclusively hostile opposition to God or the Spirit", and continues: "One can hardly suppose that directly after the pregnant use in 1:13 sarx has here the first and neutral sense. We shall thus stay with the third series." The bound is at p. 92: "it may be called, with Paul in Rom. 8:3, the homoiōma sarkos hamartias, but not sarx hamartias."
+[^barthsarx]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), pp. 87–88. He places 1:13 in "a third series of passages (1:13; 3:6; 8:15)" in which sarx "is unmistakably human nature in its exclusively hostile opposition to God or the Spirit", and continues: "One can hardly suppose that directly after the pregnant use in 1:13 sarx has here the first and neutral sense. We shall thus stay with the third series." The bound is at p. 92: "it may be called, with Paul in Rom. 8:3, the homoiōma sarkos hamartias, but not sarx hamartias."
 
 [^transferral]: Craig S. Keener, *The Gospel of John: A Commentary*, 2 vols. (Grand Rapids: Baker Academic, 2012; first published Hendrickson, 2003), p. 405 — "The narrative’s logic implies a transferral: the Word that had been forever “with God” (1:1–2) became “flesh” (1:14) so others could be born not from flesh but from God (1:13; cf. 3:6)."
 

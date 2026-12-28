@@ -2,7 +2,7 @@
 title: "Exegesis: Ἰωάννης μαρτυρεῖ περὶ αὐτοῦ — The Witness Who Still Speaks"
 description: "John 1:15: John bears witness still — He who comes after me has come to rank before me, because he was before me."
 date: 2026-11-15
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -11,8 +11,9 @@ verseStart: 15
 verseEnd: 15
 sectionType: exegesis
 tocGroup: "Part two — the witness (1:15)"
+study: 68
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -120,7 +121,7 @@ The reading that the Baptist speaks on past verse 15 is engaged in full and decl
 - **Michaels** extends the Baptist's testimony into verse 16 only on a reading of the formula, ὁ εἰπών, which [the commentary's text](/commentary/john/1-14-to-18/01-the-text/) does not follow.[^michaelsspeech]
 - **Heracleon's** division, which gives verse 18 to the disciple, is declined. It is reported only by its opponent, Origen.[^heracleon]
 
-The confidence is high and not very high. The text marks no close of the quotation, and weighty voices stand on the other side with a real early tradition: Origen and Barth, who carry the speech through verse 18, and Calvin, who gives the Baptist verse 16. The extent of the Prologue as a whole is a question for the Volume Summary and Conclusion, and it is not answered here.
+The confidence is high and not very high. The text marks no close of the quotation, and weighty voices stand on the other side with a real early tradition: Origen and Barth, who carry the speech through verse 18, and Calvin, who gives the Baptist verse 16. The extent of the Prologue as a whole [is still open](/commentary/john/summary-and-conclusion/#the-name-prologue-and-the-two-part-division-surveyed).
 
 ## The witness's place — set at verse 14 to attest the glory
 
@@ -155,7 +156,7 @@ How firmly each is held:
 
 [^permanent]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), p. 167, after "both verbs speak of the testimony of John as having present significance". B. F. Westcott, *The Gospel according to St. John* (London: John Murray, 1882), p. 13 — "The witness of John is treated as present and complete". Max Zerwick and Mary Grosvenor, *A Grammatical Analysis of the Greek New Testament* (Rome: Biblical Institute Press, 1974), p. 286 — the present "connotes the validity of the testimony for all time".
 
-[^barthreader]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 104, after "Note the present tense martyrei".
+[^barthreader]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 104, after "Note the present tense martyrei".
 
 [^aorist]: Leon Morris, *The Gospel according to John*, rev. ed. (New International Commentary on the New Testament; Grand Rapids: Eerdmans, 1995), p. 81 — "The meaning is not that John continually witnessed (though that, too, was true), but that he accomplished a finished work."
 

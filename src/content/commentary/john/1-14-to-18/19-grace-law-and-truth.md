@@ -2,6 +2,7 @@
 title: "Theology: Grace in Place of Grace — The Law Given, the Grace and the Truth Come"
 description: "The theology of vv. 16–17: a fullness never diminished, and the law and the grace as the good and the better, not enemies."
 date: 2026-11-24
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +11,9 @@ verseStart: 14
 verseEnd: 18
 sectionType: theology
 tocGroup: "The theology"
+study: 82
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -92,4 +94,4 @@ That no one has ever seen God, and that the only Son has made him known, is take
 
 [^carson]: Carson, *John*, p. 134 — "the law that was given through Moses, and the grace and truth that came through Jesus Christ (v. 17), alike sprang from the fulness of the Word (v. 16)".
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 122, going on: "As *Moses*, of course, and in *his own* place!"; and p. 125, after "When heaven is compared to earth, or grace and truth are compared to the law, or Jesus Christ is compared to Moses, then ipso facto their incomparability or incommensurability is immediately apparent." Barth gives the result as the ground of the Baptist's words in verse 15. He does not share the second of the two lines above: of the readings that, "From the days of Augustine until now", find what distinguishes the law unfavourably from grace and truth, he writes, "All this is good, but *ad praesentem locum minus apte*" (p. 123).
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 122, going on: "As *Moses*, of course, and in *his own* place!"; and p. 125, after "When heaven is compared to earth, or grace and truth are compared to the law, or Jesus Christ is compared to Moses, then ipso facto their incomparability or incommensurability is immediately apparent." Barth gives the result as the ground of the Baptist's words in verse 15. He does not share the second of the two lines above: of the readings that, "From the days of Augustine until now", find what distinguishes the law unfavourably from grace and truth, he writes, "All this is good, but *ad praesentem locum minus apte*" (p. 123).

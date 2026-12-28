@@ -2,7 +2,7 @@
 title: "Exegesis: Οὗτος — The Resumptive-Emphatic Hinge of Verse 2"
 description: "Verse 2's οὗτος as the resumptive-emphatic hinge that consolidates v. 1's substantive architecture and prepares v. 3."
 date: 2026-06-19
-revised: 2026-08-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:1–3"
@@ -10,8 +10,9 @@ sectionNumber: 10
 verseStart: 2
 verseEnd: 2
 sectionType: exegesis
+study: 11
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -35,7 +36,7 @@ One feature of the verse is easy to pass over and structurally load-bearing. ο�
 
 ## The register of the claim
 
-The project reads verse 2 as a resumptive consolidation — emphatic, anti-Arian, and prospective — at very high confidence, on a seven-tradition primary-text convergence across methodologically distinct registers: Harris at the grammatical; Robertson at the Johannine-stylistic; Carson at the Reformed-evangelical-commentary register, working the consolidation backward from the climactic predication;[^carson] Ridderbos at the Reformed-Dutch; Barrett at the critical; McHugh and Schnackenburg at the architectural-hinge register; and Bultmann at the redactional, converging with Schnackenburg on verse 2 as the evangelist's purposive composition rather than incidental repetition.[^bultmann] The tautological reading is not retained as a live alternative; it is engaged because it is the framing many readers meet in devotional treatments, and the selective recombination redirects it cleanly. What would shift the resolution is narrow: a demonstration that the selection of clauses in verse 2 is incidental rather than purposive — a case the convergence of the three "not mere repetition" registers, grammatical, critical, and source-critical, forecloses.[^register] With verse 2 the verse-1 architecture is consolidated and positioned: one subject, eternally and simultaneously all that verse 1 predicated, and the personally-distinct divine agent the creation statement is about to name.
+The project reads verse 2 as a resumptive consolidation — emphatic, anti-Arian, and prospective — at very high confidence, on a seven-tradition primary-text convergence across methodologically distinct registers: Harris at the grammatical; Robertson at the Johannine-stylistic; Carson at the Reformed-evangelical-commentary register, working the consolidation backward from the climactic predication;[^carson] Ridderbos at the Reformed-Dutch; Barrett at the critical; McHugh and Schnackenburg at the architectural-hinge register; and Bultmann at the redactional, converging with Schnackenburg on verse 2 as the evangelist's purposive composition rather than incidental repetition.[^bultmann] The tautological reading is not retained as a live alternative; it is engaged because it is the framing many readers meet in devotional treatments, and the selective recombination redirects it cleanly. That the selection of clauses in verse 2 is merely incidental is foreclosed by the convergence of the three "not mere repetition" registers, grammatical, critical, and source-critical.[^register] With verse 2 the verse-1 architecture is consolidated and positioned: one subject, eternally and simultaneously all that verse 1 predicated, and the personally-distinct divine agent the creation statement is about to name.
 
 [^harris]: Murray J. Harris, *John*, Exegetical Guide to the Greek New Testament (Nashville: B&H Academic, 2015), 20, on the resumptive-emphatic force of οὗτος — "this one, and no other" — the demonstrative gathering the affirmations of v. 1 and predicating them of the single subject who was God by nature.
 

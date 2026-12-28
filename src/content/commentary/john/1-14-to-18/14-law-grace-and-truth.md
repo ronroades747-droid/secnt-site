@@ -2,7 +2,7 @@
 title: "Exegesis: ἡ χάρις καὶ ἡ ἀλήθεια — The Law Given, the Grace and the Truth Come"
 description: "John 1:17: for the law was given through Moses; the grace and the truth came to be through Jesus Christ."
 date: 2026-11-17
-revised: 2026-12-01
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -11,8 +11,9 @@ verseStart: 17
 verseEnd: 17
 sectionType: exegesis
 tocGroup: "Part three — the ground and the declaration (1:16–18)"
+study: 70
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -153,9 +154,9 @@ Readings of a stage behind the text at verse 17 are received as questions about 
 - **Gordley** sets verse 17 inside the hymn he reconstructs, with a hedge of his own, and **Tobin**, following Brown, takes verses 17–18 for "explanatory additions to the hymn".[^gordleytobin]
 - **Edwards** offers a conditional: the Jewish way of speaking of the Law would be particularly fitting if verse 16 continued the Baptist's words, "v. 17 then being his own comment".[^edwardsn39]
 
-Whether the Prologue grew from a hymn is a question for the Volume Summary and Conclusion, and it is not answered here.
+Whether the Prologue grew from a hymn [is still open](/commentary/john/summary-and-conclusion/#hymn-or-rhythmical-prose-held).
 
-Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel has been read in full, and nothing here moved. Jeremias's article on Moses, reported by Schnackenburg, Harris, Carson and Edwards, has not been read for this commentary.[^jeremias]
+Gregory of Nyssa's witness to the verse is an adaptation of its first member only, and it has no bearing on the text the commentary reads.[^gregory] Pancaro's study of the law in the Fourth Gospel is read in full. Jeremias judged the parallelism "most probably … not antithetical but synthetic", because God stands behind the passive *was given*. In a later booklet he called the verse one of two antitheses, with the law God's "great gift" and yet only "the preparatory revelation". The two judgments are his own, twenty-five years apart, and what they say of the law is close.[^jeremias]
 
 How firmly each is held:
 - **Ὅτι:** causal, the verse explaining verse 16, the weight on the second member: high.
@@ -167,7 +168,7 @@ How firmly each is held:
 
 [^hoti]: Daniel B. Wallace, *Greek Grammar Beyond the Basics: An Exegetical Syntax of the New Testament* (Grand Rapids: Zondervan, 1996), pp. 460–461, where John 1:17 stands, without comment, in the list of further instances under causal ὅτι. John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; London: T&T Clark, 2009), p. 67 — "ὅτι may once again (cf. 16) be translated as For the fact is, that …; here it is explanatory of v. 16." J. Ramsey Michaels, *The Gospel of John* (New International Commentary on the New Testament; Grand Rapids: Eerdmans, 2010), p. 89 — "Whatever may be true of the conjunction hoti in verse 16, the same connective at the beginning of verse 17 means 'because' or 'for,' introducing an explanation of the cryptic 'grace upon grace.'" Andreas J. Köstenberger, *John 1–21* (Evangelical Exegetical Commentary; Bellingham, WA: Logos, 2026), vol. 1, p. 72 — "The second part of the verse adds the explanation", of verses 16–17 taken together. Herman N. Ridderbos, *The Gospel according to John: A Theological Commentary*, trans. John Vriend (Grand Rapids: Eerdmans, 1997), p. 57 — "Verse 17, again as a further explanation ('for'), juxtaposes the 'grace and truth' that came through Jesus Christ with the law that was given through Moses"; the causal "for" of verse 16 is on p. 56.
 
-[^barth120]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Eugene: Wipf and Stock, 2003), p. 120, as the consequence of an observation he holds certain: "What is certain—one has only to read the verses to catch their natural flow—is that the stress in each is on the second and positive statement". "The second statements" are those of verses 17 and 18 together. P. 121: "To what, then, does the hoti point? It necessarily points to a thesis whose basis is established by the statements when stressed in this way. This is not true in v. 16. The content of the second statements in vv. 17–18, however, is too parallel to that of v. 16 to be a basis for it." He repeats the point at p. 124: "This by itself is the basis of the houtos ēn and the prōtos mou ēn of v. 15."
+[^barth120]: Karl Barth, *Witness to the Word: A Commentary on John 1*, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 120, as the consequence of an observation he holds certain: "What is certain—one has only to read the verses to catch their natural flow—is that the stress in each is on the second and positive statement". "The second statements" are those of verses 17 and 18 together. P. 121: "To what, then, does the hoti point? It necessarily points to a thesis whose basis is established by the statements when stressed in this way. This is not true in v. 16. The content of the second statements in vv. 17–18, however, is too parallel to that of v. 16 to be a basis for it." He repeats the point at p. 124: "This by itself is the basis of the houtos ēn and the prōtos mou ēn of v. 15."
 
 [^weight]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 37 — "By means of the asyndeton in v. 17b (or perhaps by the parallelism of the verse …), a contrast is drawn between the two parts of the verse ('For while/whereas/although the law was given through Moses, …'), with the emphasis falling on the second part." Murray J. Harris, *Jesus as God: The New Testament Use of Theos in Reference to Jesus* (Grand Rapids: Baker, 1992), p. 102 n. 174 — "The ὅτι of v. 17a shows that the verse is giving proof of the constancy of God's grace (v. 16)." Rudolf Schnackenburg, *The Gospel according to St John*, vol. 1, trans. Kevin Smyth (New York: Herder and Herder, 1968), p. 276 n. 210, a note on verse 16 that goes on from "But all graces come from the incarnate Logos, and v. 17 also tells against this explanation."
 
@@ -259,4 +260,4 @@ How firmly each is held:
 
 [^gregory]: Ronald E. Roades, *The Text of the Gospel of John in the Writings of Gregory of Nyssa* (MA thesis, Wheaton College, 1974), p. 20, recording at John 1:17 a single adaptation, in Gregory's writing against Eunomius, in which only the first member's "through Moses", with "the law" in another form, is Gregory's own. Gregory's text at that place is engaged here through the thesis's apparatus; the edition's page has not been read for this commentary.
 
-[^jeremias]: Pancaro, *Law*, pp. 534–546. Jeremias, "Μωυσῆς," as above, reported by Schnackenburg (p. 277 n. 217), Harris (*Jesus as God*, p. 93 n. 107), Carson (p. 132) and Edwards (p. 14 n. 28).
+[^jeremias]: Pancaro, *Law*, pp. 534–546. Joachim Jeremias, "Μωυσῆς," *Theological Dictionary of the New Testament*, vol. 4 (Grand Rapids: Eerdmans, 1967), p. 873: "Most probably the parallelism here is not antithetical but synthetic. This is evident when one notes that the divine name stands behind the pass. ἐδόθη." The German original is of 1942. It is this article that Schnackenburg (p. 277 n. 217), Harris (*Jesus as God*, p. 93 n. 107), Carson (p. 132) and Edwards (p. 14 n. 28) cite. Jeremias, *Der Prolog des Johannesevangeliums (Johannes 1,1–18)* (Stuttgart: Calwer Verlag, 1967), pp. 24–25: "zwei Antithesen"; "Schon vorher hatte Gott eine große Gabe gegeben, sein Gesetz, seinen heiligen Willen. Aber das war nur die vorbereitende Offenbarung … Über dem Gesetz steht die Gnade." The translation is this commentary's.

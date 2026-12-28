@@ -1,0 +1,25 @@
+---
+// The studies behind a reshaped section (corpus FWI-195), grouped by strand.
+// Derived from the unit's published pages, so the list cannot drift.
+import { strandsOf } from '../lib/studies';
+
+interface Props { unitId: string }
+const { unitId } = Astro.props;
+const shelves = await strandsOf(unitId);
+---
+<section class="study-shelf" id="studies">
+  <h2>Studies behind this section</h2>
+  <p>Each study takes one question. It sets out the views and who holds them, weighs the evidence, and gives our position.</p>
+  <div class="study-shelf__grid">
+    {shelves.map((s) => (
+      <div>
+        <h3>{s.label}</h3>
+        <ul>
+          {s.items.map((it) => (
+            <li>{it.number && <span class="study-shelf__n">{it.number}</span>}<a href={it.url}>{it.text}</a>{it.greek && <span class="study-shelf__greek" lang="grc">{it.greek}</span>}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</section>

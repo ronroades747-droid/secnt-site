@@ -2,7 +2,7 @@
 title: "Theology: The Life in the Word"
 description: "The first tread's doctrine: the life held and never owned in the Word, seed of John 5:26."
 date: 2026-08-17
-revised: 2026-11-16
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:4–5"
@@ -10,8 +10,9 @@ sectionNumber: 10
 verseStart: 4
 verseEnd: 5
 sectionType: theology
+study: 33
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -49,7 +50,7 @@ One boundary belongs on that reading. To say that the life is the Son's to give 
 
 ## The register of the claim
 
-The doctrine rests on the ordered reading of ζωή that the exegesis reached, and it is held at the strength the exegesis holds it: a firm and directional preference for the divine-anchored sense, with the creational reach fully affirmed as derived rather than coordinate.[^ordering] The development adds no new exegetical risk to that, because it adds no new claim about the text — it states, at the doctrinal register, what the clause already predicates. Barrett supplies the lexical core; Calvin supplies the continuity, and it is worth noting that Calvin's own interest at the verse runs to the preserving relation rather than to the lexical question, so the two are complementary rather than overlapping witnesses.[^calvin] What would shift the locus is only what would shift the reading of ζωή beneath it, and that reading is settled.
+The doctrine rests on the ordered reading of ζωή that the exegesis reached, and it is held at the strength the exegesis holds it: a firm and directional preference for the divine-anchored sense, with the creational reach fully affirmed as derived rather than coordinate.[^ordering] The development adds no new exegetical risk to that, because it adds no new claim about the text — it states, at the doctrinal register, what the clause already predicates. Barrett supplies the lexical core; Calvin supplies the continuity, and it is worth noting that Calvin's own interest at the verse runs to the preserving relation rather than to the lexical question, so the two are complementary rather than overlapping witnesses.[^calvin]
 
 ## The pastoral hearing
 

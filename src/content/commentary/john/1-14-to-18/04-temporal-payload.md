@@ -2,6 +2,7 @@
 title: "Architecture: The Temporal Payload — The Incarnate Life Told in Retrospect"
 description: "The unit’s tenses as one plan: the incarnate life told in retrospect from its completion, broken twice — by a witness that still sounds and by a truth outside narrative time."
 date: 2026-11-05
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -9,8 +10,9 @@ sectionNumber: 4
 verseStart: 14
 verseEnd: 18
 sectionType: framing
+study: 75
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 diagram:
   src: ./jn1-14-18-life-in-retrospect.svg
@@ -64,7 +66,7 @@ The Prologue has a spine of tenses, set in [John 1:1–3](/commentary/john/1-1-t
 - **The participle of verse 18.** ὁ ὤν answers the ἦν of verse 1 in what it says. The Son who is in the bosom of the Father is the Word who was with God. But it is not an instance of the spine's contrast, because no ἐγένετο stands against it in its clause.
 - **The perfect of verse 15.** The γέγονεν of verse 15, *has come to rank*, is a perfect of the spine's own verb, but it names a resulting state within the Baptist's saying, and it is not on the spine.
 
-The commentary's earlier description of the spine called the perfect of verses 3 and 4 its unique bridge. That description is scoped to the bridge's work at those verses. It moves nothing, and the γέγονεν of verse 15 does not compete with it.
+The spine's one bridge is the perfect of verses 3 and 4, and the γέγονεν of verse 15 does not compete with it.
 
 As the spine ran through the movements of [verses 4 and 5](/commentary/john/1-4-to-5/03-macro-tense-run/) and verses 6 to 13, it runs through this one.
 
@@ -91,7 +93,7 @@ The plan of tenses is held with very high confidence at its frame and at the wit
 
 That is the time the movement is told in. How verse 18 closes not only this movement but the Prologue's frame, answering its first verse, is the next section's question.
 
-[^vantage]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 112, of the "strangely retrospective" οὗτος ἦν of verse 15 (p. 111). He continues: "It is no longer the prophet but the apostle who is now speaking, the prophet who has become an apostle, or the apostle who speaks out of the prophet, for whom the being of him who comes is a completed fact." At verse 16, p. 114: "We have to say the same about the elabomen as about the ēn of v. 15. … Yet once again we should neither press this … nor ignore it, which, now that we have the aorist, is even more impossible than in v. 15." Barth hears verses 16 to 18 as the Baptist's own words (pp. 112–114). This commentary takes them as the evangelist's, as the previous section records, and receives from Barth the backward look, not the speaker.
+[^vantage]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 112, of the "strangely retrospective" οὗτος ἦν of verse 15 (p. 111). He continues: "It is no longer the prophet but the apostle who is now speaking, the prophet who has become an apostle, or the apostle who speaks out of the prophet, for whom the being of him who comes is a completed fact." At verse 16, p. 114: "We have to say the same about the elabomen as about the ēn of v. 15. … Yet once again we should neither press this … nor ignore it, which, now that we have the aorist, is even more impossible than in v. 15." Barth hears verses 16 to 18 as the Baptist's own words (pp. 112–114). This commentary takes them as the evangelist's, as the previous section records, and receives from Barth the backward look, not the speaker.
 
 [^harris]: Murray J. Harris, *John* (Exegetical Guide to the Greek New Testament; Nashville: B&H Academic, 2015), p. 22: "This verbal form (ἐγένετο) occurs six times in the Prologue, with a variety of meanings, although these uses of the aorist are all constative, denoting action, whether momentary, prolonged, or repeated, that is conceived of as a unit": at verses 3 (twice), 6, 10, 14 and 17. At p. 35, ἐσκήνωσεν "may be ingressive ('took up residence') but is more probably constative ('lived/dwelt [among us, ἐν ἡμῖν]') like ἐγένετο and ἐθεασάμεθα"; at p. 36, ἐλάβομεν "is a constative aor., viewing many successive receipts unitarily"; at p. 39, ἐξηγήσατο "is a constative aor., encompassing in a single glance the whole span of Christ's earthly life including his death and resurrection." At p. 37 ἐδόθη is called a "theological pass.," with God as the implied giver.
 

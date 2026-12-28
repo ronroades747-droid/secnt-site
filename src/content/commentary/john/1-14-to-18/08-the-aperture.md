@@ -2,7 +2,7 @@
 title: "Architecture: The Aperture — A Witness Sounding into the Reader’s Day"
 description: "The movement’s one opening onto the reader’s present: the Baptist’s witness at v. 15, still sounding in the reader’s day."
 date: 2026-11-10
-revised: 2026-12-09
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +10,9 @@ sectionNumber: 8
 verseStart: 14
 verseEnd: 18
 sectionType: framing
+study: 78
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -25,11 +26,9 @@ What this section adds is the witness's place in the whole. The unit narrates a 
 
 The opening stands where two things meet. Verse 15 is the second part of the movement's articulation, the witness between the confession of verse 14 and the ground and declaration of verses 16–18, as [the commentary on the articulation](/commentary/john/1-14-to-18/03-the-articulation/) set out. And it is the first of the two places where the narration breaks from its retrospect. The joint and the break fall at the same verse. Nothing requires them to fall together, but here they do.
 
-## A third station?
+## The openings across the Prologue
 
-The commentary on verses 6–13 found the second movement's one opening onto the reader's present at the believing, at the end of its turn. It then looked ahead to this verse, on McHugh's sentence, and asked whether the Prologue's third movement has a present of its own, [a third station](/commentary/john/1-6-to-13/07-the-aperture/).
-
-It has. If each of the Prologue's movements opens onto the reader's present at one station of its own, the light's shining at verse 5, the believing at verse 12, and the witness here, then this is the third. That would describe the Prologue as a whole, and it is not stated here. This section finds the third movement's one opening. Whether the three openings make a pattern of the whole Prologue is a question for the Volume Summary and Conclusion, where the Prologue is read as a whole.
+The Prologue's second movement opens onto the reader's own day [at the believing](/commentary/john/1-6-to-13/07-the-aperture/), at the end of its turn. This movement opens onto it at the witness. In both the time is the reader's own. The Prologue has two openings of another kind, the light that shines at verse 5 and illumines at verse 9, a present that reaches back to creation and takes in the reader's day. So [every movement of the Prologue opens onto the reader's day at least once](/commentary/john/summary-and-conclusion/#time-where-the-prologue-opens-onto-the-readers-present). That is held with very high confidence, and no design is claimed for it.
 
 ## The break at verse 18
 
@@ -41,25 +40,25 @@ Michaels does not say so either. He reads John's testimony as running past verse
 
 Neither of them states a composed pairing of the two breaks.
 
-## An observation held open
+## The two breaks together
 
 One further thing can be said, and it is said as this commentary's own observation, not as a finding. The two breaks, taken together, hold the retrospect open at both ends of the reader's time: the witness now, the Son always. The witness sounds into the reader's present, and the Son is where he always is, in the bosom of the Father.
 
-No source this commentary has read states it. The commentators read when the movement's architecture was studied do not, and neither do Lund or Boismard, read since. Lund sets verse 15 aside as "extraneous material". Boismard pairs verse 15 with verses 6–8, and verse 18 with verses 1–2. Neither relates verse 15 to verse 18.[^silence] The observation was first made in this commentary's study of the movement's tenses. It is held with moderate confidence and provisionally, and it is not taught here as settled. With the question of the three stations, it is left for the Volume Summary and Conclusion.
+No source this commentary has read states it. The commentators do not, and neither do Lund or Boismard. Lund sets verse 15 aside as "extraneous material". Boismard pairs verse 15 with verses 6–8, and verse 18 with verses 1–2. Neither relates verse 15 to verse 18.[^silence] The observation is held with moderate confidence, and nothing is built on it.
 
 ## How firmly this is held
 
 - **The witness in the reader's day**: held with very high confidence, on the present and the perfect of verse 15.
 - **The witness as the movement's one opening onto the reader's present**: held with high confidence.
 - **The break at verse 18**: of another kind, what holds outside narrative time, not an opening onto the reader's present.
-- **The two breaks together, holding the retrospect open at both ends of the reader's time**: this commentary's own observation, held with moderate confidence and provisionally.
-- **A third station**: a question for the Volume Summary and Conclusion, not answered here.
+- **The two breaks together, holding the retrospect open at both ends of the reader's time**: this commentary's own observation, held with moderate confidence.
+- **An opening in every movement**: where the openings fall, very high confidence; no design is claimed.
 
 The movement has now been read at seven layers: its edges, its parts, its tenses, its frame, its framework, its inner pair, and its one opening. The next section asks what the architecture, taken whole, carries for theology.
 
 [^mchugh]: John F. McHugh, *A Critical and Exegetical Commentary on John 1–4* (International Critical Commentary; London: T&T Clark, 2009), p. 61: "The present tense μαρτυρεῖ and the perfect κέκραγεν affirm the perduring nature of John's witness up to the time of the writing of the Gospel." He continues: "John is still witnessing; this interpretation seems preferable, in the present context, to treating μαρτυρεῖ as a ‘vivid’ historical present, pace JG 2479 and BDF 321." McHugh offers the reading as the preferable one, and names the grammarians who take the present the other way.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Eerdmans, 1986), p. 127. The whole sentence reads: "it should be noted that the perfect heōraken (like the kekragen of v. 15) has here present or supratemporal significance, so that it is not part of a narrative but is presenting a universal fact." The next reads: "The whole statement, with its full content, applies also to those who hear and believe and proclaim the gospel." Barth prints the Greek in transliteration. That the two breaks do different work is this commentary's reading, not his.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1* (lectures of 1925/26; ed. Walther Fürst, trans. Geoffrey W. Bromiley; Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 127. The whole sentence reads: "it should be noted that the perfect heōraken (like the kekragen of v. 15) has here present or supratemporal significance, so that it is not part of a narrative but is presenting a universal fact." The next reads: "The whole statement, with its full content, applies also to those who hear and believe and proclaim the gospel." Barth prints the Greek in transliteration. That the two breaks do different work is this commentary's reading, not his.
 
 [^michaels]: J. Ramsey Michaels, *The Gospel of John* (New International Commentary on the New Testament; Grand Rapids: Eerdmans, 2010). His translation, p. 74 n. 2: "This translation is based on the Westcott and Hort text." On the reading this commentary adopts, John is "a present witness quoting something he had said at some point in his ministry", and the link to verse 16 is vague, "leaving open the question of whether or not John is still the speaker" (p. 87). On the reading he prefers, "Origen’s view that the testimony of John extends beyond verse 15 is vindicated" (p. 88); "For this reason I prefer the Westcott and Hort text" (p. 87 n. 53). At verse 18, "a tone of pure christological declaration" (p. 91), and "Yet there is no ‘now’ in the sentence, and the accent is more on the nature and status of ‘God the One and Only’ than on the time reference of the pronouncement" (p. 92). His introduction speaks of "the testimony attributed to John in 1:15–18" as "a testimony not made in history but in the present" (p. 32 n. 80), which his commentary on the verses argues on the reading he prefers. His study of the verse argues the same on the same condition. It reaches verse 16 only by "the bold step of accepting text form II and the bolder one of adopting translation IIa": text form II is ὁ εἰπών, and translation IIa sets the whole of verse 15b off as a parenthesis, so that λέγων at verse 15 runs on to the ὅτι of verse 16. It puts its result as a question and a suggestion: "If v. 16 is indeed a quotation dramatically attributed to John the Baptist …, where does the quotation end?" "This line of argument suggests" that the citation ends with verse 16, and that from there on the evangelist "speaks for himself" (J. Ramsey Michaels, "Origen and the Text of John 1:15," in Eldon Jay Epp and Gordon D. Fee, eds., *New Testament Textual Criticism: Its Significance for Exegesis* (Clarendon, 1981), pp. 96–97, 102–103).
 

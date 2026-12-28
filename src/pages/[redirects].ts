@@ -23,7 +23,7 @@
 // 4. THE AID IMAGES. Removed after Release B on the Editor's word (13 Nov
 //    2026); anything under /slides/<aid>/ goes where that aid's page goes.
 import { getCollection } from 'astro:content';
-import { commentaryUrl, lectureUrl, normalizeId, isVisible } from '../lib/site';
+import { commentaryUrl, lectureUrl, normalizeId, isVisible, COMMENTARIES_URL, ARTICLES_URL } from '../lib/site';
 
 export function getStaticPaths() {
   return [{ params: { redirects: '_redirects' } }];
@@ -32,7 +32,9 @@ export function getStaticPaths() {
 export async function GET() {
   const commentary = await getCollection('commentary');
   const visibleIds = new Set(commentary.filter(isVisible).map((c) => c.id));
-  const contents = '/commentary/';
+  // The commentaries are listed on the home page (corpus FWI-195), so an aid
+  // with no published target goes there too.
+  const contents = COMMENTARIES_URL;
   const rules: [string, string][] = [];
   // The aids' two images, removed on the Editor's word of 13 Nov 2026, go
   // where their page goes. One splat rule per aid: Cloudflare allows 100
@@ -61,6 +63,9 @@ export async function GET() {
   // 3. The aid indexes.
   rules.push(['/slides/', contents]);
   for (const cycle of cycles) rules.push([`/slides/${cycle.id}/`, contents]);
+
+  // 5. The former contents pages: each work is listed on the home page.
+  rules.push(['/commentary/', COMMENTARIES_URL], ['/articles/', ARTICLES_URL]);
 
   const seen = new Set<string>();
   const lines: string[] = [];

@@ -2,7 +2,7 @@
 title: "Exegesis: ὅσοι δὲ ἔλαβον αὐτόν — The Turn: A Right to Become Children of God"
 description: "John 1:12: “but as many as received him” — the turn, and the right given to become children of God."
 date: 2026-09-29
-revised: 2026-12-07
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 14
 verseStart: 12
 verseEnd: 12
 sectionType: exegesis
+study: 46
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -71,7 +72,7 @@ The tradition's language of "adoption" names the derivative mode. It is not a su
 
 Westcott supplies the sequence, and it has the same shape as the reading of ἐξουσία: "They are adopted — placed, if we may so speak, in the position of sons — that so they may become children actually … The fruit is not given at once, but the seed."[^westcott-seed] A standing conferred that is a real filiation, and a filiation that is *to become*. What τέκνα *says* belongs to this verse. How the begetting *works* belongs to the next verse, and Westcott's own "(v. 13)" points there.
 
-One further finding is held more modestly. Under [the working calibration this commentary adopted at verse 9](/commentary/john/1-6-to-13/11-true-light-coming/) — one advent, with a covenant career through Moses and the prophets and its direction toward verse 14 — the reception this verse describes is as wide as the coming it answers. The status is therefore *not confined to the enfleshed arrival*. Dodd writes, "That God did in fact authorize men to claim the status of sonship can be proved from scripture,"[^dodd-scripture] and Barth, "There were and are those who indeed live in the world like all the rest but who receive him".[^barth-were] Those sentences are the calibration's own consequence. Köstenberger's "only by placing their faith in Jesus" is received exactly as it stands — a claim about the condition, not the date.[^eec-condition] How a reception before the incarnation was mediated is not asked here. The finding rests on the working calibration and is held with high confidence and no higher. [At verse 14](/commentary/john/1-14-to-18/) the calibration was deepened and not moved, and the finding stands. Brown reads the verse otherwise: for him, sonship is realized only when the risen Jesus gives the Spirit.[^brown-timing] His argument was weighed there and does not shift the finding: verse 14 states the fact of the enfleshment, not the timing of the begetting. The claim about nature is held with very high confidence; adoption as its mode, with high confidence.
+One further finding is held more modestly. Under [the working calibration this commentary adopted at verse 9](/commentary/john/1-6-to-13/11-true-light-coming/) — one advent, with a covenant career through Moses and the prophets and its direction toward verse 14 — the reception this verse describes is as wide as the coming it answers. The status is therefore *not confined to the enfleshed arrival*. Dodd writes, "That God did in fact authorize men to claim the status of sonship can be proved from scripture,"[^dodd-scripture] and Barth, "There were and are those who indeed live in the world like all the rest but who receive him".[^barth-were] Those sentences are the calibration's own consequence. Köstenberger's "only by placing their faith in Jesus" is received exactly as it stands — a claim about the condition, not the date.[^eec-condition] How a reception before the incarnation was mediated is not asked here. The finding rests on the working calibration and is held with high confidence and no higher. [Verse 14](/commentary/john/1-14-to-18/) deepens the calibration and does not move it. Brown reads the verse otherwise: for him, sonship is realized only when the risen Jesus gives the Spirit.[^brown-timing] His argument is weighed there and does not shift the finding: verse 14 states the fact of the enfleshment, not the timing of the begetting. The claim about nature is held with very high confidence; adoption as its mode, with high confidence.
 
 ## The giver — the Word, and concentration, not exclusion
 
@@ -149,7 +150,7 @@ It is the seed of the Gospel's "whoever receives Me receives the One who sent Me
 
 [^mchugh-tradition]: McHugh, *John 1–4*, p. 44, referring back to his comment on παραλαμβάνω at pp. 41–42. The phrase "living tradition" is his own, from p. 41.
 
-[^barth-technical]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 70.
+[^barth-technical]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 70.
 
 [^bultmann-five]: Bultmann, *John*, p. 146. The words of 3:11 and 3:32 are the Gospel's; the count of five, and of two simple verbs among them, is ours — Bultmann gives none.
 
@@ -227,7 +228,7 @@ It is the seed of the Gospel's "whoever receives Me receives the One who sent Me
 
 [^eec-condition]: Köstenberger, *John 1–21*, vol. 1, p. 65.
 
-[^brown-timing]: Brown reads the verse otherwise: becoming God's children is explained only by begetting from above by the Spirit (3:3, 5), so that "If the revelation of the OT empowered men to become God's children, the whole conversation with Nicodemus is unintelligible" (Brown, *John (I–XII)*, p. 29), and sonship "is realized on this earth once the resurrected Jesus gives the Spirit" (p. 139; cf. 7:39, and Raymond E. Brown, *The Gospel according to John (XIII–XXI)* [Anchor Bible 29A; Doubleday, 1970], p. 711). His timing places the realization where the working calibration places the fullness, at the glorification; the mode is verse 13's to withhold and 3:5–8's to supply, and the calibration's terminus is assessed at verse 14.
+[^brown-timing]: Brown reads the verse otherwise: becoming God's children is explained only by begetting from above by the Spirit (3:3, 5), so that "If the revelation of the OT empowered men to become God's children, the whole conversation with Nicodemus is unintelligible" (Brown, *John (I–XII)*, p. 29), and sonship "is realized on this earth once the resurrected Jesus gives the Spirit" (p. 139; cf. 7:39, and Raymond E. Brown, *The Gospel according to John (XIII–XXI)* [Anchor Bible 29A; Doubleday, 1970], p. 711). His timing places the realization where the working calibration places the fullness, at the glorification; the mode is verse 13's to withhold and 3:5–8's to supply, and the calibration's terminus is treated at verse 14.
 
 [^mchugh-bengel]: McHugh, *John 1–4*, p. 44. Bengel's *Gnomon* is quoted as McHugh gives it and is not read here.
 

@@ -2,6 +2,7 @@
 title: "Theology: He Dwelt Among Us, and We Beheld His Glory"
 description: "The theology of v. 14b–d: God dwelling with his people in the Word made flesh, and the glory beheld there."
 date: 2026-11-23
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:14–18"
@@ -10,8 +11,9 @@ verseStart: 14
 verseEnd: 18
 sectionType: theology
 tocGroup: "The theology"
+study: 81
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -55,7 +57,7 @@ The glory beheld at verse 14 is the same reality as the life and light of verse 
 
 The confession that follows from it is this. The glory the witnesses beheld is not something other than what verse 4 names. It is the life that was in the Word, [the life that was the light of men](/commentary/john/1-4-to-5/07-anthropology-light-of-men/), seen now in a human life.
 
-Whether the evangelist composed the two verses as a pair, so that the Prologue's second movement stands between them, is a question about the Prologue's design. This commentary holds that he did, with high confidence and provisionally, as its own reading of that design, set out [at the Foyer's inner pair](/commentary/john/1-14-to-18/07-foyers-inner-pair/). The claim made here does not rest on it.
+Whether the evangelist composed the two verses as a pair, so that the Prologue's second movement stands between them, is a question about the Prologue's design. This commentary holds that he did, with high confidence, as its own reading of that design, and the question is still open, set out [at the Foyer's inner pair](/commentary/john/1-14-to-18/07-foyers-inner-pair/). The claim made here does not rest on it.
 
 ## The only Son, in a relation that precedes the sending
 
@@ -78,14 +80,14 @@ The confession's second claim, then, is this. The Word who became flesh dwelt am
 - **The dwelling:** God's dwelling with his people, in the tabernacle's and Wisdom's idiom, a connotation and not a direct reference: high. **The Shekinah:** a possible echo, not asserted. **The temple theme:** recorded, not built on.
 - **The glory**, God's own presence and character manifest in the flesh: high. **The flesh** as the glory's place, not its veil: high. **The hiddenness** as a hiddenness to unbelief: high, as this commentary's reading.
 - **Grace and truth** as God's covenant love and faithfulness: high.
-- **The glory and the light of verse 4:** the same reality, as a claim about what the verses say: high. **That the two verses were composed as a pair:** high and provisional, as this commentary's reading.
+- **The glory and the light of verse 4:** the same reality, as a claim about what the verses say: high. **That the two verses were composed as a pair:** high, as this commentary's reading, and still open.
 - **Μονογενής:** uniqueness, not begetting: very high. **The Father's only and beloved Son**, in a relation that precedes the sending: high. **Eternal generation:** the church's articulation, engaged at full weight, not fixed as the clause's own assertion. **The Son's sonship his own, the children's given:** high.
 
 What was received from that fullness, grace in place of grace, is taken up next.
 
 [^temple]: Andrew T. Lincoln, *The Gospel according to Saint John* (Black's New Testament Commentaries 4; London: Continuum, 2005), p. 104. Raymond E. Brown, *The Gospel according to John (I–XII)* (Anchor Bible 29; Garden City: Doubleday, 1966), p. 33, where the sentence before reads: "When the Prologue proclaims that the Word made his dwelling among men, we are being told that the flesh of Jesus Christ is the new localization of God’s presence on earth". Craig S. Keener, *The Gospel of John: A Commentary*, 2 vols. (Grand Rapids: Baker Academic, 2012; first published Hendrickson, 2003), p. 410. Herman N. Ridderbos, *The Gospel according to John: A Theological Commentary*, trans. John Vriend (Grand Rapids: Eerdmans, 1997), p. 51 — "there is no direct reference here to the tabernacle and temple as the place of God’s dwelling in Israel (cf., however, also 2:19–22!)". He goes on at once to give the verb "a clear salvation-historical connotation". These are among those who hold the theme; the list is not complete.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 98. The sentence before, across pp. 97–98, reads: "He is concealed and yet, to those who perceive, not concealed, in the possession of perfect divine *doxa*." Barth grounds that concealment in the flesh taken apart from the Word's own act of revealing (pp. 92, 95), as [the exegesis sets out](/commentary/john/1-14-to-18/11-glory-beheld/). He is cited here for what was seen, and not for the reading of the hiddenness that follows.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 98. The sentence before, across pp. 97–98, reads: "He is concealed and yet, to those who perceive, not concealed, in the possession of perfect divine *doxa*." Barth grounds that concealment in the flesh taken apart from the Word's own act of revealing (pp. 92, 95), as [the exegesis sets out](/commentary/john/1-14-to-18/11-glory-beheld/). He is cited here for what was seen, and not for the reading of the hiddenness that follows.
 
 [^medium]: Ridderbos, *John*, p. 49, in his comment on the first words of the verse, which he reads with *and dwelt among us*, against Bultmann: "in 1:14a, as in 14b, “flesh” is clearly not the means by which the glory of God is concealed in the man Jesus but the means by which it is revealed before the eyes of all. The flesh is the medium of the glory and makes it visible to all people." He holds the glory to be visible to all. That it is seen by those given to see is this commentary's reading, and not his.
 

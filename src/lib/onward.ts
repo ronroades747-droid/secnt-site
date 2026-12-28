@@ -8,7 +8,8 @@
 // A draft is never linked, and a version page (the `versions` collection) is
 // never read here at all, so neither can enter any onward link.
 import { getCollection } from 'astro:content';
-import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank } from './site';
+import { commentaryUrl, articleUrl, volumeUrl, isVisible, closingRank, ARTICLES_URL } from './site';
+import { byNumber, byVerse, isExcursus, isWholeStudy } from './studies';
 
 type Entry = any; // a commentary entry
 
@@ -42,6 +43,7 @@ export type Unit = {
   id: string; // e.g. john/1-4-to-5
   landing: Entry;
   pages: Entry[]; // the landing, then published sections by sectionNumber
+  excursuses: Entry[]; // the commentary's own, in no run of studies
   complete: boolean; // the landing's passageComplete
 };
 
@@ -72,12 +74,14 @@ async function volumes() {
         pages: [
           landing,
           ...commentary
-            .filter((e) => e.id.startsWith(landing.id + '/'))
-            .sort((a, b) => a.data.sectionNumber - b.data.sectionNumber),
+            .filter((e) => e.id.startsWith(landing.id + '/') && !isExcursus(e))
+            // A reshaped section's studies follow their numbers.
+            .sort(landing.data.front ? byNumber : (a, b) => a.data.sectionNumber - b.data.sectionNumber),
         ],
+        excursuses: commentary.filter((e) => e.id.startsWith(landing.id + '/') && isExcursus(e)).sort(byVerse),
         complete: landing.data.passageComplete === true,
       }));
-    cache.set(book, { book, bookDisplay: v.data.bookDisplay, title: v.data.title, units });
+    cache.set(book, { book, bookDisplay: v.data.bookDisplay, title: v.data.listTitle ?? v.data.title, units });
   }
   return cache;
 }
@@ -90,7 +94,7 @@ export async function getVolume(book: string) {
 export async function readingOrder() {
   const out: { entry: Entry; volume: Volume }[] = [];
   for (const v of (await volumes()).values()) {
-    for (const u of v.units) for (const p of u.pages) out.push({ entry: p, volume: v });
+    for (const u of v.units) for (const p of [...u.pages, ...u.excursuses]) out.push({ entry: p, volume: v });
   }
   return out;
 }
@@ -116,27 +120,60 @@ export type Onward =
 const unitLabel = (v: Volume, u: Unit) =>
   `${v.bookDisplay} ${u.landing.data.passageRef} · ${u.landing.data.title}`;
 
+/**
+ * The place in the commentary an excursus is read from: the Introduction, or
+ * the verse it follows ("## Verse 3", "## Verses 6–8") on its section's page.
+ */
+export async function backFrom(entry: Entry): Promise<Link> {
+  const v = await getVolume(entry.data.book);
+  if (entry.data.studyScope === 'whole') return { url: volumeUrl(entry.data.book), label: 'Introduction' };
+  const u = v!.units.find((x) => entry.id.startsWith(x.id + '/'))!;
+  const n = entry.data.verseStart;
+  const head = [...(u.landing.body ?? '').matchAll(/^## (Verses? (\d+)(?:–(\d+))?)$/gm)].find((m) => n >= +m[2] && n <= +(m[3] ?? m[2]));
+  if (!head) throw new Error(`Excursus ${entry.id}: its section has no heading for verse ${n}.`);
+  const slug = head[1].toLowerCase().replace('–', '').replace(' ', '-');
+  return { url: `${commentaryUrl(u.id)}#${slug}`, label: `${v!.bookDisplay} ${u.landing.data.passageRef}, ${head[1].toLowerCase()}` };
+}
+
+/**
+ * The run of pages a page is read in: the section's commentary page and its
+ * own studies; or, for a study of the whole passage, those studies alone.
+ */
+export function runOf(v: Volume, pageId: string): { pages: Entry[]; unitIndex: number } | null {
+  const whole = v.units.flatMap((u) => u.pages).filter(isWholeStudy).sort(byNumber);
+  if (whole.some((p) => p.id === pageId)) return { pages: whole, unitIndex: -1 };
+  const unitIndex = v.units.findIndex((u) => u.pages.some((p) => p.id === pageId));
+  if (unitIndex < 0) return null;
+  return { pages: v.units[unitIndex].pages.filter((p) => !isWholeStudy(p)), unitIndex };
+}
+
 export async function onwardFrom(pageId: string): Promise<Onward> {
   const book = pageId.split('/')[0];
   const v = await getVolume(book);
   if (!v) return { kind: 'none' };
-  const ui = v.units.findIndex((u) => pageId === u.id || pageId.startsWith(u.id + '/'));
-  if (ui < 0) return { kind: 'none' };
+  const run = runOf(v, pageId);
+  if (!run) return { kind: 'none' };
+  // After the studies of the whole passage, the first section.
+  const ui = run.unitIndex;
   const unit = v.units[ui];
-  const pi = unit.pages.findIndex((p) => p.id === pageId);
-  if (pi < 0) return { kind: 'none' };
+  const pi = run.pages.findIndex((p) => p.id === pageId);
 
-  const nextPage = unit.pages[pi + 1];
+  // A reshaped section's front page leads on to the next section, not into
+  // its own studies, which it links where they are needed (corpus FWI-195).
+  const isFront = pi === 0 && unit?.landing.data.front;
+  const nextPage = isFront ? undefined : run.pages[pi + 1];
   if (nextPage) {
     return {
       kind: 'page',
       next: {
         url: commentaryUrl(nextPage.id),
-        label: nextPage.data.sectionType === 'unit-landing' ? 'Introduction' : nextPage.data.title,
+        label: nextPage.id === unit?.id ? 'Introduction' : nextPage.data.title,
       },
     };
   }
-  const nextUnit = v.units[ui + 1];
+  // The commentary ends with its last section; the study of the whole is
+  // reached from the Introduction and the left bar.
+  const nextUnit = v.units.slice(ui + 1).find((u) => !isWholeStudy(u.landing));
   if (nextUnit) {
     return { kind: 'unit', next: { url: commentaryUrl(nextUnit.id), label: unitLabel(v, nextUnit) } };
   }
@@ -145,7 +182,7 @@ export async function onwardFrom(pageId: string): Promise<Onward> {
   return {
     kind: 'volume',
     contents: { url: volumeUrl(book), label: v.title },
-    articles: hasArticles ? { url: '/articles/', label: 'Articles' } : null,
+    articles: hasArticles ? { url: ARTICLES_URL, label: 'Articles' } : null,
   };
 }
 

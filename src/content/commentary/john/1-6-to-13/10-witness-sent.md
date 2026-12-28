@@ -2,7 +2,7 @@
 title: "Exegesis: Ἐγένετο ἄνθρωπος — The Witness Sent to a Light He Was Not"
 description: "John 1:6–8: a man came to be, sent from God to bear witness to a light he was not."
 date: 2026-09-22
-revised: 2026-11-18
+revised: 2026-12-27
 book: john
 chapter: 1
 passageRef: "1:6–13"
@@ -10,8 +10,9 @@ sectionNumber: 10
 verseStart: 6
 verseEnd: 8
 sectionType: exegesis
+study: 42
 license: CC-BY-4.0
-hasLecture: true
+hasLecture: false
 draft: false
 ---
 
@@ -89,7 +90,7 @@ The parenthesis thus lands as one teachable claim, and it is the movement's thre
 
 [^ridderbos]: Herman N. Ridderbos, *The Gospel according to John: A Theological Commentary* (Eerdmans, 1997), pp. 41–42 — the two Baptist passages at two strategic points, contributing essentially to the thought-pattern they are said to break. Ridderbos is there reporting a case others have pressed before adopting it; his own conclusion on the same pages is that the Baptist references reinforce the Prologue's central content.
 
-[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Eerdmans, 1986), p. 50 — the clause is the protasis of a double conditional, "if we are right to view vv. 6ff. not as an abruptly interposed fragment but as an introduction to vv. 9ff.," and is a supposition rather than a verdict. The composition-history bracket is at p. 13, where he holds his judgment "even if, as Bultmann has assumed" the verses were added to an older work.
+[^barth]: Karl Barth, *Witness to the Word: A Commentary on John 1*, ed. Walther Fürst, trans. Geoffrey W. Bromiley (Grand Rapids: Eerdmans, 1986; repr. Eugene, OR: Wipf and Stock, 2003), p. 50 — the clause is the protasis of a double conditional, "if we are right to view vv. 6ff. not as an abruptly interposed fragment but as an introduction to vv. 9ff.," and is a supposition rather than a verdict. The composition-history bracket is at p. 13, where he holds his judgment "even if, as Bultmann has assumed" the verses were added to an older work.
 
 [^michaels]: Michaels, *John*, p. 57 — "the first three chapters of the Gospel are framed by John's varied testimonies to Jesus (1:6–8, 15–16, 19–36 and 3:22–36)."
 
