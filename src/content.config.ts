@@ -181,6 +181,13 @@ const articles = defineCollection({
       // Article landing only: flipped true in the commit that publishes the
       // final chapter; retires the "More to come" line.
       complete: z.boolean().default(false),
+      // A LISTING ONLY (the Editor, 28 Dec 2026: "List it without the text"):
+      // the article is under peer review and its text is not posted. The page
+      // is listed on the home page and in the footer, but carries no citation
+      // block, version, publication date or Scholar tags, and is in neither
+      // feed. Remove the field, and set `date`, in the commit that posts the
+      // text: that commit is then version 1, and the feeds announce it.
+      textPending: z.boolean().default(false),
       // The artifact, for born-print articles. `src` is a site-absolute path
       // under /articles/ in public/ (PDFs bypass the asset pipeline).
       // The passages the article bears on (Release D, ruling 24, measure 5):
