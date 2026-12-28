@@ -15,7 +15,7 @@ hasLecture: false
 draft: false
 ---
 
-> ὅτι ὁ νόμος διὰ Μωυσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο
+> ὅτι ὁ νόμος διὰ Μωϋσέως ἐδόθη, ἡ χάρις καὶ ἡ ἀλήθεια διὰ Ἰησοῦ Χριστοῦ ἐγένετο
 
 > For the law was given through Moses; the grace and the truth came to be through Jesus Christ
 

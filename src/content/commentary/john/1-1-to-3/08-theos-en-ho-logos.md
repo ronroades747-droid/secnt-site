@@ -52,7 +52,7 @@ The project reads the qualitative θεός at very high confidence — the stron
 
 [^modalism]: Daniel B. Wallace, *Greek Grammar Beyond the Basics: An Exegetical Syntax of the New Testament* (Grand Rapids: Zondervan, 1996), 268, with n. 30 gathering the pre-1933 grammarians — Westcott, Robertson, Lange, Chemnitz, Alford, Luther — who recognized that an articular θεός would be convertible with ὁ λόγος and so identify the Word with the Father (the θεός of 1:1b), the Sabellian collapse the anarthrous form precludes.
 
-[^bernard]: J. H. Bernard, *A Critical and Exegetical Commentary on the Gospel according to St. John*, ed. A. H. McNeile, ICC (New York: Charles Scribner's Sons, 1929), 1:2, on the Codex L reading ὁ θεός at 1:1c: "L reads ὁ θεός, but this would identify the Logos with the totality of divine existence, and would contradict the preceding clause." Codex L (Regius, Gregory-Aland 019) is an eighth-century witness.
+[^bernard]: J. H. Bernard, *A Critical and Exegetical Commentary on the Gospel according to St. John*, ed. A. H. McNeile, ICC (Edinburgh: T&T Clark, 1928), 1:2, on the Codex L reading ὁ θεός at 1:1c: "L reads ὁ θεός, but this would identify the Logos with the totality of divine existence, and would contradict the preceding clause." Codex L (Regius, Gregory-Aland 019) is an eighth-century witness.
 
 [^barrett]: C. K. Barrett, *The Gospel according to St John*, 2nd ed. (London: SPCK, 1978), 155, reaching the conclusion by grammar rather than manuscript: the anarthrous θεός indicates that "the Word is God, but is not the only being of whom this is true; if ὁ θεός had been written it would have been implied that no divine being existed outside the second person of the Trinity."
 

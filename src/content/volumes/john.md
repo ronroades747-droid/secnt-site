@@ -48,7 +48,7 @@ So the two verbs mark the line between God and everything he has made. The wonde
 
 <p class="study-link">Study 3: <a href="/commentary/john/1-1-to-3/03-macro-tense-spine/">The Macro-Tense Spine</a></p>
 
-### The centre
+### The center
 
 The Prologue rises to verse 14: "And the Word became flesh". It is the high point, and it is also the decisive turn, where eternity and history meet in one person. What comes before leads up to it. What comes after bears witness to it, tells what we have received from it, and ends with the Son making the Father known.
 
