@@ -195,18 +195,9 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
    ==================================================================== */
 .passage-ref { color: var(--color-meta); font-size: 0.95rem; letter-spacing: 0.02em; margin: 0 0 0.5rem; }
 
-/* "Watch the lecture": one plain text link under a commentary page's title,
-   to the lecture's episode page on the lecture site (Release B, Ask §4.1).
-   Inherits body-link gold; a touch of weight gives it presence without a
-   button. */
-.paired-lecture { margin: 0 0 1.75rem; font-size: 0.98rem; }
-.paired-lecture a { font-weight: 500; }
-/* Downloads line under the title, or under "Watch the lecture" where the page
-   has one (Web Dev Ask, Downloads on the commentary page, 26 Sep 2026). */
+/* Downloads line under the title (Web Dev Ask, Downloads on the commentary page, 26 Sep 2026). */
 .page-downloads { margin: 0 0 1.75rem; font-size: 0.98rem; display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; }
 .page-downloads a { font-weight: 500; }
-/* Sits close under the lecture link, so the two read as one group. */
-.paired-lecture:has(+ .page-downloads) { margin-bottom: 0.6rem; }
 /* "Quotations from this section": the cards' line, lower on the page, after
    the body and before Previous/Next (Release B, Ask §4.2). */
 .section-quotations { margin: 2.25rem 0 0; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: 0.98rem; }
@@ -241,14 +232,7 @@ a.site-subtitle--link:hover { color: var(--color-gold); }
 @media (min-width: 760px) { .home-doors--two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 3rem; } }
 .home-door { display: flex; flex-direction: column; }
 .home-door h2 { margin-top: 0; }
-.home-door h2 a, .home-lectures h2 a { color: inherit; text-decoration: none; }
-/* The lecture site on the home page, after the Articles; the box is the
-   lecture site's own "Follow as a podcast" box. */
-.home-lectures { margin: 2.5rem 0; }
-.home-lectures h2 a:hover { color: var(--color-gold); }
-.home-lectures__follow { margin: 1.25rem 0 0; padding: 1rem 1.25rem; background: var(--color-surface); border-left: 3px solid var(--color-gold-soft); }
-.home-lectures__follow h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
-.home-lectures__follow p { margin: 0; }
+.home-door h2 a { color: inherit; text-decoration: none; }
 .home-door h2 a:hover { color: var(--color-gold); }
 .home-door__sub { margin: -0.4rem 0 1rem; font-size: 0.95rem; }
 .home-door__sub a { color: var(--color-meta); text-decoration: none; }
@@ -614,10 +598,6 @@ blockquote > :last-child { margin-bottom: 0; }
 blockquote.editor-welcome p { font-style: italic; }
 blockquote footer { margin-top: 0.85rem; font-size: 0.95rem; font-style: normal; color: var(--color-meta); }
 
-/* Video embed (Bunny / responsive) */
-.video-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 3px; overflow: hidden; margin: 1.5rem 0; }
-.video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-
 .back-link { display: inline-block; margin: 1.5rem 0; color: var(--color-meta); text-decoration: none; }
 .back-link:hover { color: var(--color-gold); }
 
@@ -688,8 +668,8 @@ blockquote footer { margin-top: 0.85rem; font-size: 0.95rem; font-style: normal;
   :root { --color-bg: #fff; --color-text: #000; }
   body { font-size: 11.5pt; line-height: 1.45; }
   .site-header, .primary-nav, .banner, .gold-rule, .site-footer,
-  .video-embed, .breadcrumb, .back-link,
-  .section-toc, .more-to-come, .unit-nav, .prev-next, .next-link, .same-question, .related-article, .paired-lecture, .section-quotations, .page-downloads, .page-dates { display: none !important; }
+  .breadcrumb, .back-link,
+  .section-toc, .more-to-come, .unit-nav, .prev-next, .next-link, .same-question, .related-article, .section-quotations, .page-downloads, .page-dates { display: none !important; }
   .unit-layout { display: block; max-width: none; padding: 0; margin: 0; }
   main, .reading { max-width: none; padding: 0; }
   a { color: #000; text-decoration: none; }

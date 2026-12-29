@@ -11,8 +11,8 @@
 // 3168 pixels for the present banner), then scaled to 1200 × 630. It keeps
 // the scholars at their desks, the lamps and shelves, and the lit doorway.
 //
-// Served at /share.jpg on both hosts (src/pages/share.jpg.ts,
-// podcast/pages/share.jpg.ts). Its alt text is the banner's own (SITE.banner).
+// Served at /share.jpg (src/pages/share.jpg.ts). Its alt text is the
+// banner's own (SITE.banner).
 import path from 'node:path';
 import sharp from 'sharp';
 

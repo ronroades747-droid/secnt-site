@@ -13,21 +13,16 @@ import NextLink from '../../../../../components/NextLink.astro';
 import OnwardLinks from '../../../../../components/OnwardLinks.astro';
 import { verseLedTitle, pageVerses, backFrom } from '../../../../../lib/onward';
 import { pageVersions, versionUrl, cite } from '../../../../../lib/record';
-import { splitCommentaryId, normalizeId, lectureUrl, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams, COMMENTARIES_URL } from '../../../../../lib/site';
+import { splitCommentaryId, normalizeId, volumeUrl, commentaryUrl, commentaryPdfUrl, isVisible, isCardVisible, asDiagrams, COMMENTARIES_URL } from '../../../../../lib/site';
 
 export async function getStaticPaths() {
   const sections = (await getCollection('commentary'))
     .filter((e) => e.data.sectionType !== 'unit-landing' && e.data.sectionType !== 'bibliography' && isVisible(e));
-  const lectures = await getCollection('lectures');
   // The section's quotation cards, found from the collection by their
   // `section` reference (corpus Loop Rev 36), never from a list kept by hand.
   const cards = await getCollection('cards');
   return sections.map((entry) => {
     const { book, unit, section } = splitCommentaryId(entry.id);
-    // An excursus shows the Lecture of the study it is made from, once that study
-    // has its new one (corpus FWI-196).
-    const of = entry.data.excursusOf && normalizeId(entry.data.excursusOf.id);
-    const lecture = lectures.find((l) => normalizeId(l.data.sectionRef.id) === (of ?? entry.id) && (!of || l.data.studyLecture));
     // One or two cards per section (the Editor, 28 Oct 2026), in id order.
     const sectionCards = cards
       .filter((c) => normalizeId(c.data.section.id) === entry.id)
@@ -35,11 +30,11 @@ export async function getStaticPaths() {
       .slice(0, 2);
     return {
       params: { book, unit, section },
-      props: { entry, lecture, sectionCards },
+      props: { entry, sectionCards },
     };
   });
 }
-const { entry, lecture, sectionCards } = Astro.props;
+const { entry, sectionCards } = Astro.props;
 const { book, unit } = splitCommentaryId(entry.id);
 const unitId = `${book}/${unit}`;
 const { Content, remarkPluginFrontmatter } = await render(entry);
@@ -50,14 +45,11 @@ const d = entry.data;
 // RELEASE B (Web Dev Ask "The site refocused on the written record", §4.1 and
 // §4.2; the Editor's rulings of 12 Nov 2026). The row of panels that stood
 // under the title (the lecture's thumbnail, the teaching aid, the cards) is
-// gone. In its place: ONE plain text link, "Watch the lecture", to the
-// lecture's episode page on the lecture site, and lower on the page a short
-// "Quotations from this section" line for the cards. The "Listen to the
-// lecture" line went with the lecture pages: the lecture site has no audio
-// player (ruling 9), and `audioUrl` stands as data.
+// gone. In its place, lower on the page, is a short "Quotations from this
+// section" line for the cards. The "Watch the lecture" link that stood under
+// the title left with the Lectures (retired by the Editor, 28 Dec 2026).
 const isExcursus = d.sectionType === 'excursus';
 const back = isExcursus ? await backFrom(entry) : null;
-const pairedLecture = (d.hasLecture || isExcursus) && lecture && isVisible(lecture) ? lecture : null;
 const visibleCards = sectionCards.filter(() => isCardVisible(entry));
 // A page may carry one diagram or several (see asDiagrams / content.config.ts).
 // top/bottom render outside the body in array order; anchor diagrams are placed
@@ -102,12 +94,6 @@ const citation = cite({
     <Breadcrumb crumbs={crumbs} />
     {d.passageRef && <p class="passage-ref">{d.study && `Study ${d.study} · `}{isExcursus && 'Excursus · '}John {isExcursus ? pageVerses(d) : d.passageRef}</p>}
     <h1>{d.title}</h1>
-
-    {pairedLecture && (
-      <p class="paired-lecture">
-        <a href={lectureUrl(normalizeId(pairedLecture.data.sectionRef.id))}>Watch the lecture</a>
-      </p>
-    )}
 
     <PageDownloads sectionId={entry.id} title={d.title} />
 

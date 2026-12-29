@@ -1,5 +1,7 @@
 # Publishing a Pair — Production Runbook
 
+> **The Lectures and the podcast are retired** (the Editor, 28 December 2026; corpus FWI-196). There is no longer a `lectures` collection, a lecture half, a Bunny video or a podcast feed. Everything below on *Half two*, `bunnyVideoId`, `audioUrl`, `sectionRef` and the lecture site stands only as the record. A commentary page or study is published on its own. `podcast.secnt.org` is now a forwarder to secnt.org (`podcast/_redirects`), built by `npm run build:podcast`.
+
 *How to take locked Brief prose and a finished lecture and put them live together on secnt.org. Suggested home in the repo: `docs/publishing-a-pair.md`. Supersedes the separate `publishing-a-lecture.md` and `publishing-a-commentary-section.md` runbooks.*
 
 The unit of publication is a **pair**: one Commentary section and the lecture that teaches it. They go live together, in one commit, because the site exposes a pair only when both halves are published. Each half is one Markdown file — the section in the `commentary` collection, the lecture in the `lectures` collection — and both already exist in the repo as stubs with correct frontmatter. Publishing is editing those files and pushing. No template or schema changes are ever needed.

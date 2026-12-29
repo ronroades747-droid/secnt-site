@@ -16,14 +16,6 @@ import { glob } from 'astro/loaders';
  *     The Commentary-on-John landing lives here.
  *   - commentary  — unit-register pages. One entry per published Commentary
  *     section. Schema is count-agnostic (no upper bound on sectionNumber).
- *   - lectures    — one entry per section that has a lecture. Strict
- *     one-to-one: one lecture, one video, no embedded sequences.
- *
- * Lecture 1 (unit-landing pairing): a lecture entry pairs to the unit-
- * landing commentary entry the same way every other lecture pairs to its
- * section. The URL difference is rendering only — the unit-landing template
- * embeds its lecture inline on the landing rather than at a /lecture/ child
- * route. Schema stays uniform.
  *
  * Schema principle: THE PATH OWNS IDENTITY; FRONTMATTER OWNS PRESENTATION.
  * No `passageSlug` field — the folder IS the slug. `passageRef` stated
@@ -288,7 +280,9 @@ const commentary = defineCollection({
         .array(z.object({ date: z.coerce.date(), note: z.string() }))
         .default([]),
 
-      hasLecture: z.boolean().default(true),
+      // Retired with the Lectures (the Editor, 28 Dec 2026). Pages still carry
+      // the field; nothing reads it.
+      hasLecture: z.boolean().optional(),
 
       // Unit-landing only. Marks a passage as fully published ("exhausted").
       // While false, the unit-landing page shows a "more to come" line; flip to
@@ -315,49 +309,6 @@ const commentary = defineCollection({
         .optional(),
     }),
 });
-
-// ---------------------------------------------------------------------------
-// Collection: lectures  —  lecture register (paired to commentary entries)
-// ---------------------------------------------------------------------------
-const lectures = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/lectures' }),
-  schema: z.object({
-    title: z.string(),
-    description: z.string().optional(),
-    date: z.coerce.date(),
-    updated: z.coerce.date().optional(),
-    // Conditional, per the Publication & Revision Dates standard: a lecture
-    // carries one only if it is ever substantively re-cut under Quality-over-
-    // Time governance. Same semantics as commentary.revised.
-    revised: z.coerce.date().optional(),
-
-    sectionRef: reference('commentary'),
-    // A Lecture made from a numbered study (corpus FWI-196). It replaces the
-    // old lecture on the same study: see podcast/lib/episodes.ts.
-    studyLecture: z.boolean().default(false),
-
-    bunnyVideoId: z.string(),
-    slidesPdf: z.string().optional(),
-    duration: z.string().optional(),
-
-    // The lecture's voice track, for listening with the screen locked (Web Dev
-    // Ask "Lecture audio player", 2 Oct 2026). A full https URL on the audio
-    // host, audio.secnt.org (Bunny Storage behind a pull zone — the files run
-    // past Cloudflare Pages' 25 MiB cap, so they are never served from this
-    // repo). Copied at the flip from the pair's Build, never derived from the
-    // slug: the path is the corpus cycle folder plus the voice track's own
-    // committed file name, and it is case-sensitive. Absent → no player.
-    audioUrl: z
-      .string()
-      .url()
-      .refine((u) => u.startsWith('https://'), { message: 'audioUrl must be an https URL' })
-      .optional(),
-
-    license,
-    draft: z.boolean().default(false),
-  }),
-});
-
 
 // ---------------------------------------------------------------------------
 // Collection: slideCycles  —  Teaching Aids cycle indexes
@@ -570,4 +521,4 @@ const versions = defineCollection({
       .passthrough(),
 });
 
-export const collections = { frontmatter, volumes, commentary, lectures, articles, slides, slideCycles, cards, versions };
+export const collections = { frontmatter, volumes, commentary, articles, slides, slideCycles, cards, versions };

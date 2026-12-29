@@ -13,13 +13,11 @@ license: CC-BY-4.0
 
 The Systematic Evangelical Commentaries on the New Testament (SECNT) is a multi-volume verse-by-verse commentary series on the New Testament. The first volume, the *Commentary on the Prologue of John*, is published. The second, on Jude, is in preparation.
 
-The Commentary is written in two layers. In front is a short commentary, in plain language, that goes through the passage verse by verse: what each verse says, what it means, and what it means for us. Behind it stand the studies. Each study takes one question and works it through in full, with the Greek, the evidence, the views of other scholars and the notes that document them. A reader can stay with the commentary from beginning to end, or follow a link at any point to see why it says what it says.
-
-The Lectures teach the studies. Each one takes a single study and opens it up for listeners, at a pace that lets them follow the argument and use it in their own teaching.[^1]
+The Commentary is written in two layers. In front is a short commentary, in plain language, that goes through the passage verse by verse: what each verse says, what it means, and what it means for us. Behind it stand the studies. Each study takes one question and works it through in full, with the Greek, the evidence, the views of other scholars and the notes that document them. A reader can stay with the commentary from beginning to end, or follow a link at any point to see why it says what it says.[^1]
 
 [^1]: Why the work is arranged in this way is set out at [Architecture Principles](/architecture-principles/).
 
-The series is published under a Creative Commons Attribution 4.0 license, with a deliberate movement toward public-domain status over time.[^2] The license expresses a substantive theological commitment: the work proceeds under the principle of Matthew 10:8 — *freely you have received; freely give*. The published Commentary and Lectures are available without charge to any reader or teacher; the series exists to serve the church across confessional and institutional boundaries.
+The series is published under a Creative Commons Attribution 4.0 license, with a deliberate movement toward public-domain status over time.[^2] The license expresses a substantive theological commitment: the work proceeds under the principle of Matthew 10:8 — *freely you have received; freely give*. The published Commentary is available without charge to any reader or teacher; the series exists to serve the church across confessional and institutional boundaries.
 
 [^2]: The CC BY 4.0 license terms and the public-domain trajectory are articulated at [Citing](/citing/), which also articulates the canonical URL discipline under which SECNT publications are stably citable across the corpus.
 
@@ -89,7 +87,7 @@ SECNT names systematic-theological architecture as the genre. This means several
 
 *At the methodological register*, each substantive resolution within the commentary's exposition is documented at depth and locked under transparent governance. The dialogical research process that produces each resolution — engagement with the full scholarly tradition; substantive engagement with positions the project does not adopt; resolution under documented convergence — operates uniformly across every passage. The methodological discipline runs through every layer of the work.
 
-*In how it reaches its readers*, the same work is offered at more than one depth: the short commentary for reading and teaching, the studies for those who want the full argument and its evidence, and the Lectures for those who would rather listen. All of them rest on the same research and reach the same conclusions.
+*In how it reaches its readers*, the same work is offered at more than one depth: the short commentary for reading and teaching, and the studies for those who want the full argument and its evidence. Both rest on the same research and reach the same conclusions.
 
 These three substantive commitments together — structural anchoring to theological loci, uniform methodological discipline, one body of work offered at more than one depth — name the architectural-systematic commentary genre. The genre is not a *kind of commentary among others*; it is a *register of commentary work* that operates at architectural depth where the surrounding tradition operates at integrative depth. The two registers are coordinate, not competitive. SECNT does what it does because the architectural register sustains substantive work the integrative register cannot sustain at the same depth; the surrounding tradition does what it does because the integrative register serves the church's reading and teaching of Scripture in ways the architectural register, taken alone, does not.
 
@@ -115,7 +113,7 @@ In practice, this means a passage's treatment in the SECNT Commentary moves thro
 
 These registers are coordinate, not hierarchical. The text-critical work is not subordinate preparation for the exegetical work; the exegetical work is not subordinate preparation for the theological work; the theological work is not detached from the pastoral hearing. Each register's substantive contribution operates throughout the commentary, with the architectural shape ensuring that no register's contribution is lost or compressed when the passage moves to the next register's work.
 
-The studies carry all of this at full depth, each with its notes. The short commentary gathers what they establish and says it plainly, and it closes each section with its theology. The Lectures teach the studies one at a time.
+The studies carry all of this at full depth, each with its notes. The short commentary gathers what they establish and says it plainly, and it closes each section with its theology.
 
 ### The Register
 
@@ -123,7 +121,7 @@ The seminary-pastoral register names *who the work serves* and *at what depth*.
 
 The work serves scholars and seminary students engaged with the New Testament at scholarly depth: the kind of reader who works through a passage with attention to the Greek text, the manuscript tradition, the history of interpretation, and the current state of the scholarly conversation. The studies serve this reader directly. Its substantive scholarly work — the exegetical resolutions, the architectural analyses, the theological articulations — is documented at the depth that scholarly engagement requires, with footnote apparatus that opens the source-engagement world the commentary operates in.
 
-The work serves pastors, teachers, and seminary students who need that scholarship to land in language that serves the pulpit, the Bible study, and the classroom. The short commentary serves this reader directly. It gives the same conclusions as the studies, without the apparatus, and it asks of every verse what it means for us. The Lectures serve the same reader by ear.
+The work serves pastors, teachers, and seminary students who need that scholarship to land in language that serves the pulpit, the Bible study, and the classroom. The short commentary serves this reader directly. It gives the same conclusions as the studies, without the apparatus, and it asks of every verse what it means for us.
 
 The seminary-pastoral register is not a compromise register that splits the difference between scholarly and pastoral readers. It is a register where the scholarly work and the pastoral work meet at the substantive register the church's reading and teaching of Scripture requires. A pastor preparing a sermon on John 1:1–3 needs the substantive scholarly work — what does the Greek say? what does the surrounding scholarship suggest? what does the passage substantively claim about the Word's relation to God and to creation? — and needs it at depth, not at surface. A scholar working on the prologue's theological architecture needs the substantive pastoral hearing — what does the passage's substantive claim mean for the church's reading and teaching? what is at stake for the congregation? — and needs it at depth, not at gesture. The seminary-pastoral register is where these two readers meet the same substantive work.
 
@@ -175,7 +173,7 @@ It does mean that the series operates from a substantive confessional location a
 
 The *Commentary on the Prologue of John* (John 1:1–18) is the first volume of SECNT. It has an introduction, a commentary in four sections (1:1–3, 1:4–5, 1:6–13 and 1:14–18), and eighty-seven numbered studies.
 
-A study keeps its number, so it can be cited by it. New Lectures have been made on Studies 1, 2 and 3. Each is linked from its study, and all the Lectures can be followed as a podcast.
+A study keeps its number, so it can be cited by it.
 
 ### The Sequential Cycle Approach
 

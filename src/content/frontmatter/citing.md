@@ -1,14 +1,14 @@
 ---
 title: "Citing SECNT"
-description: "How to cite the Commentary, the Articles and the Lectures, and what the CC BY 4.0 license permits."
+description: "How to cite the Commentary and the Articles, and what the CC BY 4.0 license permits."
 date: 2026-05-30
-updated: 2026-12-27
+updated: 2026-12-28
 order: 4
 license: CC-BY-4.0
 ---
 # Citing SECNT
 
-The series is freely available under a Creative Commons Attribution 4.0 International license (CC BY 4.0). You are free to quote it, share it, and build on it — in teaching, in publication, in translation, for any purpose — provided you give appropriate credit and indicate any changes you make. This page sets out how to cite the Commentary, its studies, the Articles and the Lectures, and what the license asks in return.
+The series is freely available under a Creative Commons Attribution 4.0 International license (CC BY 4.0). You are free to quote it, share it, and build on it — in teaching, in publication, in translation, for any purpose — provided you give appropriate credit and indicate any changes you make. This page sets out how to cite the Commentary, its studies and the Articles, and what the license asks in return.
 
 ## What the license asks
 
@@ -35,14 +35,6 @@ Every article page carries the same block. Where an article was first produced e
 **Full form:**
 
 > Roades, Ronald E. "[Article title]." [Origin, where it has one, e.g. M.A. thesis, Wheaton College, 1974.] Systematic Evangelical Commentaries on the New Testament. Version of [date]. [version URL].
-
-## Citing the Lectures
-
-Each Lecture teaches one of the studies and may be cited on its own. The Lectures are published on the series' lecture site and as a podcast.
-
-**Full form:**
-
-> Roades, Ronald E., ed. "[Lecture title]." Lecture on Study [number], [passage]. *Commentary on the Prologue of John*, Systematic Evangelical Commentaries on the New Testament. [lecture URL].
 
 ## Stable references
 
