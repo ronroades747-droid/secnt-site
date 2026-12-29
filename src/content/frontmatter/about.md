@@ -2,7 +2,7 @@
 title: "About SECNT — Systematic Evangelical Commentaries on the New Testament"
 description: "What SECNT is and what makes it distinctive within the evangelical commentary tradition."
 date: 2026-05-30
-updated: 2026-12-27
+updated: 2026-12-28
 order: 1
 license: CC-BY-4.0
 ---
@@ -175,7 +175,7 @@ It does mean that the series operates from a substantive confessional location a
 
 The *Commentary on the Prologue of John* (John 1:1–18) is the first volume of SECNT. It has an introduction, a commentary in four sections (1:1–3, 1:4–5, 1:6–13 and 1:14–18), and eighty-seven numbered studies.
 
-A study keeps its number, so it can be cited by it. New Lectures on the studies are being made, beginning with the Foyer. Each is linked from its study when it is published, and all of them can be followed as a podcast.
+A study keeps its number, so it can be cited by it. New Lectures have been made on Studies 1, 2 and 3. Each is linked from its study, and all the Lectures can be followed as a podcast.
 
 ### The Sequential Cycle Approach
 
