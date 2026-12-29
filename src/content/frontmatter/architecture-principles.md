@@ -2,7 +2,7 @@
 title: "Architecture Principles"
 description: "The four architectural principles that constitute SECNT's distinctive shape within the evangelical commentary tradition."
 date: 2026-05-30
-updated: 2026-12-27
+updated: 2026-12-28
 order: 2
 license: CC-BY-4.0
 ---
@@ -37,15 +37,15 @@ This binds the work in both directions. It keeps the commentary from saying more
 
 ## §2 One body of work, at more than one depth
 
-The same scholarship is offered in three forms. **The short commentary** is for anyone who reads, teaches or preaches the passage. It can be read straight through, without Greek and without notes. **The studies** are for readers who want the whole argument: scholars, students, and any pastor or teacher who needs to know why. **The Lectures** are for listeners. Each takes one study and teaches it.
+The same scholarship is offered in two forms. **The short commentary** is for anyone who reads, teaches or preaches the passage. It can be read straight through, without Greek and without notes. **The studies** are for readers who want the whole argument: scholars, students, and any pastor or teacher who needs to know why.
 
-Many readers will use more than one. A pastor may read the commentary on a verse, follow one link to the study behind it, and listen to its Lecture on the way to work. A student may begin with the Lecture and go on to the notes.
+Many readers will use both. A pastor may read the commentary on a verse and follow one link to the study behind it.
 
 This differs from how surrounding evangelical commentary series stratify their audiences. The conventional pattern is one substantial artifact (the published commentary volume) targeting one primary audience, with secondary audiences engaging the same artifact at the registers it accommodates. A series may target scholars (NIGTC, NICNT), pastors (NIVAC, The Pillar New Testament Commentary at its application-oriented register, ZECNT), or exegesis students (EGGNT) — but the substantive artifact is one volume operating at one primary register, with the surrounding audiences inferring what they need from the registers the volume accommodates.
 
 SECNT does not ask one text to serve every reader at once. It gives each kind of reader a form that suits them, and it joins the forms together.
 
-The argument is the same in all three. The commentary is not a popular version with different conclusions, and the studies do not hold back a truer account for scholars. What differs is how much of the working is shown.
+The argument is the same in both. The commentary is not a popular version with different conclusions, and the studies do not hold back a truer account for scholars. What differs is how much of the working is shown.
 
 ## §3 Each layer carries what its reader needs
 
@@ -54,8 +54,6 @@ If the argument is the same throughout, the layers must differ in something else
 **The commentary carries the plain sense and its use.** It gives the Greek of each verse once and discusses it in English. It names other scholars only where a sentence could not be honest without them.
 
 **The studies carry the evidence.** They set out the opposing views and who holds them, weigh them, give our position, and say how firmly we hold it. Their footnotes name each source, the page, and whether we read it for ourselves or through someone else.
-
-**The Lectures carry the explanation that listeners need.** A listener cannot stop and look up a note, or go back a page. So a Lecture restates, defines and gives examples, and it moves at the speed of speech.
 
 This discipline differs from how surrounding evangelical commentary series handle the audience-and-artifact relationship. The conventional pattern is one artifact operating at one register, with audiences who need a different register seeking it elsewhere — pastors seeking a separate pastoral commentary, popular treatments, or sermon-preparation resources; scholars seeking the more technical series at the same passage. The series do not coordinate the audience-and-artifact landscape; each series operates at its own register and the reader sorts among series to find what they need.
 

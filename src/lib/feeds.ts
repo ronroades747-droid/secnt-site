@@ -1,8 +1,8 @@
 // The two reader feeds (Release D, Ask §7, measure 6; the Editor's ruling 25
 // of 12 Nov 2026, and of 14 Nov 2026: RSS 2.0 at /feed.xml and
 // /articles/feed.xml). They are feeds for feed readers and aggregators, not
-// podcast feeds: the lecture site's podcast feed (podcast/pages/feed.xml.ts)
-// is a different thing and is unchanged.
+// podcast feeds. (The Lectures and their podcast feed were retired on
+// 28 Dec 2026.)
 //
 //   New on SECNT  /feed.xml           every published commentary page and
 //                                     every published article

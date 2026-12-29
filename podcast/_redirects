@@ -1,0 +1,2 @@
+/ https://secnt.org/ 301
+/john/* https://secnt.org/commentary/john/:splat 301

@@ -10,8 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "build:podcast": "astro build --config astro.podcast.config.mjs",
-    "dev:podcast": "astro dev --config astro.podcast.config.mjs"
+    "build:podcast": "rm -rf dist-podcast && cp -r podcast dist-podcast"
   },
   "dependencies": {
     "@sparticuz/chromium": "~143.0.4",

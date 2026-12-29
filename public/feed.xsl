@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   How secnt.org's two reader feeds (/feed.xml and /articles/feed.xml) look
-  when someone opens one in a web browser (Release D, ruling 25), on the
-  precedent of the lecture site's podcast/public/feed.xsl. Feed readers never
-  read this: they read the feed itself. A browser that does not apply XSLT
+  when someone opens one in a web browser (Release D, ruling 25). Feed readers
+  never read this: they read the feed itself. A browser that does not apply XSLT
   simply shows the raw feed, which is harmless. Colours are the Visual
   Register tokens.
 -->

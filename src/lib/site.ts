@@ -18,9 +18,6 @@ export const SITE = {
   origin: 'https://secnt.org',
   licenseName: 'CC BY 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
-  // Bunny Stream pull-zone library id (the GUID per video lives in lecture
-  // frontmatter as bunnyVideoId). Set this once.
-  bunnyLibraryId: '672956',
   banner: {
     src: '/banner.jpg',
     alt: 'An ancient library with scrolls in wooden shelving, classical columns, warm lamps, scholars at study, light from an arched doorway in the distance.',
@@ -55,21 +52,6 @@ export const frontmatterUrl = (id: string) => `/${id}/`;
 // An article id is its slug under /articles/ (path-owns-identity, same as
 // commentary).
 export const articleUrl = (id: string) => `/articles/${id}/`;
-// The paired lecture's thumbnail: Slide 1 of that lecture's deck, which
-// already exists for every pair in the corpus at
-// Volumes/<Vol>/Cycles/<Cycle>/Diptychs/<NN-slug>/Slide1.PNG and is copied
-// into public/lectures/ at the pair's media commit, downscaled.
-//
-// The path derives from the entry's id, so there is no per-entry frontmatter field to drift and
-// nothing to backfill but the files themselves. The id already contains the
-// book and unit (john/1-6-to-13/08-co-articulation), so it lays the tree out
-// under /lectures/ exactly as the content tree lays it out.
-//
-// Since Release B no page shows it: the Triptych panel and the home-page
-// cards that did are gone. The files stay in public/lectures/ because Release
-// D's share image uses them (Ask §6, item 3), and this helper names them.
-export const lectureThumbUrl = (sectionId: string) => `/lectures/${sectionId}.png`;
-
 // A quotation card's page and its two served images (content.config.ts, the
 // cards collection). Names derive from the id: the
 // 1080 square is shown on the pages, the 2048 original is the download.
@@ -83,15 +65,8 @@ export const cardImageUrl = (id: string, size: 'web' | 'full' = 'web') =>
 // /commentary/john/1-1-to-3/06-en-arche/john-1-1-to-3-06-en-arche.pdf.
 export const commentaryPdfUrl = (id: string) =>
   `${commentaryUrl(id)}${commentaryPdfName(id)}`;
-// A lecture lives on the lecture site, podcast.secnt.org, at its section's id
-// (Release B, Ask §4.1; the episode path is podcast/lib/episodes.ts's
-// episodePath). secnt.org's own /lecture/ pages are gone, and each old address
-// redirects here (src/pages/[redirects].ts).
-export const LECTURE_SITE = 'https://podcast.secnt.org';
-export const lectureUrl = (sectionId: string) => `${LECTURE_SITE}/${sectionId}/`;
-
-// Some reference ids carry a trailing "/index" (the unit-landing lecture stub
-// does). Normalize so getEntry lookups resolve against the real entry id.
+// Some reference ids carry a trailing "/index" (a unit
+// landing's does). Normalize so getEntry lookups resolve against the real entry id.
 export const normalizeId = (id: string) => id.replace(/\/index$/, '');
 
 // Split a commentary id into route params. section is undefined for the
